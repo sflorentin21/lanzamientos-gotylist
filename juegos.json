@@ -1324,6 +1324,17 @@
       "desarrollador": "Aiming Inc., Team Caravan",
       "distribuidor": "Aiming, NIS America, Clouded Leopard Entertainment",
       "imagen": "the-eminence-in-shadow-phantom-echoes.avif"
+    },
+    {
+      "titulo": "Dragon Quest Monsters: The Withered World",
+      "anio": "2026",
+      "mes": "Diciembre",
+      "fechaOrden": "2026-12-03",
+      "fechaFormateada": "03/12/2026",
+      "plataformas": "Steam",
+      "desarrollador": "Square Enix, Tose",
+      "distribuidor": "Square Enix",
+      "imagen": "dragon-quest-monsters-the-withered-world.avif"
     }
   ],
   "tbd": [
