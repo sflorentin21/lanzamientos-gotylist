@@ -15,3 +15,7 @@ ultima versión 2.8 ------28/10/26
 
 Se agrega búsqueda global
 Se agrega opción de eliminación en modo edición.
+
+
+versión 2.31
+se convierten en etiquetas los valores para dev y publisher para que sea posible realizar una busqueda (global) por coincidencia al clickear
