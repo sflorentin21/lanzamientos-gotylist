@@ -1346,6 +1346,17 @@
       "desarrollador": "Vanillaware",
       "distribuidor": "Atlus, Sega",
       "imagen": "unicorn-overlord.jpg"
+    },
+    {
+      "titulo": "Streets of Rage 4",
+      "anio": "2020",
+      "mes": "Abril",
+      "fechaOrden": "2020-04-30",
+      "fechaFormateada": "30/04/2020",
+      "plataformas": "Steam, Switch, PS4",
+      "desarrollador": "Dotemu, Lizardcube, Guard Crush Games",
+      "distribuidor": "Dotemu",
+      "imagen": "streets-of-rage.avif"
     }
   ],
   "tbd": [
