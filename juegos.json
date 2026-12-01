@@ -1407,6 +1407,17 @@
       "desarrollador": "CD Projekt Red",
       "distribuidor": "CD Projekt, Atari, Namco Bandai, 1C/1C-SoftClub",
       "imagen": "the-witcher-2-assassins-of-kings.png"
+    },
+    {
+      "titulo": "The Witcher",
+      "anio": "2007",
+      "mes": "Octubre",
+      "fechaOrden": "2007-10-26",
+      "fechaFormateada": "26/10/2007",
+      "plataformas": "Steam",
+      "desarrollador": "CD Projekt Red",
+      "distribuidor": "CD Projekt, Atari",
+      "imagen": "the-witcher.jpg"
     }
   ],
   "tbd": [
