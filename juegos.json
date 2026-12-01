@@ -1385,6 +1385,17 @@
       "desarrollador": "CD Projekt Red",
       "distribuidor": "CD Projekt",
       "imagen": "cyberpunk-2077.avif"
+    },
+    {
+      "titulo": "Cyberpunk 2077: Phantom Liberty",
+      "anio": "2023",
+      "mes": "Septiembre",
+      "fechaOrden": "2023-09-26",
+      "fechaFormateada": "26/09/2023",
+      "plataformas": "Steam, PS4, PS5",
+      "desarrollador": "CD Projekt Red",
+      "distribuidor": "CD Projekt",
+      "imagen": "cyberpunk-2077-phantom-liberty.avif"
     }
   ],
   "tbd": [
