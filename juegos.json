@@ -1396,6 +1396,17 @@
       "desarrollador": "CD Projekt Red",
       "distribuidor": "CD Projekt",
       "imagen": "cyberpunk-2077-phantom-liberty.avif"
+    },
+    {
+      "titulo": "The Witcher 2: Assassins of Kings",
+      "anio": "2011",
+      "mes": "Mayo",
+      "fechaOrden": "2011-05-17",
+      "fechaFormateada": "17/05/2011",
+      "plataformas": "Steam",
+      "desarrollador": "CD Projekt Red",
+      "distribuidor": "CD Projekt, Atari, Namco Bandai, 1C/1C-SoftClub",
+      "imagen": "the-witcher-2-assassins-of-kings.png"
     }
   ],
   "tbd": [
