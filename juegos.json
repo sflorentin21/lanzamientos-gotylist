@@ -1730,6 +1730,15 @@
       "desarrollador": "Games Farm",
       "distribuidor": "Grindstone",
       "imagen": "default.jpg"
+    },
+    {
+      "titulo": "The Witcher - Remake",
+      "anio": "TBD",
+      "fechaFormateada": "Por Anunciar",
+      "plataformas": "Steam",
+      "desarrollador": "CD Projekt Red, Fool's Theory",
+      "distribuidor": "",
+      "imagen": "the-witcher-remake.jpg"
     }
   ],
   "goty": [
