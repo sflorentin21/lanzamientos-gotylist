@@ -1419,6 +1419,17 @@
       "desarrollador": "CD Projekt Red",
       "distribuidor": "CD Projekt, Atari",
       "imagen": "the-witcher.jpg"
+    },
+    {
+      "titulo": "Ender Lilies: Quietus of the Knights",
+      "anio": "2021",
+      "mes": "Junio",
+      "fechaOrden": "2021-06-21",
+      "fechaFormateada": "21/06/2021",
+      "plataformas": "Steam",
+      "desarrollador": "Adglobe, Live Wire",
+      "distribuidor": "Binary Haze Interactive, Clear River Games",
+      "imagen": "ender-lilies-quietus-of-the-knights.avif"
     }
   ],
   "tbd": [
