@@ -1335,6 +1335,17 @@
       "desarrollador": "Square Enix, Tose Software",
       "distribuidor": "Square Enix",
       "imagen": "dragon-quest-monsters-the-withered-world.avif"
+    },
+    {
+      "titulo": "Unicorn Overlord",
+      "anio": "2024",
+      "mes": "Marzo",
+      "fechaOrden": "2024-03-08",
+      "fechaFormateada": "08/03/2024",
+      "plataformas": "PS5, Switch",
+      "desarrollador": "Vanillaware",
+      "distribuidor": "Atlus, Sega",
+      "imagen": "unicorn-overlord.jpg"
     }
   ],
   "tbd": [
