@@ -1357,6 +1357,17 @@
       "desarrollador": "Dotemu, Lizardcube, Guard Crush Games",
       "distribuidor": "Dotemu",
       "imagen": "streets-of-rage.avif"
+    },
+    {
+      "titulo": "DOOM: The Dark Ages | Revelations",
+      "anio": "2026",
+      "mes": "Julio",
+      "fechaOrden": "2026-07-07",
+      "fechaFormateada": "07/07/2026",
+      "plataformas": "Steam, PS5",
+      "desarrollador": "id Software",
+      "distribuidor": "Bethesda Softworks",
+      "imagen": "doom-the-dark-ages-revelations.avif"
     }
   ],
   "tbd": [
