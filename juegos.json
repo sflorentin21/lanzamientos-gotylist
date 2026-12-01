@@ -1431,6 +1431,17 @@
       "desarrollador": "Adglobe, Live Wire",
       "distribuidor": "Binary Haze Interactive, Clear River Games",
       "imagen": "ender-lilies-quietus-of-the-knights.avif"
+    },
+    {
+      "titulo": "Battle Axe",
+      "anio": "2021",
+      "mes": "Abril",
+      "fechaOrden": "2021-04-29",
+      "fechaFormateada": "29/04/2021",
+      "plataformas": "Steam",
+      "desarrollador": "Bitmap Bureau",
+      "distribuidor": "Numskull Games",
+      "imagen": "battle-axe.avif"
     }
   ],
   "tbd": [
