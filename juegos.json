@@ -1442,6 +1442,17 @@
       "desarrollador": "Bitmap Bureau",
       "distribuidor": "Numskull Games",
       "imagen": "battle-axe.avif"
+    },
+    {
+      "titulo": "Gran Turismo 7 - Spec IV - Parte II",
+      "anio": "2026",
+      "mes": "Diciembre",
+      "fechaOrden": "2026-12-10",
+      "fechaFormateada": "10/12/2026",
+      "plataformas": "PS5",
+      "desarrollador": "Polyphony Digital",
+      "distribuidor": "Sony Interactive Entertainment",
+      "imagen": "default.jpg"
     }
   ],
   "tbd": [
