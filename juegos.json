@@ -1766,6 +1766,15 @@
       "desarrollador": "Games Farm",
       "distribuidor": "Grindstone",
       "imagen": "default.jpg"
+    },
+    {
+      "titulo": "Marvel's Iron Man",
+      "anio": "2027",
+      "fechaFormateada": "Por Anunciar",
+      "plataformas": "Steam",
+      "desarrollador": "Motive Studio",
+      "distribuidor": "Electronic Arts",
+      "imagen": "default.jpg"
     }
   ],
   "goty": [
