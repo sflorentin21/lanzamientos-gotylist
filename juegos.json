@@ -1453,6 +1453,17 @@
       "desarrollador": "Polyphony Digital",
       "distribuidor": "Sony Interactive Entertainment",
       "imagen": "gt7-spec-iv.jpeg"
+    },
+    {
+      "titulo": "Guns of Eschaton",
+      "anio": "2026",
+      "mes": "Diciembre",
+      "fechaOrden": "2026-12-08",
+      "fechaFormateada": "08/12/2026",
+      "plataformas": "Steam",
+      "desarrollador": "Eschatology Entertainment",
+      "distribuidor": "4Divinity",
+      "imagen": "guns-of-eschaton.jpg"
     }
   ],
   "tbd": [
