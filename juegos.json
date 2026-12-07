@@ -1813,6 +1813,15 @@
       "desarrollador": "AdHoc Studio",
       "distribuidor": "",
       "imagen": "default.jpg"
+    },
+    {
+      "titulo": "BLOOMWALKER",
+      "anio": "TBD",
+      "fechaFormateada": "Por Anunciar",
+      "plataformas": "Steam",
+      "desarrollador": "Netmarble Neo",
+      "distribuidor": "Netmarble",
+      "imagen": "bloomwalker.avif"
     }
   ],
   "goty": [
