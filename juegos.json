@@ -1004,8 +1004,9 @@
       "mes": "Febrero",
       "fechaOrden": "2017-02-24",
       "fechaFormateada": "24/02/2017",
-      "plataformas": "Steam",
+      "plataformas": "Steam, Switch",
       "desarrollador": "Team Cherry",
+      "distribuidor": "",
       "imagen": "hollow-knight.avif"
     },
     {
