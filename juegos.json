@@ -1979,5 +1979,15 @@
       "distribuidor": "Kepler Interactive",
       "imagen": "clair obscure expedition 33.avif"
     }
+  ],
+  "eventos": [
+    {
+      "titulo": "The Game Awards",
+      "anio": "2026",
+      "mes": "Diciembre",
+      "fechaOrden": "2026-12-10",
+      "fechaFormateada": "10/12/2026",
+      "imagen": "assets.thegameawards.jpg"
+    }
   ]
 }
