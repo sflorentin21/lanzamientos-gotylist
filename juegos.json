@@ -1467,6 +1467,17 @@
       "desarrollador": "Eschatology Entertainment",
       "distribuidor": "4Divinity",
       "imagen": "guns-of-eschaton.jpg"
+    },
+    {
+      "titulo": "Melty Blood: Type-Lumina",
+      "anio": "2021",
+      "mes": "Septiembre",
+      "fechaOrden": "2021-09-29",
+      "fechaFormateada": "29/09/2021",
+      "plataformas": "Steam, Switch",
+      "desarrollador": "French-Bread, Tamsoft, GameLoop,  Type-Moon, Lasengle ",
+      "distribuidor": "Delightworks, Lasengle Inc.",
+      "imagen": "melty-blood-tpye-lumina.avif"
     }
   ],
   "tbd": [
