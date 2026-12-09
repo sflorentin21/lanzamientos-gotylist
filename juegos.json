@@ -1836,6 +1836,15 @@
       "desarrollador": "Netmarble Neo",
       "distribuidor": "Netmarble",
       "imagen": "bloomwalker.avif"
+    },
+    {
+      "titulo": "Injustice 3",
+      "anio": "TBD",
+      "fechaFormateada": "Por Anunciar",
+      "plataformas": "Steam",
+      "desarrollador": "",
+      "distribuidor": "",
+      "imagen": "default.jpg"
     }
   ],
   "goty": [
