@@ -1491,6 +1491,17 @@
       "desarrollador": "Bugbear Entertainment",
       "distribuidor": "THQ Nordic",
       "imagen": "wreckfest-2.avif"
+    },
+    {
+      "titulo": "Reanimal",
+      "anio": "2026",
+      "mes": "Febrero",
+      "fechaOrden": "2026-02-13",
+      "fechaFormateada": "13/02/2026",
+      "plataformas": "Steam",
+      "desarrollador": "Tarsier Studios",
+      "distribuidor": "THQ Nordic, Amplifier Studios",
+      "imagen": "reanimal.jpg"
     }
   ],
   "tbd": [
