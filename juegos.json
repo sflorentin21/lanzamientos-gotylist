@@ -1502,6 +1502,17 @@
       "desarrollador": "Tarsier Studios",
       "distribuidor": "THQ Nordic, Amplifier Studios",
       "imagen": "reanimal.jpg"
+    },
+    {
+      "titulo": "Max Payne 3",
+      "anio": "2012",
+      "mes": "Mayo",
+      "fechaOrden": "2012-05-15",
+      "fechaFormateada": "15/05/2012",
+      "plataformas": "Steam",
+      "desarrollador": "Rockstar Studios",
+      "distribuidor": "Rockstar Games",
+      "imagen": "max-payne-3.jpeg"
     }
   ],
   "tbd": [
