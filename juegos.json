@@ -1478,6 +1478,17 @@
       "desarrollador": "French-Bread, Tamsoft, GameLoop,  Type-Moon, Lasengle ",
       "distribuidor": "Delightworks, Lasengle Inc.",
       "imagen": "melty-blood-tpye-lumina.avif"
+    },
+    {
+      "titulo": "Wreckfest 2 (Early Access)",
+      "anio": "2025",
+      "mes": "Marzo",
+      "fechaOrden": "2025-03-20",
+      "fechaFormateada": "20/03/2025",
+      "plataformas": "Steam",
+      "desarrollador": "Bugbear Entertainment",
+      "distribuidor": "THQ Nordic",
+      "imagen": "wreckfest-2.avif"
     }
   ],
   "tbd": [
