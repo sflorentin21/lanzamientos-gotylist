@@ -1907,6 +1907,15 @@
       "desarrollador": "Lucasfilm Games",
       "distribuidor": "",
       "imagen": "default.jpg"
+    },
+    {
+      "titulo": "The Elder Scrolls VI: Sentinel",
+      "anio": "TBD",
+      "fechaFormateada": "Por Anunciar",
+      "plataformas": "Steam",
+      "desarrollador": "Bethesda Game Studios",
+      "distribuidor": "Bethesda Softworks",
+      "imagen": "default.jpg"
     }
   ],
   "goty": [
