@@ -1513,6 +1513,17 @@
       "desarrollador": "Rockstar Studios",
       "distribuidor": "Rockstar Games",
       "imagen": "max-payne-3.jpeg"
+    },
+    {
+      "titulo": "Dragon's Crown Pro",
+      "anio": "2018",
+      "mes": "Mayo",
+      "fechaOrden": "2018-05-15",
+      "fechaFormateada": "15/05/2018",
+      "plataformas": "PS4",
+      "desarrollador": "Vanillaware",
+      "distribuidor": "Atlus, NIS America, SEGA Europe",
+      "imagen": "dragon-crown-pro.avif"
     }
   ],
   "tbd": [
