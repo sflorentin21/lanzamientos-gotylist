@@ -1524,6 +1524,17 @@
       "desarrollador": "Vanillaware",
       "distribuidor": "Atlus, NIS America, SEGA Europe",
       "imagen": "dragon-crown-pro.avif"
+    },
+    {
+      "titulo": "13 Sentinels: Aegis Rim",
+      "anio": "2020",
+      "mes": "Septiembre",
+      "fechaOrden": "2020-09-22",
+      "fechaFormateada": "22/09/2020",
+      "plataformas": "PS4",
+      "desarrollador": "Vanillaware",
+      "distribuidor": "Atlus, Sega",
+      "imagen": "13-sentinels.jpg"
     }
   ],
   "tbd": [
