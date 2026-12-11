@@ -1643,6 +1643,17 @@
       "desarrollador": "NetherRealm Studios",
       "distribuidor": "Warner Bros. Games",
       "imagen": "mortal-kombat-9.jpg"
+    },
+    {
+      "titulo": "Mortal Kombat X",
+      "anio": "2015",
+      "mes": "Abril",
+      "fechaOrden": "2015-04-14",
+      "fechaFormateada": "14/04/2015",
+      "plataformas": "Steam",
+      "desarrollador": "NetherRealm Studios, High Voltage Software, QLOC",
+      "distribuidor": "Warner Bros. Games",
+      "imagen": "mortal-kombat-x.avif"
     }
   ],
   "tbd": [
