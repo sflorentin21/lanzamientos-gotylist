@@ -1586,6 +1586,17 @@
       "desarrollador": "NetherRealm Studios, QLOC",
       "distribuidor": "Warner Bros. Games",
       "imagen": "injustice-3.jpeg"
+    },
+    {
+      "titulo": "Dungeons & Dragons Neverwinter Nights 2: Enhanced Edition",
+      "anio": "2025",
+      "mes": "Julio",
+      "fechaOrden": "2025-07-15",
+      "fechaFormateada": "15/07/2025",
+      "plataformas": "Steam, PS5",
+      "desarrollador": "Aspyr",
+      "distribuidor": "Aspyr",
+      "imagen": "neverwinter-nights-2-enhanced.avif"
     }
   ],
   "tbd": [
