@@ -1799,6 +1799,17 @@
       "desarrollador": "FromSoftware",
       "distribuidor": "Bandai Namco Entertainment",
       "imagen": "elden-ring-shadow-of-the-erdtree.avif"
+    },
+    {
+      "titulo": "Elden Ring Nightreign",
+      "anio": "2025",
+      "mes": "Mayo",
+      "fechaOrden": "2025-05-30",
+      "fechaFormateada": "30/05/2025",
+      "plataformas": "Steam",
+      "desarrollador": "FromSoftware",
+      "distribuidor": "Bandai Namco Entertainment",
+      "imagen": "elden-ring-nightreign.avif"
     }
   ],
   "tbd": [
