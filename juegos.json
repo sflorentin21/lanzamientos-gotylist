@@ -1887,6 +1887,17 @@
       "desarrollador": "BioWare",
       "distribuidor": "Electronic Arts",
       "imagen": "mass-effect-andromeda.avif"
+    },
+    {
+      "titulo": "The Lord of the Rings: War in the North – Legacy Edition",
+      "anio": "2026",
+      "mes": "Agosto",
+      "fechaOrden": "2026-08-11",
+      "fechaFormateada": "11/08/2026",
+      "plataformas": "Steam",
+      "desarrollador": "Aspyr Media",
+      "distribuidor": "Aspyr Media",
+      "imagen": "lord-of-the-rings-war-in-the-north-legacy-edition.avif"
     }
   ],
   "tbd": [
