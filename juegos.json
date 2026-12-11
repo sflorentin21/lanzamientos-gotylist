@@ -1777,6 +1777,17 @@
       "desarrollador": "FromSoftware",
       "distribuidor": "Bandai Namco Entertainment",
       "imagen": "armored-core-vi-fires-of-rubicon.jpeg"
+    },
+    {
+      "titulo": "Elden Ring",
+      "anio": "2022",
+      "mes": "Febrero",
+      "fechaOrden": "2022-02-25",
+      "fechaFormateada": "25/02/2022",
+      "plataformas": "Steam",
+      "desarrollador": "FromSoftware",
+      "distribuidor": "Bandai Namco Entertainment",
+      "imagen": "elden-ring.jpg"
     }
   ],
   "tbd": [
