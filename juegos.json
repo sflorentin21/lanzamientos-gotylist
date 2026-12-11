@@ -1654,6 +1654,17 @@
       "desarrollador": "NetherRealm Studios, High Voltage Software, QLOC",
       "distribuidor": "Warner Bros. Games",
       "imagen": "mortal-kombat-x.avif"
+    },
+    {
+      "titulo": "Mortal Kombat 11",
+      "anio": "2019",
+      "mes": "Abril",
+      "fechaOrden": "2019-04-23",
+      "fechaFormateada": "23/04/2019",
+      "plataformas": "Steam",
+      "desarrollador": "NetherRealm Studios, QLOC, Shiver Entertainment",
+      "distribuidor": "Warner Bros. Games",
+      "imagen": "mortal-kombat-11.jpg"
     }
   ],
   "tbd": [
