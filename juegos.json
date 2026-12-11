@@ -1754,6 +1754,17 @@
       "desarrollador": "Atlus (P-Studio)",
       "distribuidor": "Atlus, Sega",
       "imagen": "persona-3-reload.avif"
+    },
+    {
+      "titulo": "Warhammer 40,000: Space Marine 2",
+      "anio": "2024",
+      "mes": "Noviembre",
+      "fechaOrden": "2024-11-09",
+      "fechaFormateada": "09/11/2024",
+      "plataformas": "Steam",
+      "desarrollador": "Saber Interactive",
+      "distribuidor": "Focus Entertainment",
+      "imagen": "warhammer-40k-space-marine-2.jpeg"
     }
   ],
   "tbd": [
