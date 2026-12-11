@@ -1788,6 +1788,17 @@
       "desarrollador": "FromSoftware",
       "distribuidor": "Bandai Namco Entertainment",
       "imagen": "elden-ring.jpg"
+    },
+    {
+      "titulo": "Elden Ring Shadow of the Erdtree",
+      "anio": "2024",
+      "mes": "Junio",
+      "fechaOrden": "2024-06-21",
+      "fechaFormateada": "21/06/2024",
+      "plataformas": "Steam",
+      "desarrollador": "FromSoftware",
+      "distribuidor": "Bandai Namco Entertainment",
+      "imagen": "elden-ring-shadow-of-the-erdtree.avif"
     }
   ],
   "tbd": [
