@@ -1901,6 +1901,17 @@
       "desarrollador": "Aspyr Media",
       "distribuidor": "Aspyr Media",
       "imagen": "lord-of-the-rings-war-in-the-north-legacy-edition.avif"
+    },
+    {
+      "titulo": "Star Wars: The Force Unleashed II",
+      "anio": "2010",
+      "mes": "Octubre",
+      "fechaOrden": "2010-10-26",
+      "fechaFormateada": "26/10/2010",
+      "plataformas": "Steam",
+      "desarrollador": "LucasArts",
+      "distribuidor": "LucasArts",
+      "imagen": "star-wars-the-force-unleashed-ii.png"
     }
   ],
   "tbd": [
