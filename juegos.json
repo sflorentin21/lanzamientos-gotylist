@@ -1548,6 +1548,17 @@
       "desarrollador": "Toys for Bob",
       "distribuidor": "Activision",
       "imagen": "spyro-a-realm-beyond-final.avif"
+    },
+    {
+      "titulo": "The Duskbloods",
+      "anio": "2027",
+      "mes": "Marzo",
+      "fechaOrden": "2027-03-18",
+      "fechaFormateada": "18/03/2027",
+      "plataformas": "Nintendo Switch 2",
+      "desarrollador": "FromSoftware",
+      "distribuidor": "",
+      "imagen": "the duskbloods.jpg"
     }
   ],
   "tbd": [
@@ -1802,14 +1813,6 @@
       "plataformas": "Nintendo Switch",
       "desarrollador": "Rias",
       "imagen": "kitsune.jpg"
-    },
-    {
-      "titulo": "The Duskbloods",
-      "anio": "2027",
-      "fechaFormateada": "Por Anunciar",
-      "plataformas": "Nintendo Switch 2",
-      "desarrollador": "FromSoftware",
-      "imagen": "the duskbloods.jpg"
     },
     {
       "titulo": "The Wolf Among Us 2",
