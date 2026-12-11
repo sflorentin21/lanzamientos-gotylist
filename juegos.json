@@ -1876,6 +1876,17 @@
       "desarrollador": "BioWare ",
       "distribuidor": "Electronic Arts",
       "imagen": "mass-effect-3.jpeg"
+    },
+    {
+      "titulo": "Mass Effect Andromeda",
+      "anio": "2017",
+      "mes": "Marzo",
+      "fechaOrden": "2017-03-21",
+      "fechaFormateada": "21/03/2017",
+      "plataformas": "Steam",
+      "desarrollador": "BioWare",
+      "distribuidor": "Electronic Arts",
+      "imagen": "mass-effect-andromeda.avif"
     }
   ],
   "tbd": [
