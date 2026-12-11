@@ -1832,6 +1832,17 @@
       "desarrollador": "FromSoftware",
       "distribuidor": "Sony Computer Entertainment",
       "imagen": "bloodborne.jpg"
+    },
+    {
+      "titulo": "Bloodborne The Old Hunters",
+      "anio": "2015",
+      "mes": "Noviembre",
+      "fechaOrden": "2015-11-24",
+      "fechaFormateada": "24/11/2015",
+      "plataformas": "PS4",
+      "desarrollador": "FromSoftware, Japan Studio",
+      "distribuidor": "Sony Computer Entertainment",
+      "imagen": "bloodborne-the-old-hunters.avif"
     }
   ],
   "tbd": [
