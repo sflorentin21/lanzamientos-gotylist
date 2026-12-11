@@ -1821,6 +1821,17 @@
       "desarrollador": "FromSoftware",
       "distribuidor": "Bandai Namco Entertainment",
       "imagen": "elden-ring-nighreign-the-forsaken-hollows.avif"
+    },
+    {
+      "titulo": "Bloodborne",
+      "anio": "2015",
+      "mes": "Marzo",
+      "fechaOrden": "2015-03-24",
+      "fechaFormateada": "24/03/2015",
+      "plataformas": "PS4",
+      "desarrollador": "FromSoftware",
+      "distribuidor": "Sony Computer Entertainment",
+      "imagen": "bloodborne.jpg"
     }
   ],
   "tbd": [
