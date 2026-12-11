@@ -1665,6 +1665,17 @@
       "desarrollador": "NetherRealm Studios, QLOC, Shiver Entertainment",
       "distribuidor": "Warner Bros. Games",
       "imagen": "mortal-kombat-11.jpg"
+    },
+    {
+      "titulo": "Mortal Kombat 1",
+      "anio": "2023",
+      "mes": "Septiembre",
+      "fechaOrden": "2023-09-19",
+      "fechaFormateada": "19/09/2023",
+      "plataformas": "Steam, PS5",
+      "desarrollador": "NetherRealm Studios, QLOC",
+      "distribuidor": "Warner Bros. Games",
+      "imagen": "mortal-kombat-1-new.jfif"
     }
   ],
   "tbd": [
