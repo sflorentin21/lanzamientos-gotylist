@@ -1687,6 +1687,17 @@
       "desarrollador": "Maverick Games",
       "distribuidor": "Focus Entertainment",
       "imagen": "clutch.avif"
+    },
+    {
+      "titulo": "Test Drive Unlimited Solar Crown",
+      "anio": "2024",
+      "mes": "Noviembre",
+      "fechaOrden": "2024-11-12",
+      "fechaFormateada": "12/11/2024",
+      "plataformas": "Steam",
+      "desarrollador": "KT Racing",
+      "distribuidor": "Nacon",
+      "imagen": "test-drive-unlimited-solar-crown.avif"
     }
   ],
   "tbd": [
