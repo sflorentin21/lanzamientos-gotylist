@@ -1854,6 +1854,17 @@
       "desarrollador": "BioWare",
       "distribuidor": "Electronic Arts",
       "imagen": "mass-effect.jpg"
+    },
+    {
+      "titulo": "Mass Effect 2",
+      "anio": "2010",
+      "mes": "Junio",
+      "fechaOrden": "2010-06-26",
+      "fechaFormateada": "26/06/2010",
+      "plataformas": "Steam",
+      "desarrollador": "BioWare",
+      "distribuidor": "Electronic Arts",
+      "imagen": "mass-effect-2.jpeg"
     }
   ],
   "tbd": [
