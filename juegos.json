@@ -1632,6 +1632,17 @@
       "desarrollador": "NetherRealm Studios, High Voltage Software",
       "distribuidor": "Warner Bros. Games",
       "imagen": "injustice-1.jpg"
+    },
+    {
+      "titulo": "Mortal Kombat",
+      "anio": "2011",
+      "mes": "Abril",
+      "fechaOrden": "2011-04-19",
+      "fechaFormateada": "19/04/2011",
+      "plataformas": "PS3, Xbox 360",
+      "desarrollador": "NetherRealm Studios",
+      "distribuidor": "Warner Bros. Games",
+      "imagen": "mortal-kombat-9.jpg"
     }
   ],
   "tbd": [
