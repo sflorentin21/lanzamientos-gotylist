@@ -1720,6 +1720,17 @@
       "desarrollador": "Turtle Rock Studios, Valve",
       "distribuidor": "Valve, Electronic Arts",
       "imagen": "left-4-dead.jpeg"
+    },
+    {
+      "titulo": "Left 4 Dead 2",
+      "anio": "2009",
+      "mes": "Noviembre",
+      "fechaOrden": "2009-11-16",
+      "fechaFormateada": "16/11/2009",
+      "plataformas": "Steam",
+      "desarrollador": "Valve",
+      "distribuidor": "Valve, Electronic Arts",
+      "imagen": "left-4-dead-2.jpeg"
     }
   ],
   "tbd": [
