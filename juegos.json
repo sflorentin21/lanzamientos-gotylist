@@ -1742,6 +1742,17 @@
       "desarrollador": "Atlus (P-Studio)",
       "distribuidor": "Atlus, Sega",
       "imagen": "persona-5-royal.avif"
+    },
+    {
+      "titulo": "Persona 3 Reload",
+      "anio": "2024",
+      "mes": "Febrero",
+      "fechaOrden": "2024-02-01",
+      "fechaFormateada": "01/02/2024",
+      "plataformas": "Steam",
+      "desarrollador": "Atlus (P-Studio)",
+      "distribuidor": "Atlus, Sega",
+      "imagen": "persona-3-reload.avif"
     }
   ],
   "tbd": [
