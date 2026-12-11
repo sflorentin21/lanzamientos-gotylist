@@ -1766,6 +1766,17 @@
       "desarrollador": "Saber Interactive",
       "distribuidor": "Focus Entertainment",
       "imagen": "warhammer-40k-space-marine-2.jpeg"
+    },
+    {
+      "titulo": "Armored Core VI: Fires of Rubicon",
+      "anio": "2023",
+      "mes": "Agosto",
+      "fechaOrden": "2023-08-25",
+      "fechaFormateada": "25/08/2023",
+      "plataformas": "Steam",
+      "desarrollador": "FromSoftware",
+      "distribuidor": "Bandai Namco Entertainment",
+      "imagen": "armored-core-vi-fires-of-rubicon.jpeg"
     }
   ],
   "tbd": [
@@ -2173,15 +2184,6 @@
       "desarrollador": "FromSoftware",
       "distribuidor": "Bandai Namco Entertainment",
       "imagen": "armored-core-prisoners-vigil.jpeg"
-    },
-    {
-      "titulo": "Armored Core VI: Fires of Rubicon",
-      "anio": "TBD",
-      "fechaFormateada": "Por Anunciar",
-      "plataformas": "Steam",
-      "desarrollador": "FromSoftware",
-      "distribuidor": "Bandai Namco Entertainment",
-      "imagen": "armored-core-vi-fires-of-rubicon.jpeg"
     }
   ],
   "goty": [
