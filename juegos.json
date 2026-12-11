@@ -1676,6 +1676,17 @@
       "desarrollador": "NetherRealm Studios, QLOC",
       "distribuidor": "Warner Bros. Games",
       "imagen": "mortal-kombat-1-new.jfif"
+    },
+    {
+      "titulo": "Clutch",
+      "anio": "2027",
+      "mes": "Marzo",
+      "fechaOrden": "2027-03-08",
+      "fechaFormateada": "08/03/2027",
+      "plataformas": "Steam, PS5",
+      "desarrollador": "Maverick Games",
+      "distribuidor": "Focus Entertainment",
+      "imagen": "clutch.avif"
     }
   ],
   "tbd": [
