@@ -1912,6 +1912,17 @@
       "desarrollador": "LucasArts",
       "distribuidor": "LucasArts",
       "imagen": "star-wars-the-force-unleashed-ii.png"
+    },
+    {
+      "titulo": "Star Wars: The Force Unleashed",
+      "anio": "2008",
+      "mes": "Septiembre",
+      "fechaOrden": "2008-09-16",
+      "fechaFormateada": "16/09/2008",
+      "plataformas": "Steam",
+      "desarrollador": "LucasArts",
+      "distribuidor": "LucasArts",
+      "imagen": "default.jpg"
     }
   ],
   "tbd": [
