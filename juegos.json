@@ -1599,6 +1599,17 @@
       "desarrollador": "Aspyr",
       "distribuidor": "Aspyr",
       "imagen": "neverwinter-nights-2-enhanced.avif"
+    },
+    {
+      "titulo": "Injustice 2",
+      "anio": "2017",
+      "mes": "Noviembre",
+      "fechaOrden": "2017-11-14",
+      "fechaFormateada": "14/11/2017",
+      "plataformas": "Steam",
+      "desarrollador": "NetherRealm Studios, QLOC",
+      "distribuidor": "Warner Bros. Interactive Entertainment",
+      "imagen": "injustice-2.avif"
     }
   ],
   "tbd": [
