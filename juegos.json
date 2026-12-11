@@ -1960,6 +1960,15 @@
       "desarrollador": "Ghost Story Games",
       "distribuidor": "Ghost Story Games",
       "imagen": "judas.avif"
+    },
+    {
+      "titulo": "The Simpsons™: Hit & Run",
+      "anio": "2027",
+      "fechaFormateada": "Por Anunciar",
+      "plataformas": "Steam",
+      "desarrollador": "Beenox",
+      "distribuidor": "Activision",
+      "imagen": "simpsons-hit-and-run-remaster.avif"
     }
   ],
   "goty": [
