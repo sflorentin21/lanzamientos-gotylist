@@ -1951,6 +1951,15 @@
       "desarrollador": "Bethesda Game Studios",
       "distribuidor": "Bethesda Softworks",
       "imagen": "default.jpg"
+    },
+    {
+      "titulo": "Judas",
+      "anio": "TBD",
+      "fechaFormateada": "Por Anunciar",
+      "plataformas": "Steam",
+      "desarrollador": "Ghost Story Games",
+      "distribuidor": "Ghost Story Games",
+      "imagen": "judas.avif"
     }
   ],
   "goty": [
