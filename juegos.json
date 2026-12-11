@@ -1731,6 +1731,17 @@
       "desarrollador": "Valve",
       "distribuidor": "Valve, Electronic Arts",
       "imagen": "left-4-dead-2.jpeg"
+    },
+    {
+      "titulo": "Persona 5 Royal",
+      "anio": "2022",
+      "mes": "Octubre",
+      "fechaOrden": "2022-10-20",
+      "fechaFormateada": "20/10/2022",
+      "plataformas": "Steam",
+      "desarrollador": "P-Studio",
+      "distribuidor": "Atlus, Sega",
+      "imagen": "persona-5-royal.avif"
     }
   ],
   "tbd": [
