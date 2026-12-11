@@ -1571,6 +1571,17 @@
       "desarrollador": "Hexworks",
       "distribuidor": "CI Games, PLAION",
       "imagen": "lords of the fallen ii.jpg"
+    },
+    {
+      "titulo": "Injustice 3",
+      "anio": "2027",
+      "mes": "Abril",
+      "fechaOrden": "2027-04-27",
+      "fechaFormateada": "27/04/2027",
+      "plataformas": "Steam",
+      "desarrollador": "NetherRealm Studios, QLOC",
+      "distribuidor": "Warner Bros. Games",
+      "imagen": "injustice-3.jpeg"
     }
   ],
   "tbd": [
@@ -1904,15 +1915,6 @@
       "desarrollador": "Netmarble Neo",
       "distribuidor": "Netmarble",
       "imagen": "bloomwalker.avif"
-    },
-    {
-      "titulo": "Injustice 3",
-      "anio": "TBD",
-      "fechaFormateada": "Por Anunciar",
-      "plataformas": "Steam",
-      "desarrollador": "NetherRealm Studios, QLOC",
-      "distribuidor": "Warner Bros. Games",
-      "imagen": "injustice-3.jpeg"
     },
     {
       "titulo": "The Eternal Life of Goldman",
