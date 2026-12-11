@@ -1621,6 +1621,17 @@
       "desarrollador": "NetherRealm Studios",
       "distribuidor": "Warner Bros. Games",
       "imagen": "injustice-gods-among-us.jpg"
+    },
+    {
+      "titulo": "Injustice: Gods Among Us – Ultimate Edition",
+      "anio": "2013",
+      "mes": "Noviembre",
+      "fechaOrden": "2013-11-12",
+      "fechaFormateada": "12/11/2013",
+      "plataformas": "Steam",
+      "desarrollador": "NetherRealm Studios, High Voltage Software",
+      "distribuidor": "Warner Bros. Games",
+      "imagen": "injustice-1.jpg"
     }
   ],
   "tbd": [
