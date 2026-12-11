@@ -1537,6 +1537,17 @@
       "desarrollador": "Vanillaware",
       "distribuidor": "Atlus, Sega",
       "imagen": "13-sentinels.jpg"
+    },
+    {
+      "titulo": "Spyro - A Realm Beyond",
+      "anio": "2027",
+      "mes": "Abril",
+      "fechaOrden": "2027-04-02",
+      "fechaFormateada": "02/04/2027",
+      "plataformas": "Steam",
+      "desarrollador": "Toys for Bob",
+      "distribuidor": "Activision",
+      "imagen": "spyro-a-realm-beyond-final.avif"
     }
   ],
   "tbd": [
@@ -1742,15 +1753,6 @@
       "plataformas": "Steam",
       "desarrollador": "P-Studio",
       "imagen": "null"
-    },
-    {
-      "titulo": "Spyro - A Realm Beyond",
-      "anio": "TBD",
-      "fechaFormateada": "Por Anunciar",
-      "plataformas": "Steam",
-      "desarrollador": "Toys for Bob",
-      "distribuidor": "",
-      "imagen": "spyro-a-real-beyond.avif"
     },
     {
       "titulo": "Divinity ",
