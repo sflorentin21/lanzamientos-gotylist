@@ -1843,6 +1843,17 @@
       "desarrollador": "FromSoftware, Japan Studio",
       "distribuidor": "Sony Computer Entertainment",
       "imagen": "bloodborne-the-old-hunters.avif"
+    },
+    {
+      "titulo": "Mass Effect",
+      "anio": "2008",
+      "mes": "Mayo",
+      "fechaOrden": "2008-05-28",
+      "fechaFormateada": "28/05/2008",
+      "plataformas": "Steam",
+      "desarrollador": "BioWare",
+      "distribuidor": "Electronic Arts",
+      "imagen": "mass-effect.jpg"
     }
   ],
   "tbd": [
