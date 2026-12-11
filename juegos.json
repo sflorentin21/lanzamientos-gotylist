@@ -1698,6 +1698,17 @@
       "desarrollador": "KT Racing",
       "distribuidor": "Nacon",
       "imagen": "test-drive-unlimited-solar-crown.avif"
+    },
+    {
+      "titulo": "Back 4 Blood",
+      "anio": "2021",
+      "mes": "Octubre",
+      "fechaOrden": "2021-10-12",
+      "fechaFormateada": "12/10/2021",
+      "plataformas": "Steam, PS5",
+      "desarrollador": "Turtle Rock Studios",
+      "distribuidor": "Warner Bros. Games",
+      "imagen": "back-4-blood.jpg"
     }
   ],
   "tbd": [
