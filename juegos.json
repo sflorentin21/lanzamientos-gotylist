@@ -1939,6 +1939,17 @@
       "desarrollador": "Capcom",
       "distribuidor": "Capcom",
       "imagen": "monster-hunter-generations-ultimate.avif"
+    },
+    {
+      "titulo": "Spyro™ Reignited Trilogy",
+      "anio": "2018",
+      "mes": "Noviembre",
+      "fechaOrden": "2018-11-13",
+      "fechaFormateada": "13/11/2018",
+      "plataformas": "Steam. PS4",
+      "desarrollador": "Toys for Bob, Sanzaru Games, Iron Galaxy",
+      "distribuidor": "Activision",
+      "imagen": "spyo-reignited-trilogy.avif"
     }
   ],
   "tbd": [
