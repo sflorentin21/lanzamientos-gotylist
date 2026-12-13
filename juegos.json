@@ -2046,6 +2046,17 @@
       "desarrollador": "4A Games",
       "distribuidor": "Deep Silver",
       "imagen": "metro-exodus.avif"
+    },
+    {
+      "titulo": "Gran Turismo",
+      "anio": "1998",
+      "mes": "Mayo",
+      "fechaOrden": "1998-05-12",
+      "fechaFormateada": "12/05/1998",
+      "plataformas": "PS1",
+      "desarrollador": "Polyphony Digital",
+      "distribuidor": "Sony Computer Entertainment",
+      "imagen": "gran-turismo.jpg"
     }
   ],
   "tbd": [
@@ -2454,15 +2465,6 @@
       "desarrollador": "FromSoftware",
       "distribuidor": "Bandai Namco Entertainment",
       "imagen": "armored-core-prisoners-vigil.jpeg"
-    },
-    {
-      "titulo": "Gran Turismo",
-      "anio": "TBD",
-      "fechaFormateada": "Por Anunciar",
-      "plataformas": "PS1",
-      "desarrollador": "Polyphony Digital",
-      "distribuidor": "Sony Computer Entertainment",
-      "imagen": "gran-turismo.jpg"
     }
   ],
   "goty": [
