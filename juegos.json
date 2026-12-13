@@ -1983,6 +1983,17 @@
       "desarrollador": "BioWare",
       "distribuidor": "Electronic Arts",
       "imagen": "dargon-age-ii.jpeg"
+    },
+    {
+      "titulo": "Dragon Age - Inquisition",
+      "anio": "2014",
+      "mes": "Noviembre",
+      "fechaOrden": "2014-11-18",
+      "fechaFormateada": "18/11/2014",
+      "plataformas": "Steam",
+      "desarrollador": "BioWare",
+      "distribuidor": "Electronic Arts",
+      "imagen": "dragon-age-inquisition.avif"
     }
   ],
   "tbd": [
