@@ -1961,6 +1961,17 @@
       "desarrollador": "Valve",
       "distribuidor": "Valve",
       "imagen": "counter-strike-2.jpeg"
+    },
+    {
+      "titulo": "Dragon Age: Origins",
+      "anio": "2009",
+      "mes": "Noviembre",
+      "fechaOrden": "2009-11-03",
+      "fechaFormateada": "03/11/2009",
+      "plataformas": "Steam",
+      "desarrollador": "BioWare ",
+      "distribuidor": "Electronic Arts",
+      "imagen": "dargon-age-origins.jpeg"
     }
   ],
   "tbd": [
