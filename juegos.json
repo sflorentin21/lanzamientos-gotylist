@@ -2068,6 +2068,17 @@
       "desarrollador": "FromSoftware",
       "distribuidor": "Bandai Namco Entertainment",
       "imagen": "dark-souls-iii.jpg"
+    },
+    {
+      "titulo": "Dark Souls III: The Ringed City",
+      "anio": "2017",
+      "mes": "Marzo",
+      "fechaOrden": "2017-03-27",
+      "fechaFormateada": "27/03/2017",
+      "plataformas": "Steam",
+      "desarrollador": "FromSoftware",
+      "distribuidor": "Bandai Namco Entertainment",
+      "imagen": "dark-souls-iii-the-ringed-city.avif"
     }
   ],
   "tbd": [
