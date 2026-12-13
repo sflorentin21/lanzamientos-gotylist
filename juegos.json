@@ -2007,6 +2007,17 @@
       "desarrollador": "BioWare",
       "distribuidor": "Electronic Arts",
       "imagen": "dragon-age-the.veilguard.avif"
+    },
+    {
+      "titulo": "Metro 2033 Redux",
+      "anio": "2014",
+      "mes": "Agosto",
+      "fechaOrden": "2014-08-26",
+      "fechaFormateada": "26/08/2014",
+      "plataformas": "Steam",
+      "desarrollador": "4A Games",
+      "distribuidor": "Deep Silver",
+      "imagen": "metro-2033-redux.avif"
     }
   ],
   "tbd": [
