@@ -1950,6 +1950,17 @@
       "desarrollador": "Toys for Bob, Sanzaru Games, Iron Galaxy",
       "distribuidor": "Activision",
       "imagen": "spyo-reignited-trilogy.avif"
+    },
+    {
+      "titulo": "Counter-Strike 2",
+      "anio": "2023",
+      "mes": "Septiembre",
+      "fechaOrden": "2023-09-27",
+      "fechaFormateada": "27/09/2023",
+      "plataformas": "Steam",
+      "desarrollador": "Valve",
+      "distribuidor": "Valve",
+      "imagen": "counter-strike-2.jpeg"
     }
   ],
   "tbd": [
