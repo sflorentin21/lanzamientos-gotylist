@@ -2057,6 +2057,17 @@
       "desarrollador": "Polyphony Digital",
       "distribuidor": "Sony Computer Entertainment",
       "imagen": "gran-turismo.jpg"
+    },
+    {
+      "titulo": "Dark Souls III",
+      "anio": "2016",
+      "mes": "Abril",
+      "fechaOrden": "2016-04-12",
+      "fechaFormateada": "12/04/2016",
+      "plataformas": "Steam",
+      "desarrollador": "FromSoftware",
+      "distribuidor": "Bandai Namco Entertainment",
+      "imagen": "dark-souls-iii.jpg"
     }
   ],
   "tbd": [
