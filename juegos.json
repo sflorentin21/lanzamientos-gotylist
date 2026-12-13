@@ -1994,6 +1994,17 @@
       "desarrollador": "BioWare",
       "distribuidor": "Electronic Arts",
       "imagen": "dragon-age-inquisition.avif"
+    },
+    {
+      "titulo": "Dragon Age: The Veilguard",
+      "anio": "2024",
+      "mes": "Octubre",
+      "fechaOrden": "2024-10-31",
+      "fechaFormateada": "31/10/2024",
+      "plataformas": "Steam",
+      "desarrollador": "BioWare",
+      "distribuidor": "Electronic Arts",
+      "imagen": "dragon-age-the.veilguard.avif"
     }
   ],
   "tbd": [
