@@ -1972,6 +1972,17 @@
       "desarrollador": "BioWare ",
       "distribuidor": "Electronic Arts",
       "imagen": "dargon-age-origins.jpeg"
+    },
+    {
+      "titulo": "Dragon Age II",
+      "anio": "2011",
+      "mes": "Marzo",
+      "fechaOrden": "2011-03-08",
+      "fechaFormateada": "08/03/2011",
+      "plataformas": "Steam",
+      "desarrollador": "BioWare",
+      "distribuidor": "Electronic Arts",
+      "imagen": "dargon-age-ii.jpeg"
     }
   ],
   "tbd": [
