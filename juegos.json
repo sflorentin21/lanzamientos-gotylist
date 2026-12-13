@@ -2454,6 +2454,15 @@
       "desarrollador": "FromSoftware",
       "distribuidor": "Bandai Namco Entertainment",
       "imagen": "armored-core-prisoners-vigil.jpeg"
+    },
+    {
+      "titulo": "Gran Turismo",
+      "anio": "TBD",
+      "fechaFormateada": "Por Anunciar",
+      "plataformas": "PS1",
+      "desarrollador": "Polyphony Digital",
+      "distribuidor": "Sony Computer Entertainment",
+      "imagen": "gran-turismo.jpg"
     }
   ],
   "goty": [
