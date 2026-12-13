@@ -2029,6 +2029,17 @@
       "desarrollador": "4A Games",
       "distribuidor": "Deep Silver",
       "imagen": "metro-last-light.avif"
+    },
+    {
+      "titulo": "Metro Exodus",
+      "anio": "2019",
+      "mes": "Febrero",
+      "fechaOrden": "2019-02-15",
+      "fechaFormateada": "15/02/2019",
+      "plataformas": "Steam",
+      "desarrollador": "4A Games",
+      "distribuidor": "Deep Silver",
+      "imagen": "metro-exodus.avif"
     }
   ],
   "tbd": [
