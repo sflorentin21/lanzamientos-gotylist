@@ -2079,6 +2079,17 @@
       "desarrollador": "FromSoftware",
       "distribuidor": "Bandai Namco Entertainment",
       "imagen": "dark-souls-iii-the-ringed-city.avif"
+    },
+    {
+      "titulo": "Dark Souls III: Ashes of Ariandel",
+      "anio": "2016",
+      "mes": "Octubre",
+      "fechaOrden": "2016-10-24",
+      "fechaFormateada": "24/10/2016",
+      "plataformas": "Steam",
+      "desarrollador": "FromSoftware",
+      "distribuidor": "Bandai Namco Entertainment",
+      "imagen": "dark-souls-iii-ashes-of-ariandel.avif"
     }
   ],
   "tbd": [
