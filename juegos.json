@@ -2101,6 +2101,17 @@
       "desarrollador": "Toylogic, Square Enix",
       "distribuidor": "Square Enix",
       "imagen": "nier-replicant-ver-1.22.jpg"
+    },
+    {
+      "titulo": "NieR: Automata",
+      "anio": "2017",
+      "mes": "Marzo",
+      "fechaOrden": "2017-03-07",
+      "fechaFormateada": "07/03/2017",
+      "plataformas": "Steam",
+      "desarrollador": "PlatinumGames",
+      "distribuidor": "Square Enix",
+      "imagen": "nier-automata.jpg"
     }
   ],
   "tbd": [
