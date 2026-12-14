@@ -2312,6 +2312,17 @@
       "desarrollador": "Larian Studios",
       "distribuidor": "Larian Studios",
       "imagen": "divinity-original-sin-ii-definitive-edition-alt.avif"
+    },
+    {
+      "titulo": "Divinity: Original Sin - Enhanced Edition",
+      "anio": "2015",
+      "mes": "Octubre",
+      "fechaOrden": "2015-10-27",
+      "fechaFormateada": "27/10/2015",
+      "plataformas": "Steam",
+      "desarrollador": "Larian Studios",
+      "distribuidor": "Larian Studios, Focus Entertainment",
+      "imagen": "divinty-original-sin-enhanced-edition.avif"
     }
   ],
   "tbd": [
