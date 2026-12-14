@@ -2191,6 +2191,17 @@
       "desarrollador": "Bluepoint Games, Japan Studio",
       "distribuidor": "Sony Interactive Entertainment",
       "imagen": "demons-souls-remake.jpg"
+    },
+    {
+      "titulo": "Shadow of the Colossus",
+      "anio": "2018",
+      "mes": "Febrero",
+      "fechaOrden": "2018-02-06",
+      "fechaFormateada": "06/02/2018",
+      "plataformas": "PS4",
+      "desarrollador": "Bluepoint Games",
+      "distribuidor": "Sony Interactive Entertainment",
+      "imagen": "shadow-of-the-colossus-remake.avif"
     }
   ],
   "tbd": [
