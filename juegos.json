@@ -2213,6 +2213,17 @@
       "desarrollador": "Bluepoint Games",
       "distribuidor": "Sony Computer Entertainment",
       "imagen": "gravity-rush-remastered.jpg"
+    },
+    {
+      "titulo": "Uncharted: The Nathan Drake Collection",
+      "anio": "2015",
+      "mes": "Octubre",
+      "fechaOrden": "2015-10-09",
+      "fechaFormateada": "09/10/2015",
+      "plataformas": "Sony Computer Entertainment",
+      "desarrollador": "Bluepoint Games",
+      "distribuidor": "PS4",
+      "imagen": "uncharted-nathan-drake-collection.jpg"
     }
   ],
   "tbd": [
