@@ -2134,6 +2134,17 @@
       "desarrollador": "PlatinumGames",
       "distribuidor": "Sega, Nintendo",
       "imagen": "bayonetta-alt.avif"
+    },
+    {
+      "titulo": "Bayonetta 2",
+      "anio": "2014",
+      "mes": "Octubre",
+      "fechaOrden": "2014-10-24",
+      "fechaFormateada": "24/10/2014",
+      "plataformas": "Switch",
+      "desarrollador": "PlatinumGames ",
+      "distribuidor": "Nintendo ",
+      "imagen": "bayonetta-2.jpg"
     }
   ],
   "tbd": [
@@ -2542,15 +2553,6 @@
       "desarrollador": "FromSoftware",
       "distribuidor": "Bandai Namco Entertainment",
       "imagen": "armored-core-prisoners-vigil.jpeg"
-    },
-    {
-      "titulo": "Bayonetta 2",
-      "anio": "TBD",
-      "fechaFormateada": "Por Anunciar",
-      "plataformas": "Switch",
-      "desarrollador": "PlatinumGames ",
-      "distribuidor": "Nintendo ",
-      "imagen": "bayonetta-2.jpg"
     }
   ],
   "goty": [
