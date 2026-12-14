@@ -2235,6 +2235,17 @@
       "desarrollador": "Polyphony Digital",
       "distribuidor": "Sony Interactive Entertainment",
       "imagen": "gran.turismo-7.avif"
+    },
+    {
+      "titulo": "Gran Turismo Sport",
+      "anio": "2017",
+      "mes": "Octubre",
+      "fechaOrden": "2017-10-17",
+      "fechaFormateada": "17/10/2017",
+      "plataformas": "PS4",
+      "desarrollador": "Polyphony Digital",
+      "distribuidor": "Sony Interactive Entertainment",
+      "imagen": "gran-turismo-sport.jpg"
     }
   ],
   "tbd": [
