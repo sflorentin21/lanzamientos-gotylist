@@ -2167,6 +2167,17 @@
       "desarrollador": "Team Ninja, PlatinumGames, YUKE'S",
       "distribuidor": "Xbox Game Studios",
       "imagen": "ninja-gaiden-4.avif"
+    },
+    {
+      "titulo": "Bayonetta Origins: Cereza and the Lost Demon",
+      "anio": "2023",
+      "mes": "Marzo",
+      "fechaOrden": "2023-03-17",
+      "fechaFormateada": "17/03/2023",
+      "plataformas": "Switch",
+      "desarrollador": "PlatinumGames",
+      "distribuidor": "Nintendo",
+      "imagen": "bayonetta-cereza-and-the-lost-demon.jpg"
     }
   ],
   "tbd": [
