@@ -2123,6 +2123,17 @@
       "desarrollador": "PlatinumGames, Kojima Productions",
       "distribuidor": "Konami",
       "imagen": "metal-gear-rising-revengeance.jpeg"
+    },
+    {
+      "titulo": "Bayonetta",
+      "anio": "2017",
+      "mes": "Abril",
+      "fechaOrden": "2017-04-11",
+      "fechaFormateada": "11/04/2017",
+      "plataformas": "Steam",
+      "desarrollador": "PlatinumGames",
+      "distribuidor": "Sega, Nintendo",
+      "imagen": "bayonetta.avif"
     }
   ],
   "tbd": [
