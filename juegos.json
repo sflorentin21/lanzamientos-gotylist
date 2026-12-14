@@ -2279,6 +2279,17 @@
       "desarrollador": "Polyphony Digital",
       "distribuidor": "Sony Computer Entertainment",
       "imagen": "gran-turismo-6.jpg"
+    },
+    {
+      "titulo": "Gran Turismo 2",
+      "anio": "1999",
+      "mes": "Diciembre",
+      "fechaOrden": "1999-12-16",
+      "fechaFormateada": "16/12/1999",
+      "plataformas": "PS1",
+      "desarrollador": "Polyphony Digital",
+      "distribuidor": "Sony Computer Entertainment",
+      "imagen": "gran-turismo-2.jpg"
     }
   ],
   "tbd": [
