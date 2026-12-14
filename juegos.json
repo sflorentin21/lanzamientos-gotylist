@@ -2180,6 +2180,17 @@
       "desarrollador": "PlatinumGames",
       "distribuidor": "Nintendo",
       "imagen": "bayonetta-cereza-and-the-lost-demon.jpg"
+    },
+    {
+      "titulo": "Demon's Souls",
+      "anio": "2020",
+      "mes": "Noviembre",
+      "fechaOrden": "2020-11-19",
+      "fechaFormateada": "19/11/2020",
+      "plataformas": "PS5",
+      "desarrollador": "Bluepoint Games, Japan Studio",
+      "distribuidor": "Sony Interactive Entertainment",
+      "imagen": "demons-souls-remake.jpg"
     }
   ],
   "tbd": [
