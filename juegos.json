@@ -2246,6 +2246,17 @@
       "desarrollador": "Polyphony Digital",
       "distribuidor": "Sony Interactive Entertainment",
       "imagen": "gran-turismo-sport.jpg"
+    },
+    {
+      "titulo": "Gran Turismo 3: A-Spec",
+      "anio": "2001",
+      "mes": "Julio",
+      "fechaOrden": "2001-07-10",
+      "fechaFormateada": "10/07/2001",
+      "plataformas": "PS2",
+      "desarrollador": "Polyphony Digital",
+      "distribuidor": "Sony Computer Entertainment",
+      "imagen": "gran-turismo-3.jpg"
     }
   ],
   "tbd": [
