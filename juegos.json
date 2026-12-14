@@ -2145,6 +2145,17 @@
       "desarrollador": "PlatinumGames ",
       "distribuidor": "Nintendo ",
       "imagen": "bayonetta-2.jpg"
+    },
+    {
+      "titulo": "Bayonetta 3",
+      "anio": "2022",
+      "mes": "Octubre",
+      "fechaOrden": "2022-10-28",
+      "fechaFormateada": "28/10/2022",
+      "plataformas": "Switch",
+      "desarrollador": "PlatinumGames",
+      "distribuidor": "Nintendo ",
+      "imagen": "default.jpg"
     }
   ],
   "tbd": [
