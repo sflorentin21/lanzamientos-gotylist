@@ -2202,6 +2202,17 @@
       "desarrollador": "Bluepoint Games",
       "distribuidor": "Sony Interactive Entertainment",
       "imagen": "shadow-of-the-colossus-remake.avif"
+    },
+    {
+      "titulo": "Gravity Rush Remastered",
+      "anio": "2016",
+      "mes": "Febrero",
+      "fechaOrden": "2016-02-02",
+      "fechaFormateada": "02/02/2016",
+      "plataformas": "PS4",
+      "desarrollador": "Bluepoint Games",
+      "distribuidor": "Sony Computer Entertainment",
+      "imagen": "gravity-rush-remastered.jpg"
     }
   ],
   "tbd": [
