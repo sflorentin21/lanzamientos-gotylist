@@ -2090,6 +2090,17 @@
       "desarrollador": "FromSoftware",
       "distribuidor": "Bandai Namco Entertainment",
       "imagen": "dark-souls-iii-ashes-of-ariandel.avif"
+    },
+    {
+      "titulo": "NieR Replicant ver.1.22474487139",
+      "anio": "2021",
+      "mes": "Abril",
+      "fechaOrden": "2021-04-23",
+      "fechaFormateada": "23/04/2021",
+      "plataformas": "Steam",
+      "desarrollador": "Toylogic, Square Enix",
+      "distribuidor": "Square Enix",
+      "imagen": "nier-replicant-ver-1.22.jpg"
     }
   ],
   "tbd": [
