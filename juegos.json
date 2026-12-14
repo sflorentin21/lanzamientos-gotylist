@@ -2357,6 +2357,17 @@
       "desarrollador": "Blizzard Entertainment",
       "distribuidor": "Blizzard Entertainment",
       "imagen": "diablo-iv-vessel-of-hatred.avif"
+    },
+    {
+      "titulo": "StarCraft: Brood War",
+      "anio": "1998",
+      "mes": "Diciembre",
+      "fechaOrden": "1998-12-18",
+      "fechaFormateada": "18/12/1998",
+      "plataformas": "Windows",
+      "desarrollador": "Blizzard Entertainment, Saffire",
+      "distribuidor": "Blizzard Entertainment",
+      "imagen": "starcraft-brood-war.jpeg"
     }
   ],
   "tbd": [
