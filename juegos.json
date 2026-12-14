@@ -2224,6 +2224,17 @@
       "desarrollador": "Bluepoint Games",
       "distribuidor": "Sony Computer Entertainment",
       "imagen": "uncharted-nathan-drake-collection.jpg"
+    },
+    {
+      "titulo": "Gran Turismo 7",
+      "anio": "2022",
+      "mes": "Marzo",
+      "fechaOrden": "2022-03-04",
+      "fechaFormateada": "04/03/2022",
+      "plataformas": "PS4, PS5",
+      "desarrollador": "Polyphony Digital",
+      "distribuidor": "Sony Interactive Entertainment",
+      "imagen": "gran.turismo-7.avif"
     }
   ],
   "tbd": [
