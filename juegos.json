@@ -2268,6 +2268,17 @@
       "desarrollador": "Polyphony Digital",
       "distribuidor": "Sony Computer Entertainment",
       "imagen": "default.jpg"
+    },
+    {
+      "titulo": "Gran Turismo 6",
+      "anio": "2013",
+      "mes": "Diciembre",
+      "fechaOrden": "2013-12-06",
+      "fechaFormateada": "06/12/2013",
+      "plataformas": "PS3",
+      "desarrollador": "Polyphony Digital",
+      "distribuidor": "Sony Computer Entertainment",
+      "imagen": "gran-turismo-6.jpg"
     }
   ],
   "tbd": [
