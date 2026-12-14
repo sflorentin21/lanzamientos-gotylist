@@ -2112,6 +2112,17 @@
       "desarrollador": "PlatinumGames",
       "distribuidor": "Square Enix",
       "imagen": "nier-automata.jpg"
+    },
+    {
+      "titulo": "Metal Gear Rising: Revengeance",
+      "anio": "2014",
+      "mes": "Enero",
+      "fechaOrden": "2014-01-09",
+      "fechaFormateada": "09/01/2014",
+      "plataformas": "Steam",
+      "desarrollador": "PlatinumGames, Kojima Productions",
+      "distribuidor": "Konami",
+      "imagen": "metal-gear-rising-revengeance.jpeg"
     }
   ],
   "tbd": [
