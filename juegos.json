@@ -2257,6 +2257,17 @@
       "desarrollador": "Polyphony Digital",
       "distribuidor": "Sony Computer Entertainment",
       "imagen": "gran-turismo-3.jpg"
+    },
+    {
+      "titulo": "Gran Turismo 4",
+      "anio": "2005",
+      "mes": "Febrero",
+      "fechaOrden": "2005-02-22",
+      "fechaFormateada": "22/02/2005",
+      "plataformas": "PS2",
+      "desarrollador": "Polyphony Digital",
+      "distribuidor": "Sony Computer Entertainment",
+      "imagen": "default.jpg"
     }
   ],
   "tbd": [
