@@ -2323,6 +2323,17 @@
       "desarrollador": "Larian Studios",
       "distribuidor": "Larian Studios, Focus Entertainment",
       "imagen": "divinty-original-sin-enhanced-edition.avif"
+    },
+    {
+      "titulo": "StarCraft",
+      "anio": "1998",
+      "mes": "Marzo",
+      "fechaOrden": "1998-03-31",
+      "fechaFormateada": "31/03/1998",
+      "plataformas": "Windows",
+      "desarrollador": "Blizzard Entertainment",
+      "distribuidor": "Blizzard Entertainment",
+      "imagen": "starcraft.jpg"
     }
   ],
   "tbd": [
