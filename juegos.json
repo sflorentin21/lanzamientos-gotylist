@@ -2335,6 +2335,17 @@
       "desarrollador": "Blizzard Entertainment",
       "distribuidor": "Blizzard Entertainment",
       "imagen": "starcraft.jpg"
+    },
+    {
+      "titulo": "Diablo IV",
+      "anio": "2023",
+      "mes": "Junio",
+      "fechaOrden": "2023-06-06",
+      "fechaFormateada": "06/06/2023",
+      "plataformas": "Steam",
+      "desarrollador": "Blizzard Entertainment",
+      "distribuidor": "Blizzard Entertainment",
+      "imagen": "diablo-iv.jpg"
     }
   ],
   "tbd": [
