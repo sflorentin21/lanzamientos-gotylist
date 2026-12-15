@@ -1772,6 +1772,9 @@
     },
     {
       "titulo": "Left 4 Dead",
+      "serie": "Left 4 Dead",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2008",
       "mes": "Noviembre",
       "fechaOrden": "2008-11-17",
