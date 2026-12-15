@@ -2320,6 +2320,9 @@
     },
     {
       "titulo": "Gran Turismo 3: A-Spec",
+      "serie": "Gran Turismo",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2001",
       "mes": "Julio",
       "fechaOrden": "2001-07-10",
