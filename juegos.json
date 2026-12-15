@@ -1574,6 +1574,9 @@
     },
     {
       "titulo": "Max Payne 3",
+      "serie": "Max Payne",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2012",
       "mes": "Mayo",
       "fechaOrden": "2012-05-15",
