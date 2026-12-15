@@ -1676,6 +1676,9 @@
     },
     {
       "titulo": "Injustice God Among Us",
+      "serie": "Injustice",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2013",
       "mes": "Abril",
       "fechaOrden": "2013-04-16",
