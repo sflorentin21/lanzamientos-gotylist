@@ -1127,13 +1127,14 @@
       "titulo": "Metroid Dread",
       "serie": "Metroid",
       "tipo": "G",
+      "juegoBase": "",
       "anio": "2021",
       "mes": "Octubre",
       "fechaOrden": "2021-10-08",
       "fechaFormateada": "08/10/2021",
       "plataformas": "Nintendo Switch",
       "desarrollador": "Nintendo",
-      "distribuidor": "",
+      "distribuidor": "Nintendo",
       "imagen": "metroid-dread.avif"
     },
     {
