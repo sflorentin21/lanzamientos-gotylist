@@ -2115,6 +2115,9 @@
     },
     {
       "titulo": "Gran Turismo",
+      "serie": "Gran Turismo",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "1998",
       "mes": "Mayo",
       "fechaOrden": "1998-05-12",
