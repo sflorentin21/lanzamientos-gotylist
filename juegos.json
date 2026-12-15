@@ -2447,6 +2447,19 @@
       "desarrollador": "Capcom",
       "distribuidor": "Capcom",
       "imagen": "resident-evil-requiem-echoes-of-spencer.jpeg"
+    },
+    {
+      "titulo": "Forza Horizon 6: Racers Paradise",
+      "serie": "Forza",
+      "tipo": "DLC",
+      "anio": "2027",
+      "mes": "Enero",
+      "fechaOrden": "2027-01-21",
+      "fechaFormateada": "21/01/2027",
+      "plataformas": "Steam",
+      "desarrollador": "Playground Games",
+      "distribuidor": "Xbox Game Studios",
+      "imagen": "forza-horizon-6-racers-paradise.jpg"
     }
   ],
   "tbd": [
