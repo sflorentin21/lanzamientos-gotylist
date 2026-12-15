@@ -2727,10 +2727,13 @@
     },
     {
       "titulo": "Threads of Time",
+      "serie": "Threads of Time",
+      "tipo": "G",
       "anio": "2027",
       "fechaFormateada": "Por Anunciar",
       "plataformas": "Nintendo Switch",
       "desarrollador": "Riyo Games",
+      "distribuidor": "Balor Games",
       "imagen": "threads of time.jpg"
     },
     {
