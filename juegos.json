@@ -2334,6 +2334,9 @@
     },
     {
       "titulo": "Gran Turismo 4",
+      "serie": "Gran Turismo",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2005",
       "mes": "Febrero",
       "fechaOrden": "2005-02-22",
