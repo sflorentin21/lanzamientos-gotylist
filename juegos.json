@@ -2460,6 +2460,19 @@
       "desarrollador": "Playground Games",
       "distribuidor": "Xbox Game Studios",
       "imagen": "forza-horizon-6-racers-paradise.jpg"
+    },
+    {
+      "titulo": "Back 4 Blood",
+      "serie": "Back 4 Blood",
+      "tipo": "G",
+      "anio": "2021",
+      "mes": "Octubre",
+      "fechaOrden": "2021-10-12",
+      "fechaFormateada": "12/10/2021",
+      "plataformas": "Steam",
+      "desarrollador": "Turtle Rock Studios",
+      "distribuidor": "Warner Bros. Games",
+      "imagen": "back-4-blood.jpg"
     }
   ],
   "tbd": [
