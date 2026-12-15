@@ -1786,6 +1786,9 @@
     },
     {
       "titulo": "Left 4 Dead 2",
+      "serie": "Left 4 Dead",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2009",
       "mes": "Noviembre",
       "fechaOrden": "2009-11-16",
