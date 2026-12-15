@@ -1440,6 +1440,8 @@
     },
     {
       "titulo": "Cyberpunk 2077",
+      "serie": "Cyberpunk 2077",
+      "tipo": "G",
       "anio": "2020",
       "mes": "Diciembre",
       "fechaOrden": "2020-12-10",
