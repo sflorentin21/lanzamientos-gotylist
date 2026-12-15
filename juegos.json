@@ -1665,6 +1665,9 @@
     },
     {
       "titulo": "Injustice 2",
+      "serie": "Injustice",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2017",
       "mes": "Noviembre",
       "fechaOrden": "2017-11-14",
