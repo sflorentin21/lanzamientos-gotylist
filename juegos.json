@@ -2875,6 +2875,17 @@
       "desarrollador": "FromSoftware",
       "distribuidor": "Bandai Namco Entertainment",
       "imagen": "armored-core-prisoners-vigil.jpeg"
+    },
+    {
+      "titulo": "Dead Rising Wreckoning",
+      "serie": "Dead Rising",
+      "tipo": "G",
+      "anio": "2028",
+      "fechaFormateada": "Por Anunciar",
+      "plataformas": "Steam",
+      "desarrollador": "Capcom",
+      "distribuidor": "Capcom",
+      "imagen": "dead-rising-wreckoning.jpeg"
     }
   ],
   "goty": [
