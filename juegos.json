@@ -2460,6 +2460,19 @@
       "desarrollador": "Playground Games",
       "distribuidor": "Xbox Game Studios",
       "imagen": "forza-horizon-6-racers-paradise.jpg"
+    },
+    {
+      "titulo": "Witchfire",
+      "serie": "Witchfire",
+      "tipo": "G",
+      "anio": "2027",
+      "mes": "Febrero",
+      "fechaOrden": "2027-02-16",
+      "fechaFormateada": "16/02/2027",
+      "plataformas": "Steam",
+      "desarrollador": "The Astronauts",
+      "distribuidor": "The Astronauts",
+      "imagen": "witchfire.jpg"
     }
   ],
   "tbd": [
