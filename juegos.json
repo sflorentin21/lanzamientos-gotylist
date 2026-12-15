@@ -3052,6 +3052,9 @@
     {
       "anio": "2015",
       "titulo": "The Witcher 3 - The Wild Hunt",
+      "serie": "The Witcher 3",
+      "tipo": "G",
+      "juegoBase": "",
       "desarrollador": "CD Projekt Red",
       "distribuidor": "CD Projekt",
       "imagen": "the-witcher-3-wild-hunt.avif"
