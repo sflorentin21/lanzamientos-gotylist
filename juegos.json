@@ -2353,6 +2353,9 @@
     },
     {
       "titulo": "Gran Turismo 2",
+      "serie": "Gran Turismo",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "1999",
       "mes": "Diciembre",
       "fechaOrden": "1999-12-16",
