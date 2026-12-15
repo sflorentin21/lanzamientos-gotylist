@@ -2415,6 +2415,19 @@
       "desarrollador": "Blizzard Entertainment, Saffire",
       "distribuidor": "Blizzard Entertainment",
       "imagen": "starcraft-brood-war.jpeg"
+    },
+    {
+      "titulo": "Resident Evil Requiem: Echoes of Spencer",
+      "serie": "Resident Evil",
+      "tipo": "DLC",
+      "anio": "2027",
+      "mes": "Marzo",
+      "fechaOrden": "2027-03-19",
+      "fechaFormateada": "19/03/2027",
+      "plataformas": "Steam",
+      "desarrollador": "Capcom",
+      "distribuidor": "Capcom",
+      "imagen": "resident-evil-requiem-echoes-of-spencer.jpeg"
     }
   ],
   "tbd": [
