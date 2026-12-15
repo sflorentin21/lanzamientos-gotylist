@@ -1989,6 +1989,9 @@
     },
     {
       "titulo": "Star Wars: The Force Unleashed II",
+      "serie": "Star Wars",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2010",
       "mes": "Octubre",
       "fechaOrden": "2010-10-26",
