@@ -1994,6 +1994,9 @@
     },
     {
       "titulo": "Star Wars: The Force Unleashed",
+      "serie": "Star Wars",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2008",
       "mes": "Septiembre",
       "fechaOrden": "2008-09-16",
