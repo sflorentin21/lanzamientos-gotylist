@@ -2624,10 +2624,13 @@
     },
     {
       "titulo": "Stellar Blade: Blood Rain",
+      "serie": "Stellar Blade",
+      "tipo": "G",
       "anio": "2027",
       "fechaFormateada": "Por Anunciar",
       "plataformas": "Steam",
       "desarrollador": "Shift Up",
+      "distribuidor": "Shift Up",
       "imagen": "null"
     },
     {
