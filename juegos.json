@@ -2064,6 +2064,9 @@
     },
     {
       "titulo": "Dragon Age II",
+      "serie": "Dragon Age",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2011",
       "mes": "Marzo",
       "fechaOrden": "2011-03-08",
