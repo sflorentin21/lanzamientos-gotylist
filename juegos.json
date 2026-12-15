@@ -2664,10 +2664,13 @@
     },
     {
       "titulo": "The Witcher - Remake",
+      "serie": "The Witcher",
+      "tipo": "G",
       "anio": "TBD",
       "fechaFormateada": "Por Anunciar",
       "plataformas": "Steam",
       "desarrollador": "Fool's Theory",
+      "distribuidor": "",
       "imagen": "null"
     },
     {
