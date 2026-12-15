@@ -2473,6 +2473,20 @@
       "desarrollador": "The Astronauts",
       "distribuidor": "The Astronauts",
       "imagen": "witchfire.jpg"
+    },
+    {
+      "titulo": "The Witcher 3: Wild Hunt",
+      "serie": "The Witcher",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2015",
+      "mes": "Mayo",
+      "fechaOrden": "2015-05-19",
+      "fechaFormateada": "19/05/2015",
+      "plataformas": "Steam",
+      "desarrollador": "CD Projekt Red",
+      "distribuidor": "CD Projekt",
+      "imagen": "the-witcher-3-wild-hunt.avif"
     }
   ],
   "tbd": [
