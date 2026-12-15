@@ -1690,6 +1690,9 @@
     },
     {
       "titulo": "Injustice: Gods Among Us – Ultimate Edition",
+      "serie": "Injustice",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2013",
       "mes": "Noviembre",
       "fechaOrden": "2013-11-12",
