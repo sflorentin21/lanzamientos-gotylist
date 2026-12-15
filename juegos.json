@@ -2774,10 +2774,13 @@
     },
     {
       "titulo": "Pokémon Winds",
+      "serie": "Pokémon",
+      "tipo": "G",
       "anio": "2027",
       "fechaFormateada": "Por Anunciar",
       "plataformas": "Nintendo Switch 2",
       "desarrollador": "Nintendo",
+      "distribuidor": "Nintendo",
       "imagen": "default.jpg"
     },
     {
