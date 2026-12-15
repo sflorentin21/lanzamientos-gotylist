@@ -1472,6 +1472,8 @@
     },
     {
       "titulo": "The Witcher",
+      "serie": "The Witcher",
+      "tipo": "G",
       "anio": "2007",
       "mes": "Octubre",
       "fechaOrden": "2007-10-26",
