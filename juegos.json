@@ -420,6 +420,8 @@
     },
     {
       "titulo": "Metroid Ravenous",
+      "serie": "Metroid",
+      "tipo": "G",
       "anio": "2027",
       "mes": "Enero",
       "fechaOrden": "2027-01-28",
