@@ -1695,6 +1695,9 @@
     },
     {
       "titulo": "Mortal Kombat",
+      "serie": "Mortal Kombat",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2011",
       "mes": "Abril",
       "fechaOrden": "2011-04-19",
