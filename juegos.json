@@ -2865,6 +2865,20 @@
       "desarrollador": "CD Projekt Red",
       "distribuidor": "CD Projekt",
       "imagen": "the-witcher-3-wild-hunt.avif"
+    },
+    {
+      "titulo": "StarCraft II: Wings of Liberty",
+      "serie": "StarCraft",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2010",
+      "mes": "Julio",
+      "fechaOrden": "2010-07-27",
+      "fechaFormateada": "27/07/2010",
+      "plataformas": "Windows",
+      "desarrollador": "Blizzard Entertainment",
+      "distribuidor": "Blizzard Entertainment",
+      "imagen": "default.jpg"
     }
   ],
   "tbd": [
