@@ -1724,6 +1724,9 @@
     },
     {
       "titulo": "Mortal Kombat X",
+      "serie": "Mortal Kombat",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2015",
       "mes": "Abril",
       "fechaOrden": "2015-04-14",
