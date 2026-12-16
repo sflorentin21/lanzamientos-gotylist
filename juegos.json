@@ -1188,6 +1188,9 @@
     },
     {
       "titulo": "Panzer Paladin",
+      "serie": "Panzer Paladin",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2020",
       "mes": "Julio",
       "fechaOrden": "2020-07-21",
