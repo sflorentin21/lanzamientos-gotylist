@@ -356,11 +356,16 @@
     },
     {
       "titulo": "Nioh 3",
+      "serie": "Nioh",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2026",
       "mes": "Febrero",
       "fechaOrden": "2026-02-06",
       "fechaFormateada": "06/02/2026",
       "plataformas": "Steam",
+      "desarrollador": "Team Ninja",
+      "distribuidor": "Koei Tecmo",
       "imagen": "nioh3.avif"
     },
     {
