@@ -1724,6 +1724,9 @@
     },
     {
       "titulo": "Dungeons & Dragons Neverwinter Nights 2: Enhanced Edition",
+      "serie": "Dungeons & Dragons",
+      "tipo": "RR",
+      "juegoBase": "Dungeons & Dragons Neverwinter Nights 2",
       "anio": "2025",
       "mes": "Julio",
       "fechaOrden": "2025-07-15",
