@@ -1577,6 +1577,9 @@
     },
     {
       "titulo": "Queen's Domain",
+      "serie": "Queen's Domain",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2026",
       "mes": "Octubre",
       "fechaOrden": "2026-10-30",
