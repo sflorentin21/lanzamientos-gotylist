@@ -1050,6 +1050,9 @@
     },
     {
       "titulo": "Hollow Knight",
+      "serie": "Hollow Knight",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2017",
       "mes": "Febrero",
       "fechaOrden": "2017-02-24",
