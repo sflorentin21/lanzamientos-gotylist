@@ -635,12 +635,16 @@
     },
     {
       "titulo": "Slay the Spire 2 (Early Access)",
+      "serie": "Slay the Spire",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2026",
       "mes": "Marzo",
       "fechaOrden": "2026-03-05",
       "fechaFormateada": "05/03/2026",
       "plataformas": "Steam",
       "desarrollador": "Mega Crit",
+      "distribuidor": "Mega Crit",
       "imagen": "slay the spire II.jpg"
     },
     {
