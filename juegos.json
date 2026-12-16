@@ -1819,6 +1819,9 @@
     },
     {
       "titulo": "Back 4 Blood",
+      "serie": "Back 4 Blood",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2021",
       "mes": "Octubre",
       "fechaOrden": "2021-10-12",
