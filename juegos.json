@@ -1805,6 +1805,9 @@
     },
     {
       "titulo": "Mortal Kombat 1",
+      "serie": "Mortal Kombat",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2023",
       "mes": "Septiembre",
       "fechaOrden": "2023-09-19",
