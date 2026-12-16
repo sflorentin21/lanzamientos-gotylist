@@ -2960,6 +2960,20 @@
       "desarrollador": "FromSoftware",
       "distribuidor": "Bandai Namco Entertainment",
       "imagen": "dark-souls-2.jpg"
+    },
+    {
+      "titulo": "Dark Souls II: The Lost Crowns",
+      "serie": "Dark Souls",
+      "tipo": "DLC",
+      "juegoBase": "Dark Souls II",
+      "anio": "2014",
+      "mes": "Julio",
+      "fechaOrden": "2014-07-22",
+      "fechaFormateada": "22/07/2014",
+      "plataformas": "Steam",
+      "desarrollador": "FromSoftware",
+      "distribuidor": "Bandai Namco Entertainment",
+      "imagen": "default.jpg"
     }
   ],
   "tbd": [
