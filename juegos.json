@@ -919,6 +919,9 @@
     },
     {
       "titulo": "No Rest for the Wicked",
+      "serie": "No Rest for the Wicked",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2027",
       "mes": "Marzo",
       "fechaOrden": "2027-03-01",
