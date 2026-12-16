@@ -1093,6 +1093,9 @@
     },
     {
       "titulo": "Teenage Mutant Ninja Turtles: Shredder's Revenge",
+      "serie": "Teenage Mutant Ninja Turtles",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2022",
       "mes": "Junio",
       "fechaOrden": "2022-06-16",
