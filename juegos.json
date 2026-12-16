@@ -390,11 +390,16 @@
     },
     {
       "titulo": "Mewgenics",
+      "serie": "Mewgenics",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2026",
       "mes": "Febrero",
       "fechaOrden": "2026-02-10",
       "fechaFormateada": "10/02/2026",
       "plataformas": "Steam",
+      "desarrollador": "Edmund McMillen and Tyler Glaiel",
+      "distribuidor": "Edmund McMillen and Tyler Glaiel, Nicalis",
       "imagen": "mewgenics.avif"
     },
     {
