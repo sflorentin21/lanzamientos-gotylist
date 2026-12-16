@@ -564,6 +564,9 @@
     },
     {
       "titulo": "Melty Blood: Twi-Lumina",
+      "serie": "Melty Blood",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2027",
       "mes": "Abril",
       "fechaOrden": "2027-04-22",
