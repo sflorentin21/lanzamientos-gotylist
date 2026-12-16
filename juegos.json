@@ -1114,6 +1114,9 @@
     },
     {
       "titulo": "Cyber Shadow",
+      "serie": "Cyber Shadow",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2021",
       "mes": "Enero",
       "fechaOrden": "2021-01-26",
