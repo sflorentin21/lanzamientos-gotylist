@@ -2134,8 +2134,8 @@
     {
       "titulo": "Counter-Strike 2",
       "serie": "Counter-Strike",
-      "tipo": "G",
-      "juegoBase": "",
+      "tipo": "U",
+      "juegoBase": "Counter-Strike: Global Offensive",
       "anio": "2023",
       "mes": "Septiembre",
       "fechaOrden": "2023-09-27",
