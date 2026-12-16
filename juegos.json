@@ -1068,6 +1068,9 @@
     },
     {
       "titulo": "The Messenger",
+      "serie": "The Messenger",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2018",
       "mes": "Agosto",
       "fechaOrden": "2018-08-30",
