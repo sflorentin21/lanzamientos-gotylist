@@ -1610,6 +1610,9 @@
     },
     {
       "titulo": "Wreckfest 2 (Early Access)",
+      "serie": "Wreckfest",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2025",
       "mes": "Marzo",
       "fechaOrden": "2025-03-20",
