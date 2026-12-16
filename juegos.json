@@ -1333,6 +1333,9 @@
     },
     {
       "titulo": "Warhammer 40,000: Boltgun",
+      "serie": "Warhammer",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2023",
       "mes": "Mayo",
       "fechaOrden": "2023-05-23",
