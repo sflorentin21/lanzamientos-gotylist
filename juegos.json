@@ -774,6 +774,9 @@
     },
     {
       "titulo": "Terminator 2D: NO FATE",
+      "serie": "Terminator",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2025",
       "mes": "Diciembre",
       "fechaOrden": "2025-12-12",
