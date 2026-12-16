@@ -1445,6 +1445,9 @@
     },
     {
       "titulo": "Unicorn Overlord",
+      "serie": "Unicorn Overlord",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2024",
       "mes": "Marzo",
       "fechaOrden": "2024-03-08",
