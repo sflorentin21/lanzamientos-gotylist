@@ -936,12 +936,16 @@
     },
     {
       "titulo": "Hades II",
+      "serie": "Hades",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2025",
       "mes": "Septiembre",
       "fechaOrden": "2025-09-25",
       "fechaFormateada": "25/09/2025",
       "plataformas": "Steam",
       "desarrollador": "Supergiant Games",
+      "distribuidor": "Supergiant Games",
       "imagen": "HadesII.jpg"
     },
     {
