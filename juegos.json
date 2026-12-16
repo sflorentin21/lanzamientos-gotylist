@@ -507,6 +507,9 @@
     },
     {
       "titulo": "Muramasa: Revenant Blades",
+      "serie": "Muramasa",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2027",
       "mes": "Febrero",
       "fechaOrden": "2027-02-04",
