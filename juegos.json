@@ -1566,6 +1566,9 @@
     },
     {
       "titulo": "Melty Blood: Type-Lumina",
+      "serie": "Melty Blood",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2021",
       "mes": "Septiembre",
       "fechaOrden": "2021-09-29",
