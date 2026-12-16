@@ -2341,6 +2341,9 @@
     },
     {
       "titulo": "Shadow of the Colossus",
+      "serie": "Shadow of the Colossus",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2018",
       "mes": "Febrero",
       "fechaOrden": "2018-02-06",
