@@ -2255,6 +2255,9 @@
     },
     {
       "titulo": "Bayonetta 2",
+      "serie": "Bayonetta",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2014",
       "mes": "Octubre",
       "fechaOrden": "2014-10-24",
