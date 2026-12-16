@@ -1761,6 +1761,9 @@
     },
     {
       "titulo": "Guns of Eschaton",
+      "serie": "Guns of Eschaton",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2026",
       "mes": "Diciembre",
       "fechaOrden": "2026-12-08",
