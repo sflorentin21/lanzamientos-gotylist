@@ -2175,6 +2175,9 @@
     },
     {
       "titulo": "Metro Exodus",
+      "serie": "Metro",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2019",
       "mes": "Febrero",
       "fechaOrden": "2019-02-15",
