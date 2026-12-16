@@ -1033,12 +1033,16 @@
     },
     {
       "titulo": "Dispatch",
+      "serie": "Dispatch",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2025",
       "mes": "Octubre",
       "fechaOrden": "2025-10-22",
       "fechaFormateada": "22/10/2025",
       "plataformas": "Steam, PlayStation 5",
       "desarrollador": "AdHoc Studio",
+      "distribuidor": "AdHoc Studio",
       "imagen": "dispatch.avif"
     },
     {
