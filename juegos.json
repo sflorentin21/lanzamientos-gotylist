@@ -584,12 +584,16 @@
     },
     {
       "titulo": "Mina the Hollower",
+      "serie": "Mina the Hollower",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2026",
       "mes": "Mayo",
       "fechaOrden": "2026-05-29",
       "fechaFormateada": "29/05/2026",
       "plataformas": "Steam",
       "desarrollador": "Yacht Club Games",
+      "distribuidor": "Yacht Club Games",
       "imagen": "mina the hollower.jpg"
     },
     {
