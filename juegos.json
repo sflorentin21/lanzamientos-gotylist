@@ -705,11 +705,16 @@
     },
     {
       "titulo": "Heroes of Might and Magic: Olden Era (Early Access)",
+      "serie": "Might and Magic",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2026",
       "mes": "Abril",
       "fechaOrden": "2026-04-30",
       "fechaFormateada": "30/04/2026",
       "plataformas": "Steam",
+      "desarrollador": "Unfrozen",
+      "distribuidor": "Hooded Horse, Ubisoft",
       "imagen": "heroes of might and magic olden era.avif"
     },
     {
