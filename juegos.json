@@ -466,6 +466,9 @@
     },
     {
       "titulo": "Until Dawn 2",
+      "serie": "Until Dawn",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2027",
       "mes": "Enero",
       "fechaOrden": "2027-01-28",
