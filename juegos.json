@@ -306,6 +306,9 @@
     },
     {
       "titulo": "Path of Exile II",
+      "serie": "Path of Exile",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2026",
       "mes": "Diciembre",
       "fechaOrden": "2026-12-11",
