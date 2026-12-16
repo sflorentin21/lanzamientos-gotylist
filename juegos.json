@@ -2069,6 +2069,9 @@
     },
     {
       "titulo": "Spyro™ Reignited Trilogy",
+      "serie": "Spyro",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2018",
       "mes": "Noviembre",
       "fechaOrden": "2018-11-13",
