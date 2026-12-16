@@ -1110,12 +1110,16 @@
     },
     {
       "titulo": "Teenage Mutant Ninja Turtles: Splintered Fate",
+      "serie": "Teenage Mutant Ninja Turtles",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2024",
       "mes": "Julio",
       "fechaOrden": "2024-07-17",
       "fechaFormateada": "17/07/2024",
       "plataformas": "Nintendo Switch",
       "desarrollador": "Super Evil Megacorp",
+      "distribuidor": "",
       "imagen": "teenage-mutant-ninja-turtles-splintered-fate.avif"
     },
     {
