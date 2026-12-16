@@ -733,6 +733,9 @@
     },
     {
       "titulo": "MARVEL Cosmic Invasion",
+      "serie": "MARVEL",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2025",
       "mes": "Diciembre",
       "fechaOrden": "2025-12-01",
