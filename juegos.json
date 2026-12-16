@@ -2118,6 +2118,9 @@
     },
     {
       "titulo": "Metro 2033 Redux",
+      "serie": "Metro",
+      "tipo": "RR",
+      "juegoBase": "Metro 2033",
       "anio": "2014",
       "mes": "Agosto",
       "fechaOrden": "2014-08-26",
