@@ -1128,11 +1128,14 @@
     },
     {
       "titulo": "He-Man and the Masters of the Universe: Dragon Pearl of Destruction",
+      "serie": "He-Man",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2027",
       "mes": "Febrero",
       "fechaOrden": "2027-02-04",
       "fechaFormateada": "04/02/2027",
-      "plataformas": "Steam, Nintendo Switch",
+      "plataformas": "Steam, Switch, PS5",
       "desarrollador": "Bitmap Bureau",
       "distribuidor": "Clear River Games, Limited Run Games",
       "imagen": "he-man-and-the-masters-of-the-universe-dragon-pearl-of-destruction.avif"
