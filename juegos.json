@@ -1841,6 +1841,9 @@
     },
     {
       "titulo": "Test Drive Unlimited Solar Crown",
+      "serie": "Test Drive",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2024",
       "mes": "Noviembre",
       "fechaOrden": "2024-11-12",
