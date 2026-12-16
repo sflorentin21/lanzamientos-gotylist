@@ -2584,6 +2584,9 @@
     },
     {
       "titulo": "Diablo IV",
+      "serie": "Diablo",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2023",
       "mes": "Junio",
       "fechaOrden": "2023-06-06",
