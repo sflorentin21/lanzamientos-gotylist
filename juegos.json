@@ -817,6 +817,9 @@
     },
     {
       "titulo": "Warhammer Survivors",
+      "serie": "Warhammer",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2026",
       "mes": "Noviembre",
       "fechaOrden": "2026-11-10",
