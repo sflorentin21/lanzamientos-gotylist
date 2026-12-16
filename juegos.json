@@ -539,6 +539,9 @@
     },
     {
       "titulo": "Gundam - Rogue Orbit",
+      "serie": "Gundam",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2027",
       "mes": "Marzo",
       "fechaOrden": "2027-03-05",
