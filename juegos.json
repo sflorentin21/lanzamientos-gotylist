@@ -1564,7 +1564,9 @@
     },
     {
       "titulo": "Hollow Knight: Silksong – Sea of Sorrow",
-      "tipo": "U",
+      "serie": "Hollow Knight",
+      "tipo": "DLC",
+      "juegoBase": "Hollow Knight: Silksong",
       "anio": "2026",
       "mes": "Diciembre",
       "fechaOrden": "2026-12-11",
