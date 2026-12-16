@@ -670,7 +670,9 @@
     },
     {
       "titulo": "Diablo IV: Lord of Hatred",
+      "serie": "Diablo",
       "tipo": "DLC",
+      "juegoBase": "Diablo IV",
       "anio": "2026",
       "mes": "Abril",
       "fechaOrden": "2026-04-28",
