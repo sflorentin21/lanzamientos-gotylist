@@ -1856,6 +1856,9 @@
     },
     {
       "titulo": "The Duskbloods",
+      "serie": "The Duskbloods",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2027",
       "mes": "Marzo",
       "fechaOrden": "2027-03-18",
