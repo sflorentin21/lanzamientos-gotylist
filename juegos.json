@@ -2879,6 +2879,20 @@
       "desarrollador": "Blizzard Entertainment",
       "distribuidor": "Blizzard Entertainment",
       "imagen": "starcraft-2-wings-of-liberty.jpg"
+    },
+    {
+      "titulo": "StarCraft II: Heart of the Swarm",
+      "serie": "StarCraft",
+      "tipo": "DLC",
+      "juegoBase": "StarCraft II: Wings of Liberty",
+      "anio": "2013",
+      "mes": "Marzo",
+      "fechaOrden": "2013-03-12",
+      "fechaFormateada": "12/03/2013",
+      "plataformas": "Windows",
+      "desarrollador": "Blizzard Entertainment",
+      "distribuidor": "Blizzard Entertainment",
+      "imagen": "starcraft-2-heart-of-the-swarm.jpg"
     }
   ],
   "tbd": [
