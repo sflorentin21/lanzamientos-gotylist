@@ -1515,6 +1515,9 @@
     },
     {
       "titulo": "Ender Lilies: Quietus of the Knights",
+      "serie": "Ender Lilies",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2021",
       "mes": "Junio",
       "fechaOrden": "2021-06-21",
