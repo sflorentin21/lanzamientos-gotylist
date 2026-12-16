@@ -2096,6 +2096,9 @@
     },
     {
       "titulo": "Dragon Age - Inquisition",
+      "serie": "Dragon Age",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2014",
       "mes": "Noviembre",
       "fechaOrden": "2014-11-18",
