@@ -1920,6 +1920,9 @@
     },
     {
       "titulo": "Warhammer 40,000: Space Marine 2",
+      "serie": "Warhammer",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2024",
       "mes": "Noviembre",
       "fechaOrden": "2024-11-09",
