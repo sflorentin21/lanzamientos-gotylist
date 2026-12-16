@@ -1751,6 +1751,9 @@
     },
     {
       "titulo": "Mortal Kombat 11",
+      "serie": "Mortal Kombat",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2019",
       "mes": "Abril",
       "fechaOrden": "2019-04-23",
