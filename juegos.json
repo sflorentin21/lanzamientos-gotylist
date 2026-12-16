@@ -1283,6 +1283,9 @@
     },
     {
       "titulo": "Scott Pilgrim EX",
+      "serie": "Scott Pilgrim",
+      "tipo": "RR",
+      "juegoBase": "Scott Pilgrim",
       "anio": "2026",
       "mes": "Marzo",
       "fechaOrden": "2026-03-03",
