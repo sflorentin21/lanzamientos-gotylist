@@ -1255,6 +1255,9 @@
     },
     {
       "titulo": "Teenage Mutant Ninja Turtles: Shredder's Revenge - Radical Reptiles",
+      "serie": "Teenage Mutant Ninja Turtles",
+      "tipo": "DLC",
+      "juegoBase": "Teenage Mutant Ninja Turtles: Shredder's Revenge",
       "anio": "2024",
       "mes": "Septiembre",
       "fechaOrden": "2024-09-24",
