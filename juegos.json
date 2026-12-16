@@ -493,6 +493,9 @@
     },
     {
       "titulo": "Metro 2039",
+      "serie": "Metro",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2027",
       "mes": "Febrero",
       "fechaOrden": "2027-02-04",
