@@ -2384,6 +2384,9 @@
     },
     {
       "titulo": "Gran Turismo 6",
+      "serie": "Gran Turismo",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2013",
       "mes": "Diciembre",
       "fechaOrden": "2013-12-06",
