@@ -652,12 +652,16 @@
     },
     {
       "titulo": "Death Stranding 2",
+      "serie": "Death Stranding",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2026",
       "mes": "Marzo",
       "fechaOrden": "2026-03-19",
       "fechaFormateada": "19/03/2026",
       "plataformas": "Steam",
-      "desarrollador": "Kojima Productions",
+      "desarrollador": "Kojima Productions, Nixxes Software",
+      "distribuidor": "Sony Interactive Entertainment",
       "imagen": "death stranding 2.jpg"
     },
     {
