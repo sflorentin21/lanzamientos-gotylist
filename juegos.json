@@ -570,6 +570,9 @@
     },
     {
       "titulo": "Monster Hunter Stories 3: Twisted Reflection",
+      "serie": "Monster Hunter",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2026",
       "mes": "Marzo",
       "fechaOrden": "2026-03-12",
