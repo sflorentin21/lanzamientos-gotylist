@@ -289,6 +289,9 @@
     },
     {
       "titulo": "Rayman Legends Retold",
+      "serie": "Rayman",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2026",
       "mes": "Diciembre",
       "fechaOrden": "2026-12-03",
