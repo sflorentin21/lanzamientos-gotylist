@@ -1843,6 +1843,9 @@
     },
     {
       "titulo": "Lords of the Fallen II",
+      "serie": "Lords of the Fallen",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2027",
       "mes": "Abril",
       "fechaOrden": "2027-04-29",
