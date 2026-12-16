@@ -2344,6 +2344,9 @@
     },
     {
       "titulo": "Uncharted: The Nathan Drake Collection",
+      "serie": "Uncharted",
+      "tipo": "RR",
+      "juegoBase": "Uncharted",
       "anio": "2015",
       "mes": "Octubre",
       "fechaOrden": "2015-10-09",
