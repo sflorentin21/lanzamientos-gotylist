@@ -2260,6 +2260,9 @@
     },
     {
       "titulo": "NieR Replicant ver.1.22474487139",
+      "serie": "NieR",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2021",
       "mes": "Abril",
       "fechaOrden": "2021-04-23",
