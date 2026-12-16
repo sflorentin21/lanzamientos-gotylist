@@ -1685,6 +1685,9 @@
     },
     {
       "titulo": "Reanimal",
+      "serie": "Reanimal",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2026",
       "mes": "Febrero",
       "fechaOrden": "2026-02-13",
