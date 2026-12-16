@@ -2345,6 +2345,9 @@
     },
     {
       "titulo": "Bayonetta 3",
+      "serie": "Bayonetta",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2022",
       "mes": "Octubre",
       "fechaOrden": "2022-10-28",
