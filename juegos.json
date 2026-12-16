@@ -2200,6 +2200,9 @@
     },
     {
       "titulo": "Dragon Age: The Veilguard",
+      "serie": "Dragon Age",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2024",
       "mes": "Octubre",
       "fechaOrden": "2024-10-31",
