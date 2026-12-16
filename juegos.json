@@ -384,12 +384,16 @@
     },
     {
       "titulo": "Pokémon LeafGreen",
+      "serie": "Pokémon",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2026",
       "mes": "Febrero",
       "fechaOrden": "2026-02-27",
       "fechaFormateada": "27/02/2026",
       "plataformas": "Nintendo Switch",
       "desarrollador": "Nintendo",
+      "distribuidor": "Nintendo",
       "imagen": "pokemon leafgreen.jpg"
     },
     {
