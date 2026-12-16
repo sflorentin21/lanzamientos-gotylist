@@ -1029,12 +1029,16 @@
     },
     {
       "titulo": "Shovel Knight: Treasure Trove",
+      "serie": "Shovel Knight",
+      "tipo": "RR",
+      "juegoBase": "Shovel Knight",
       "anio": "2017",
       "mes": "Marzo",
       "fechaOrden": "2017-03-03",
       "fechaFormateada": "03/03/2017",
       "plataformas": "Nintendo Switch",
       "desarrollador": "Yacht Club Games",
+      "distribuidor": "Yacht Club Games",
       "imagen": "sholve-knight-treasure-trove.avif"
     },
     {
