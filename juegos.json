@@ -621,12 +621,16 @@
     },
     {
       "titulo": "Legacy of Kain: Defiance Remastered",
+      "serie": "Legacy of Kain",
+      "tipo": "RR",
+      "juegoBase": "Legacy of Kain: Defiance",
       "anio": "2026",
       "mes": "Marzo",
       "fechaOrden": "2026-03-03",
       "fechaFormateada": "03/03/2026",
       "plataformas": "Steam",
       "desarrollador": "PlayEveryWare, Crystal Dynamics",
+      "distribuidor": "Crystal Dynamics",
       "imagen": "legacy of kain defiance remastered.jpg"
     },
     {
