@@ -1528,6 +1528,9 @@
     },
     {
       "titulo": "The Outer Worlds 2: Side Effects Guaranteed",
+      "serie": "The Outer Worlds",
+      "tipo": "DLC",
+      "juegoBase": "The Outer Worlds 2",
       "anio": "2026",
       "mes": "Diciembre",
       "fechaOrden": "2026-12-02",
