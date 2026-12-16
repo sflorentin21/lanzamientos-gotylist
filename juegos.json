@@ -271,6 +271,9 @@
     },
     {
       "titulo": "Grand Theft Auto VI",
+      "serie": "Grand Theft Auto",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2026",
       "mes": "Noviembre",
       "fechaOrden": "2026-11-19",
