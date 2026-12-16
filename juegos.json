@@ -501,6 +501,9 @@
     },
     {
       "titulo": "God of War - Laufey",
+      "serie": "God of War",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2027",
       "mes": "Mayo",
       "fechaOrden": "2027-05-20",
