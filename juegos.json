@@ -1401,6 +1401,9 @@
     },
     {
       "titulo": "Sonic Racing: CrossWorlds",
+      "serie": "Sonic",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2025",
       "mes": "Septiembre",
       "fechaOrden": "2025-09-25",
