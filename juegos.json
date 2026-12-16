@@ -2531,6 +2531,9 @@
     },
     {
       "titulo": "Baldur's Gate 3",
+      "serie": "Baldur's Gate",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2023",
       "mes": "Agosto",
       "fechaOrden": "2023-08-03",
