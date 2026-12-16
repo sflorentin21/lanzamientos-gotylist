@@ -788,13 +788,16 @@
     },
     {
       "titulo": "Constance",
+      "serie": "Constance",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2025",
       "mes": "Noviembre",
       "fechaOrden": "2025-11-26",
       "fechaFormateada": "26/11/2025",
       "plataformas": "Steam",
       "desarrollador": "btf",
-      "distribuidor": "",
+      "distribuidor": "Blue Backpack, ByteRockers",
       "imagen": "constance-nes.avif"
     },
     {
