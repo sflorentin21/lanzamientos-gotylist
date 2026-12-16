@@ -799,12 +799,16 @@
     },
     {
       "titulo": "Ghost of Yōtei",
+      "serie": "Ghost of",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2025",
       "mes": "Octubre",
       "fechaOrden": "2025-10-02",
       "fechaFormateada": "02/10/2025",
       "plataformas": "PlayStation 5",
-      "desarrollador": "Sucker Punch",
+      "desarrollador": "Sucker Punch Productions",
+      "distribuidor": "Sony Interactive Entertainment",
       "imagen": "ghost of yotei.jpg"
     },
     {
