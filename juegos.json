@@ -2893,6 +2893,20 @@
       "desarrollador": "Blizzard Entertainment",
       "distribuidor": "Blizzard Entertainment",
       "imagen": "starcraft-2-heart-of-the-swarm.jpg"
+    },
+    {
+      "titulo": "StarCraft II: Legacy of the Void",
+      "serie": "StarCraft",
+      "tipo": "DLC",
+      "juegoBase": "StarCraft II: Wings of Liberty",
+      "anio": "2015",
+      "mes": "Noviembre",
+      "fechaOrden": "2015-11-10",
+      "fechaFormateada": "10/11/2015",
+      "plataformas": "Windows",
+      "desarrollador": "Blizzard Entertainment",
+      "distribuidor": "Blizzard Entertainment",
+      "imagen": "starcraft-2-legacy-of-the-void.jpg"
     }
   ],
   "tbd": [
