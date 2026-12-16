@@ -1226,11 +1226,14 @@
     },
     {
       "titulo": "Teenage Mutant Ninja Turtles: Shredder's Revenge - Dimension Shellshock",
+      "serie": "Teenage Mutant Ninja Turtles",
+      "tipo": "DLC",
+      "juegoBase": "Teenage Mutant Ninja Turtles: Shredder's Revenge",
       "anio": "2023",
       "mes": "Agosto",
       "fechaOrden": "2023-08-31",
       "fechaFormateada": "31/08/2023",
-      "plataformas": "Steam, Nintendo Switch, Nintendo Switch 2, PlayStation 5, Xbox One, Xbox Series X/S",
+      "plataformas": "Steam, Switch",
       "desarrollador": "Tribute Games",
       "distribuidor": "Dotemu",
       "imagen": "teenage-mutant-ninja-turtles-shredders-revenge---dimension-shellshock.jpg"
