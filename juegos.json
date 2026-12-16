@@ -336,11 +336,16 @@
     },
     {
       "titulo": "The Adventures of Elliot: The Millennium Tales",
+      "serie": "The Adventures of Elliot: The Millennium Tales",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2026",
       "mes": "Junio",
       "fechaOrden": "2026-06-18",
       "fechaFormateada": "18/06/2026",
       "plataformas": "Steam",
+      "desarrollador": "Square Enix, Team Asano, Creative Studio 5, Claytechworks",
+      "distribuidor": "Square Enix",
       "imagen": "the adventures of elliot.avif"
     },
     {
