@@ -1749,7 +1749,9 @@
     },
     {
       "titulo": "Gran Turismo 7 - Spec IV - Parte II",
+      "serie": "Gran Turismo",
       "tipo": "U",
+      "juegoBase": "Gran Turismo 7",
       "anio": "2026",
       "mes": "Diciembre",
       "fechaOrden": "2026-12-10",
