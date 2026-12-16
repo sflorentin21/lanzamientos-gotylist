@@ -1606,6 +1606,9 @@
     },
     {
       "titulo": "Dragon Quest Monsters: The Withered World",
+      "serie": "Dragon Quest",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2026",
       "mes": "Diciembre",
       "fechaOrden": "2026-12-03",
