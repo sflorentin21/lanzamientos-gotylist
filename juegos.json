@@ -1077,6 +1077,9 @@
     },
     {
       "titulo": "Mariachi Legends",
+      "serie": "Mariachi Legends",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2027",
       "mes": "Abril",
       "fechaOrden": "2027-04-27",
