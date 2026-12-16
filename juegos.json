@@ -2458,6 +2458,9 @@
     },
     {
       "titulo": "Divinity: Original Sin - Enhanced Edition",
+      "serie": "Divinity",
+      "tipo": "RR",
+      "juegoBase": "Divinity",
       "anio": "2015",
       "mes": "Octubre",
       "fechaOrden": "2015-10-27",
