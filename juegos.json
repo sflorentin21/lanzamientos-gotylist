@@ -2628,7 +2628,9 @@
     },
     {
       "titulo": "Diablo IV: Vessel of Hatred",
+      "serie": "Diablo",
       "tipo": "DLC",
+      "juegoBase": "Diablo IV",
       "anio": "2024",
       "mes": "Octubre",
       "fechaOrden": "2024-10-07",
