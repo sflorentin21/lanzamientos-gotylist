@@ -1082,6 +1082,9 @@
     },
     {
       "titulo": "Sea of Stars",
+      "serie": "Sea of Stars",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2023",
       "mes": "Agosto",
       "fechaOrden": "2023-08-29",
