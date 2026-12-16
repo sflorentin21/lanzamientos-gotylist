@@ -2357,6 +2357,9 @@
     },
     {
       "titulo": "Demon's Souls",
+      "serie": "Demon's Souls",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2020",
       "mes": "Noviembre",
       "fechaOrden": "2020-11-19",
