@@ -2269,6 +2269,9 @@
     },
     {
       "titulo": "Bayonetta",
+      "serie": "Bayonetta",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2017",
       "mes": "Abril",
       "fechaOrden": "2017-04-11",
