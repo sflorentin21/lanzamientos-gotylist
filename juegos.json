@@ -813,6 +813,9 @@
     },
     {
       "titulo": "Digimon Story Time Stranger",
+      "serie": "Digimon",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2025",
       "mes": "Octubre",
       "fechaOrden": "2025-10-03",
