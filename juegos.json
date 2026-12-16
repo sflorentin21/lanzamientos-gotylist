@@ -2437,6 +2437,9 @@
     },
     {
       "titulo": "Ninja Gaiden 4",
+      "serie": "Ninja Gaiden",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2025",
       "mes": "Octubre",
       "fechaOrden": "2025-10-21",
