@@ -594,11 +594,16 @@
     },
     {
       "titulo": "007 First Light",
+      "serie": "007",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2026",
       "mes": "Mayo",
       "fechaOrden": "2026-05-27",
       "fechaFormateada": "27/05/2026",
       "plataformas": "Steam",
+      "desarrollador": "IO Interactive",
+      "distribuidor": "IO Interactive",
       "imagen": "007 first light.png"
     },
     {
