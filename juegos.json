@@ -2484,6 +2484,9 @@
     },
     {
       "titulo": "Divinity: Original Sin II – Definitive Edition",
+      "serie": "Divinity: Original Sin",
+      "tipo": "RR",
+      "juegoBase": "Divinity: Original Sin II",
       "anio": "2018",
       "mes": "Agosto",
       "fechaOrden": "2018-08-31",
