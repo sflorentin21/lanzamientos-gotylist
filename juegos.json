@@ -1920,6 +1920,9 @@
     },
     {
       "titulo": "Bloodborne",
+      "serie": "Bloodborne",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2015",
       "mes": "Marzo",
       "fechaOrden": "2015-03-24",
