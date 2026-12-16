@@ -2181,6 +2181,9 @@
     },
     {
       "titulo": "Dark Souls III",
+      "serie": "Dark Souls",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2016",
       "mes": "Abril",
       "fechaOrden": "2016-04-12",
