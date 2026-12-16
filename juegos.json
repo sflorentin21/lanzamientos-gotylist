@@ -1613,7 +1613,9 @@
     },
     {
       "titulo": "DOOM: The Dark Ages | Revelations",
+      "serie": "DOOM",
       "tipo": "DLC",
+      "juegoBase": "DOOM: The Dark Ages",
       "anio": "2026",
       "mes": "Julio",
       "fechaOrden": "2026-07-07",
