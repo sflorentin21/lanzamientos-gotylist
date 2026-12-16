@@ -1526,6 +1526,9 @@
     },
     {
       "titulo": "Battle Axe",
+      "serie": "Battle Axe",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2021",
       "mes": "Abril",
       "fechaOrden": "2021-04-29",
