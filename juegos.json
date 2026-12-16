@@ -1124,7 +1124,9 @@
     },
     {
       "titulo": "MARVEL Cosmic Invasion: The Siege of Castle Doom",
+      "serie": "MARVEL",
       "tipo": "DLC",
+      "juegoBase": "MARVEL Cosmic Invasion",
       "anio": "2026",
       "mes": "Noviembre",
       "fechaOrden": "2026-11-10",
