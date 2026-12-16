@@ -2431,6 +2431,9 @@
     },
     {
       "titulo": "Gran Turismo 7",
+      "serie": "Gran Turismo",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2022",
       "mes": "Marzo",
       "fechaOrden": "2022-03-04",
