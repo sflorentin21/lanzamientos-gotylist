@@ -1300,6 +1300,9 @@
     },
     {
       "titulo": "Borderlands 4",
+      "serie": "Borderlands",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2025",
       "mes": "Septiembre",
       "fechaOrden": "2025-09-12",
