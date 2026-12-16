@@ -1595,6 +1595,9 @@
     },
     {
       "titulo": "Dragon's Crown Pro",
+      "serie": "Dragon's Crown",
+      "tipo": "RR",
+      "juegoBase": "Dragon's Crown",
       "anio": "2018",
       "mes": "Mayo",
       "fechaOrden": "2018-05-15",
