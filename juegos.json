@@ -2334,6 +2334,9 @@
     },
     {
       "titulo": "Gravity Rush Remastered",
+      "serie": "Gravity Rush",
+      "tipo": "RR",
+      "juegoBase": "Gravity Rush",
       "anio": "2016",
       "mes": "Febrero",
       "fechaOrden": "2016-02-02",
