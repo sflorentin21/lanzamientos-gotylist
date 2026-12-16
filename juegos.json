@@ -2391,6 +2391,9 @@
     },
     {
       "titulo": "Gran Turismo Sport",
+      "serie": "Gran Turismo",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2017",
       "mes": "Octubre",
       "fechaOrden": "2017-10-17",
