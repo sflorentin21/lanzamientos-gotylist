@@ -1450,6 +1450,9 @@
     },
     {
       "titulo": "Crimson Desert",
+      "serie": "Crimson Desert",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2026",
       "mes": "Marzo",
       "fechaOrden": "2026-03-19",
