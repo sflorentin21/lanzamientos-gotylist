@@ -2224,6 +2224,9 @@
     },
     {
       "titulo": "Metal Gear Rising: Revengeance",
+      "serie": "Metal Gear",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2014",
       "mes": "Enero",
       "fechaOrden": "2014-01-09",
