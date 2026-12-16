@@ -2240,6 +2240,9 @@
     },
     {
       "titulo": "NieR: Automata",
+      "serie": "NieR",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2017",
       "mes": "Marzo",
       "fechaOrden": "2017-03-07",
