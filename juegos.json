@@ -684,12 +684,16 @@
     },
     {
       "titulo": "Invincible VS",
+      "serie": "Invincible VS",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2026",
       "mes": "Abril",
       "fechaOrden": "2026-04-30",
       "fechaFormateada": "30/04/2026",
       "plataformas": "Steam",
       "desarrollador": "Quarter Up",
+      "distribuidor": "Skybound Games",
       "imagen": "invincible vs.avif"
     },
     {
