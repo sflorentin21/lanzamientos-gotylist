@@ -3509,6 +3509,9 @@
     },
     {
       "titulo": "The Wolf Among Us 2",
+      "serie": "The Wolf Among",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2027",
       "fechaFormateada": "Por Anunciar",
       "plataformas": "Steam, Switch, PS5",
