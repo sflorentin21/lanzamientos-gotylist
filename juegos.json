@@ -981,12 +981,16 @@
     },
     {
       "titulo": "Moonlighter 2: The Endless Vault",
+      "serie": "Moonlighter",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2026",
       "mes": "Septiembre",
       "fechaOrden": "2026-09-02",
       "fechaFormateada": "02/09/2026",
       "plataformas": "Steam",
       "desarrollador": "Digital Sun",
+      "distribuidor": "11 bit studios",
       "imagen": "moonlighter 2.jpg"
     },
     {
