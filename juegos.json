@@ -3198,6 +3198,20 @@
       "desarrollador": "FromSoftware",
       "distribuidor": "Banday Namco Enterntainment",
       "imagen": "dark-souls-ii-crown-of-the-ivory-king.jpg"
+    },
+    {
+      "titulo": "Final Fantasy VII Remake",
+      "serie": "Final Fantasy",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2020",
+      "mes": "Abril",
+      "fechaOrden": "2020-04-10",
+      "fechaFormateada": "10/04/2020",
+      "plataformas": "PS4",
+      "desarrollador": "Square Enix",
+      "distribuidor": "Square Enix",
+      "imagen": "default.jpg"
     }
   ],
   "tbd": [
