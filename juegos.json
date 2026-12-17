@@ -3600,6 +3600,9 @@
     },
     {
       "titulo": "Marvel's Blade",
+      "serie": "Marvel",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "TBD",
       "fechaFormateada": "Por Anunciar",
       "plataformas": "Steam",
