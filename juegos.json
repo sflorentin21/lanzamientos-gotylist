@@ -3231,6 +3231,9 @@
     },
     {
       "titulo": "Dungeons & Dragons: Long Rest Tavern",
+      "serie": "Dungeons & Dragons",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2027",
       "fechaFormateada": "Por Anunciar",
       "plataformas": "Steam",
