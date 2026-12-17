@@ -841,12 +841,16 @@
     },
     {
       "titulo": "Silent Hill: Townfall",
+      "serie": "Silent Hill",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2026",
       "mes": "Septiembre",
       "fechaOrden": "2026-09-24",
       "fechaFormateada": "24/09/2026",
       "plataformas": "Steam",
       "desarrollador": "Konami",
+      "distribuidor": "",
       "imagen": "silent hill townfall.avif"
     },
     {
