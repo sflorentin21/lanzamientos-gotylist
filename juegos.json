@@ -3400,6 +3400,9 @@
     },
     {
       "titulo": "Teenage Mutant Ninja Turtles: The Last Ronin",
+      "serie": "Teenage Mutant Ninja Turtles",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "TBD",
       "fechaFormateada": "Por Anunciar",
       "plataformas": "Steam",
