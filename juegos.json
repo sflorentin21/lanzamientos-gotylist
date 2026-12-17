@@ -3688,6 +3688,9 @@
     },
     {
       "titulo": "The Elder Scrolls VI: Sentinel",
+      "serie": "The Elder Scrolls",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "TBD",
       "fechaFormateada": "Por Anunciar",
       "plataformas": "Steam",
