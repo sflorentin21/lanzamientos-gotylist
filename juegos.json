@@ -858,12 +858,16 @@
     },
     {
       "titulo": "STEINS;GATE RE:BOOT",
+      "serie": "STEINS;GATE",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2026",
       "mes": "Agosto",
       "fechaOrden": "2026-08-20",
       "fechaFormateada": "20/08/2026",
       "plataformas": "Steam; Xbox Series X|S",
       "desarrollador": "MAGES. Inc.",
+      "distribuidor": "Spike Chunsoft",
       "imagen": "steinsgatereboot.jpg"
     },
     {
