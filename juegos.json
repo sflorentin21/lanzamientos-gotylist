@@ -3605,11 +3605,14 @@
     },
     {
       "titulo": "Dispatch Season 2",
+      "serie": "Dispatch",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "TBD",
       "fechaFormateada": "Por Anunciar",
-      "plataformas": "AdHoc Studio",
+      "plataformas": "Steam",
       "desarrollador": "AdHoc Studio",
-      "distribuidor": "",
+      "distribuidor": "AdHoc Studio",
       "imagen": "default.jpg"
     },
     {
