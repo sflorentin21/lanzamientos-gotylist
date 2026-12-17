@@ -181,6 +181,9 @@
     },
     {
       "titulo": "Clive Barker's Hellraiser: Revival",
+      "serie": "Clive Barker's",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2026",
       "mes": "Octubre",
       "fechaOrden": "2026-10-08",
