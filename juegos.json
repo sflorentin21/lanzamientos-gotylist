@@ -3279,12 +3279,13 @@
       "titulo": "The Witcher IV",
       "serie": "The Witcher",
       "tipo": "G",
+      "juegoBase": "",
       "anio": "2028",
       "fechaFormateada": "Por Anunciar",
       "plataformas": "Steam",
       "desarrollador": "CD Projekt Red",
       "distribuidor": "CD Projekt",
-      "imagen": "null"
+      "imagen": "the-witcher-iv-pre.avif"
     },
     {
       "titulo": "Ontos",
