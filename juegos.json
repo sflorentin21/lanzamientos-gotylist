@@ -211,7 +211,9 @@
     },
     {
       "titulo": "Metro 2033 Redux - Next Gen Update",
+      "serie": "Metro",
       "tipo": "U",
+      "juegoBase": "Metro 2033 Redux",
       "anio": "2026",
       "mes": "Octubre",
       "fechaOrden": "2026-10-22",
