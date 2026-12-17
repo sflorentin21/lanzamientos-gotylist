@@ -44,11 +44,16 @@
     },
     {
       "titulo": "Fire Emblem: Fortune's Weave",
+      "serie": "Fire Emblem",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2026",
       "mes": "Septiembre",
       "fechaOrden": "2026-09-17",
       "fechaFormateada": "17/09/2026",
       "plataformas": "Steam",
+      "desarrollador": "Nintendo",
+      "distribuidor": "Nintendo",
       "imagen": "fire emblem fortune weave.avif"
     },
     {
