@@ -3456,6 +3456,9 @@
     },
     {
       "titulo": "Divinity",
+      "serie": "Divinity",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "TBD",
       "fechaFormateada": "Por Anunciar",
       "plataformas": "Steam",
