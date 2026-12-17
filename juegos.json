@@ -3296,10 +3296,14 @@
     },
     {
       "titulo": "Ontos",
+      "serie": "Ontos",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2027",
       "fechaFormateada": "Por Anunciar",
       "plataformas": "Steam",
       "desarrollador": "Frictional Games",
+      "distribuidor": "Kepler Interactive",
       "imagen": "ontos.jpg"
     },
     {
