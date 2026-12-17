@@ -92,11 +92,16 @@
     },
     {
       "titulo": "CONTROL Resonant",
+      "serie": "CONTROL",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2026",
       "mes": "Septiembre",
       "fechaOrden": "2026-09-24",
       "fechaFormateada": "24/09/2026",
       "plataformas": "Steam",
+      "desarrollador": "Remedy Entertainment",
+      "distribuidor": "Remedy Entertainment",
       "imagen": "control resonant.avif"
     },
     {
