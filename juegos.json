@@ -203,12 +203,16 @@
     },
     {
       "titulo": "Castlevania: Belmont's Curse",
+      "serie": "Castlevania",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2026",
       "mes": "Octubre",
       "fechaOrden": "2026-10-15",
       "fechaFormateada": "15/10/2026",
       "plataformas": "Steam",
       "desarrollador": "Evil Empire, Konami",
+      "distribuidor": "",
       "imagen": "castlevania - belmont curse.avif"
     },
     {
