@@ -3385,10 +3385,14 @@
     },
     {
       "titulo": "gen ATLAS",
+      "serie": "gen ATLAS",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "TBD",
       "fechaFormateada": "Por Anunciar",
       "plataformas": "Steam",
       "desarrollador": "genDESIGN",
+      "distribuidor": "Epic Games",
       "imagen": "null"
     },
     {
