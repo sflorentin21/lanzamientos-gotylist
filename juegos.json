@@ -3655,6 +3655,9 @@
     },
     {
       "titulo": "The Eternal Life of Goldman",
+      "serie": "The Eternal Life of Goldman",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "TBD",
       "fechaFormateada": "Por Anunciar",
       "plataformas": "Steam",
