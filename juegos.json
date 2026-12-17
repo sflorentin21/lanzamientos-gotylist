@@ -58,12 +58,16 @@
     },
     {
       "titulo": "The Blood of Dawnwalker",
+      "serie": "The Blood of Dawnwalker",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2026",
       "mes": "Septiembre",
       "fechaOrden": "2026-09-03",
       "fechaFormateada": "03/09/2026",
       "plataformas": "Steam",
       "desarrollador": "Rebel Wolves",
+      "distribuidor": "Bandai Namco Entertainment",
       "imagen": "blood of dawnwalker.avif"
     },
     {
