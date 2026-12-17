@@ -1142,12 +1142,16 @@
     },
     {
       "titulo": "Trails in the Sky 2nd Chapter",
+      "serie": "The Legend of Heroes",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2026",
       "mes": "Septiembre",
       "fechaOrden": "2026-09-17",
       "fechaFormateada": "17/09/2026",
       "plataformas": "Steam",
       "desarrollador": "Nihon Falcom",
+      "distribuidor": "Nihon Falcom, GungHo Online Entertainment, River Games",
       "imagen": "trials in the sky 2nd chapter.jpg"
     },
     {
