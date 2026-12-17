@@ -3549,6 +3549,9 @@
     },
     {
       "titulo": "Marvel's Iron Man",
+      "serie": "Marvel",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2027",
       "fechaFormateada": "Por Anunciar",
       "plataformas": "Steam",
