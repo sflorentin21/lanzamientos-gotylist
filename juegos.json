@@ -3304,10 +3304,14 @@
     },
     {
       "titulo": "Fallout 3 - Remastered",
+      "serie": "Fallout",
+      "tipo": "RR",
+      "juegoBase": "",
       "anio": "2027",
       "fechaFormateada": "Por Anunciar",
       "plataformas": "Steam",
-      "desarrollador": "Bethesda",
+      "desarrollador": "Bethesda Game Studios",
+      "distribuidor": "Bethesda Softworks",
       "imagen": "null"
     },
     {
