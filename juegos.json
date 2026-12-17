@@ -173,7 +173,9 @@
     },
     {
       "titulo": "Dragon's Dogma II - Dark Arisen",
+      "serie": "Dragon's Dogma",
       "tipo": "DLC",
+      "juegoBase": "Dragon's Dogma II",
       "anio": "2026",
       "mes": "Octubre",
       "fechaOrden": "2026-10-06",
