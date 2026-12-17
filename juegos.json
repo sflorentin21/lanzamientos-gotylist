@@ -110,6 +110,9 @@
     },
     {
       "titulo": "Onimusha: Way of the Sword",
+      "serie": "Onimusha",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2026",
       "mes": "Septiembre",
       "fechaOrden": "2026-09-25",
