@@ -3259,11 +3259,14 @@
     },
     {
       "titulo": "Heroes of Might and Magic III Remake",
+      "serie": "Heroes of Might and Magic",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "TBD",
       "fechaFormateada": "Por Anunciar",
       "plataformas": "Steam",
       "desarrollador": "Ubisoft",
-      "distribuidor": "",
+      "distribuidor": "Ubisoft",
       "imagen": "heroes-of-might-and-magic-iii-remake.jpg"
     },
     {
