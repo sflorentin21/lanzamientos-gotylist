@@ -3421,10 +3421,14 @@
     },
     {
       "titulo": "Mighty Cuphead Adventure",
+      "serie": "Cuphead",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "TBD",
       "fechaFormateada": "Por Anunciar",
       "plataformas": "Steam",
       "desarrollador": "Studio MDHR",
+      "distribuidor": "Studio MDHR",
       "imagen": "null"
     },
     {
