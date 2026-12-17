@@ -3673,6 +3673,9 @@
     },
     {
       "titulo": "Star Wars: Knights of the Old Republic - Remake",
+      "serie": "Star Wars",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "TBD",
       "fechaFormateada": "Por Anunciar",
       "plataformas": "Steam",
@@ -3715,6 +3718,9 @@
     },
     {
       "titulo": "Ovates of the Wheel",
+      "serie": "Ovates of the Wheel",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "TBD",
       "fechaFormateada": "Por Anunciar",
       "plataformas": "Steam",
