@@ -837,6 +837,9 @@
     },
     {
       "titulo": "Tenebris Somnia",
+      "serie": "Tenebris Somnia",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2026",
       "mes": "Octubre",
       "fechaOrden": "2026-10-16",
