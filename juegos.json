@@ -3609,6 +3609,9 @@
     },
     {
       "titulo": "Marvel 1943: Rise of Hydra",
+      "serie": "Marvel",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "TBD",
       "fechaFormateada": "Por Anunciar",
       "plataformas": "Steam",
