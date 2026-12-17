@@ -3492,10 +3492,14 @@
     },
     {
       "titulo": "Winds of Viridia",
+      "serie": "Winds of Viridia",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2027",
       "fechaFormateada": "Por Anunciar",
       "plataformas": "Steam",
-      "desarrollador": "Shark Jump",
+      "desarrollador": "Shark Jump, Matt Trobbiani",
+      "distribuidor": "Shark Jump",
       "imagen": "winds of viridia.jpg"
     },
     {
