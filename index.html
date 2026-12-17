@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calendario de Lanzamientos, TBD, GOTY y Eventos - v2.41</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="logo-web.png">
+
+    <!-- Importación de la fuente Kanit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@200;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- FontAwesome para Iconos Vectoriales -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        /* VARIABLES DE TEMA (MODO OSCURO - UMBRA) */
+        body {
+            font-family: 'Kanit', sans-serif;
+            font-weight: 400;
+            background-color: #0B0F1A;
+            color: #F1E9DA;
+            margin: 0;
+            padding: 20px;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        /* CABECERA FIJA (STICKY HEADER) */
+        .header-fijo {
+            position: sticky;
+            top: 0;
+            background-color: #0B0F1A;
+            z-index: 999;
+            padding: 12px 20px;
+            border-bottom: 1px solid #334155;
+            margin-bottom: 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            transition: background-color 0.3s, border-color 0.3s;
+        }
+
+        .header-fila-superior {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            width: 100%;
+        }
+
+        .header-izquierda {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            cursor: pointer;
+        }
+
+        .header-izquierda img {
+            height: 38px;
+            width: auto;
+            object-fit: contain;
+        }
+
+        h1 {
+            font-size: 20px;
+            color: #F1E9DA;
+            margin: 0;
+            font-weight: 600;
+        }
+
+        .header-fila-inferior {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            flex-wrap: wrap;
+            width: 100%;
+        }
+
+        .nav-centro {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            flex-wrap: wrap;
+            justify-content: flex-start;
+            flex-grow: 1;
+        }
+
+        .btn-navegacion, .btn-accion, .btn-modo-editar, .btn-login-logout, .btn-tema, .btn-limpiar-filtros {
+            font-family: 'Kanit', sans-serif;
+            font-weight: 400;
+            background-color: #334155;
+            color: #F1E9DA;
+            border: 1px solid #3A2A4A;
+            padding: 8
