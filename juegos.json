@@ -3200,10 +3200,14 @@
     },
     {
       "titulo": "Pizza Kidd",
+      "serie": "Pizza Kidd",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2027",
       "fechaFormateada": "Por Anunciar",
       "plataformas": "Steam",
       "desarrollador": "Kidd Games",
+      "distribuidor": "Kidd Games",
       "imagen": "pizza kid.jpg"
     },
     {
