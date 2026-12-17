@@ -3956,6 +3956,10 @@
     {
       "anio": "2025",
       "titulo": "Calir Obscur: Expedition 33",
+      "serie": "Calir Obscur",
+      "tipo": "G",
+      "juegoBase": "",
+      "plataformas": "Steam",
       "desarrollador": "Sandfall Interactive",
       "distribuidor": "Kepler Interactive",
       "imagen": "clair obscure expedition 33.avif"
