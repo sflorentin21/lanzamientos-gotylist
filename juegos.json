@@ -1587,6 +1587,9 @@
     },
     {
       "titulo": "S.T.A.L.K.E.R. 2: Cost of Hope",
+      "serie": "S.T.A.L.K.E.R",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2026",
       "mes": "Agosto",
       "fechaOrden": "2026-08-20",
