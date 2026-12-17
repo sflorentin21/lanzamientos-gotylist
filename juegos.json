@@ -3543,6 +3543,9 @@
     },
     {
       "titulo": "Warhammer Age of Sigmar: Deathmaster",
+      "serie": "Warhammer",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2027",
       "fechaFormateada": "Por Anunciar",
       "plataformas": "Steam",
