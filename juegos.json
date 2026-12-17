@@ -72,11 +72,16 @@
     },
     {
       "titulo": "A Plague Tale - Resonance",
+      "serie": "A Plague Tale",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2026",
       "mes": "Agosto",
       "fechaOrden": "2026-08-26",
       "fechaFormateada": "26/08/2026",
       "plataformas": "Steam",
+      "desarrollador": "Asobo Studio",
+      "distribuidor": "Focus Entertainment",
       "imagen": "a plague tale resonance.avif"
     },
     {
