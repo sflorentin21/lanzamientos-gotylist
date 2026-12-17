@@ -3317,7 +3317,8 @@
     {
       "titulo": "Fallout New Vegas - Remastered",
       "serie": "Fallout",
-      "tipo": "G",
+      "tipo": "RR",
+      "juegoBase": "Fallout",
       "anio": "2027",
       "fechaFormateada": "Por Anunciar",
       "plataformas": "Steam",
