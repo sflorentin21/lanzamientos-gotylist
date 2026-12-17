@@ -239,6 +239,9 @@
     },
     {
       "titulo": "Final Fantasy Resonance",
+      "serie": "Final Fantasy",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2026",
       "mes": "Octubre",
       "fechaOrden": "2026-10-22",
