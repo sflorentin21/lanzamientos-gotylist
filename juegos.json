@@ -3963,6 +3963,10 @@
     {
       "anio": "2026",
       "titulo": "Grand Theft Auto VI",
+      "serie": "Grand Theft Auto",
+      "tipo": "G",
+      "juegoBase": "",
+      "plataformas": "PS5",
       "desarrollador": "Rockstar Games",
       "distribuidor": "Rockstar Games",
       "imagen": "grand-theft-auto-vi-wo-logo-(2).avif"
