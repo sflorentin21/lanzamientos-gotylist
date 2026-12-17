@@ -145,12 +145,16 @@
     },
     {
       "titulo": "Gears of War: E-Day",
+      "serie": "Gears of War",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2026",
       "mes": "Octubre",
       "fechaOrden": "2026-10-06",
       "fechaFormateada": "06/10/2026",
       "plataformas": "Steam",
       "desarrollador": "The Coalition",
+      "distribuidor": "",
       "imagen": "gears eday.jpg"
     },
     {
