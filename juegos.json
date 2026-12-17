@@ -1133,12 +1133,16 @@
     },
     {
       "titulo": "The Sinking City 2",
+      "serie": "The Sinking City",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2026",
       "mes": "Agosto",
       "fechaOrden": "2026-08-18",
       "fechaFormateada": "18/08/2026",
       "plataformas": "Steam",
       "desarrollador": "Frogwares",
+      "distribuidor": "Frogwares",
       "imagen": "thesinkingcityii.jpg"
     },
     {
