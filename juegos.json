@@ -3409,10 +3409,14 @@
     },
     {
       "titulo": "Crazy Taxi: World Tour",
+      "serie": "Crazy Taxi",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2027",
       "fechaFormateada": "Por Anunciar",
       "plataformas": "Steam",
       "desarrollador": "Sega",
+      "distribuidor": "Sega",
       "imagen": "null"
     },
     {
