@@ -3208,10 +3208,14 @@
     },
     {
       "titulo": "Bloodstained: The Scarlet Engagement",
+      "serie": "Bloodstained",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2027",
       "fechaFormateada": "Por Anunciar",
       "plataformas": "Steam",
       "desarrollador": "ArtPlay",
+      "distribuidor": "505 Games",
       "imagen": "null"
     },
     {
