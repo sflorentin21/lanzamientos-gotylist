@@ -3483,11 +3483,14 @@
     },
     {
       "titulo": "God of War Trilogy Remake",
+      "serie": "God of War",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "TBD",
       "fechaFormateada": "Por Anunciar",
       "plataformas": "PlayStation 5",
       "desarrollador": "Santa Monica Studio",
-      "distribuidor": "",
+      "distribuidor": "Sony Interactive Entertainment",
       "imagen": "null"
     },
     {
