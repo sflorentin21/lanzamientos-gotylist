@@ -1128,12 +1128,16 @@
     },
     {
       "titulo": "Beast of Reincarnation",
+      "serie": "Beast of Reincarnation",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2026",
       "mes": "Agosto",
       "fechaOrden": "2026-08-04",
       "fechaFormateada": "04/08/2026",
       "plataformas": "Steam",
       "desarrollador": "Game Freak",
+      "distribuidor": "Fictions",
       "imagen": "beastofreincarnation.jpg"
     },
     {
