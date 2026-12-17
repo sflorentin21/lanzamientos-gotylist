@@ -88,11 +88,16 @@
     },
     {
       "titulo": "Marvel's Wolverine",
+      "serie": "Marvel",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2026",
       "mes": "Septiembre",
       "fechaOrden": "2026-09-15",
       "fechaFormateada": "15/09/2026",
       "plataformas": "PlayStation 5",
+      "desarrollador": "Insomniac Games, Marvel Games",
+      "distribuidor": "Sony Interactive Entertainment",
       "imagen": "marvels wolverine.avif"
     },
     {
