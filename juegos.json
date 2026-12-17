@@ -670,11 +670,16 @@
     },
     {
       "titulo": "Shroom and Gloom",
+      "serie": "Shroom and Gloom",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2026",
       "mes": "Septiembre",
       "fechaOrden": "2026-09-10",
       "fechaFormateada": "10/09/2026",
       "plataformas": "Steam",
+      "desarrollador": "Team Lazerbeam",
+      "distribuidor": "Devolver Digital",
       "imagen": "shroomngloom.jpg"
     },
     {
