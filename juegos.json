@@ -192,6 +192,9 @@
     },
     {
       "titulo": "Warhammer 40,000: Boltgun 2",
+      "serie": "Warhammer",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2026",
       "mes": "Octubre",
       "fechaOrden": "2026-10-14",
