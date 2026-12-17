@@ -1019,12 +1019,16 @@
     },
     {
       "titulo": "Silver Pines",
+      "serie": "Silver Pines",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2026",
       "mes": "Octubre",
       "fechaOrden": "2026-10-08",
       "fechaFormateada": "08/10/2026",
       "plataformas": "Steam",
       "desarrollador": "Wych Elm Games",
+      "distribuidor": "",
       "imagen": "silver pines.png"
     },
     {
