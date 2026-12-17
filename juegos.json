@@ -1189,12 +1189,16 @@
     },
     {
       "titulo": "Orbitals",
+      "serie": "Orbitals",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2026",
       "mes": "Septiembre",
       "fechaOrden": "2026-09-03",
       "fechaFormateada": "03/09/2026",
       "plataformas": "Nintendo Switch 2",
       "desarrollador": "Shapefarm",
+      "distribuidor": "Kepler Interactive",
       "imagen": "Orbitals.jpg"
     },
     {
