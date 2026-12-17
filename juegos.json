@@ -3184,6 +3184,20 @@
       "desarrollador": "FromSoftware",
       "distribuidor": "Bandai Namco Entertainment",
       "imagen": "dark-souls-ii-crown-of-the-sunken-king.jpg"
+    },
+    {
+      "titulo": "Dark Souls II: Crown of the Ivory King",
+      "serie": "Dark Souls",
+      "tipo": "DLC",
+      "juegoBase": "Dark Souls II",
+      "anio": "2014",
+      "mes": "Noviembre",
+      "fechaOrden": "2014-11-29",
+      "fechaFormateada": "29/11/2014",
+      "plataformas": "Steam",
+      "desarrollador": "FromSoftware",
+      "distribuidor": "Banday Namco Enterntainment",
+      "imagen": "dark-souls-ii-crown-of-the-ivory-king.jpg"
     }
   ],
   "tbd": [
