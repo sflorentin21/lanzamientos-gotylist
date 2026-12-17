@@ -838,6 +838,9 @@
     },
     {
       "titulo": "Star Wars: Galactic Racer",
+      "serie": "Star Wars",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2026",
       "mes": "Octubre",
       "fechaOrden": "2026-10-06",
