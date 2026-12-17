@@ -225,7 +225,9 @@
     },
     {
       "titulo": "Metro Last Light - Next Gen Update",
+      "serie": "Metro",
       "tipo": "U",
+      "juegoBase": "Metro Last Light",
       "anio": "2026",
       "mes": "Octubre",
       "fechaOrden": "2026-10-22",
