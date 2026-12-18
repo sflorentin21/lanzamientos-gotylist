@@ -3215,6 +3215,20 @@
       "desarrollador": "Square Enix",
       "distribuidor": "Square Enix",
       "imagen": "final-fantasy-vii-remake.jpg"
+    },
+    {
+      "titulo": "The Order: 1886",
+      "serie": "The Order",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2015",
+      "mes": "Febrero",
+      "fechaOrden": "2015-02-20",
+      "fechaFormateada": "20/02/2015",
+      "plataformas": "PS4",
+      "desarrollador": "Ready at Dawn, Santa Monica Studio",
+      "distribuidor": "Sony Computer Entertainment",
+      "imagen": "default.jpg"
     }
   ],
   "tbd": [
