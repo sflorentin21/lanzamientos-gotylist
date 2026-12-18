@@ -3229,6 +3229,20 @@
       "desarrollador": "Ready at Dawn, Santa Monica Studio",
       "distribuidor": "Sony Computer Entertainment",
       "imagen": "the-order-1886.avif"
+    },
+    {
+      "titulo": "God of War",
+      "serie": "God of War",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2018",
+      "mes": "Abril",
+      "fechaOrden": "2018-04-20",
+      "fechaFormateada": "20/04/2018",
+      "plataformas": "PS4",
+      "desarrollador": "Santa Monica Studio",
+      "distribuidor": "Sony Interactive Entertainment",
+      "imagen": "god-of-war-2018.jpg"
     }
   ],
   "tbd": [
