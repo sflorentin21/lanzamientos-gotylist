@@ -1,0 +1,3196 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calendario de Lanzamientos, TBA, GOTY y Eventos - v2.40+</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="logo-web.png">
+
+    <!-- Importación de la fuente Kanit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@200;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- FontAwesome para Iconos Vectoriales -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        /* PALETA PRINCIPAL (DISEÑO DE REFERENCIA OSCURO) */
+        :root {
+            --bg-canvas: #141829;
+            --bg-surface: #1E253E;
+            --bg-card: #232A45;
+            --bg-control: #2A3354;
+            --border-subtle: #333E66;
+            --text-primary: #F4F6FB;
+            --text-secondary: #9BA7C4;
+            --accent-coral: #F4A6A6;
+            --accent-coral-text: #141829;
+            --accent-gold: #e09f3c;
+        }
+
+        body {
+            font-family: 'Kanit', sans-serif;
+            font-weight: 400;
+            background-color: var(--bg-canvas);
+            color: var(--text-primary);
+            margin: 0;
+            padding: 18px 28px 32px 28px;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        /* CABECERA FIJA SUPERIOR */
+        .header-fijo {
+            position: sticky;
+            top: 0;
+            background-color: rgba(20, 24, 41, 0.96);
+            backdrop-filter: blur(8px);
+            z-index: 999;
+            padding: 12px 18px;
+            border-bottom: 1px solid var(--border-subtle);
+            margin-bottom: 22px;
+            border-radius: 10px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            transition: background-color 0.3s, border-color 0.3s;
+        }
+
+        .header-fila-superior {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 14px;
+            flex-wrap: wrap;
+            width: 100%;
+        }
+
+        .header-izquierda {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            cursor: pointer;
+            flex-shrink: 0;
+        }
+
+        .logo-svg-marca {
+            width: 38px;
+            height: 38px;
+            flex-shrink: 0;
+            display: block;
+        }
+
+        h1 {
+            font-size: 20px;
+            color: var(--text-primary);
+            margin: 0;
+            font-weight: 600;
+            letter-spacing: 0.2px;
+        }
+
+        .header-controles-principales {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            flex-wrap: wrap;
+            flex-grow: 1;
+            justify-content: flex-end;
+        }
+
+        .header-fila-inferior {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+            flex-wrap: wrap;
+            width: 100%;
+            padding-top: 8px;
+            border-top: 1px solid rgba(51, 62, 102, 0.55);
+        }
+
+        .nav-centro {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            flex-wrap: wrap;
+            justify-content: flex-start;
+            flex-grow: 1;
+        }
+
+        .btn-navegacion, .btn-accion, .btn-modo-editar, .btn-login-logout, .btn-tema, .btn-limpiar-filtros {
+            font-family: 'Kanit', sans-serif;
+            font-weight: 500;
+            background-color: var(--bg-control);
+            color: var(--text-primary);
+            border: 1px solid var(--border-subtle);
+            padding: 7px 14px;
+            border-radius: 7px;
+            cursor: pointer;
+            font-size: 13px;
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            transition: background-color 0.2s, color 0.2s, border-color 0.2s, transform 0.15s;
+        }
+
+        .btn-navegacion:hover, .btn-accion:hover, .btn-modo-editar:hover, .btn-login-logout:hover, .btn-tema:hover, .btn-limpiar-filtros:hover {
+            background-color: #36426B;
+            border-color: #6777A8;
+            color: #ffffff;
+        }
+
+        .btn-navegacion.activa {
+            background-color: #3B466E;
+            border-color: #7D8EC4;
+            color: #ffffff;
+        }
+
+        /* ESTILO BOTÓN GOTY */
+        .btn-goty-estilo {
+            background: linear-gradient(135deg, #2b2218 0%, #372a2e 100%);
+            border-color: #d99b43;
+            color: #f4be6c;
+        }
+        .btn-goty-estilo:hover, .btn-goty-estilo.activa {
+            background: #e09f3c;
+            border-color: #f39c12;
+            color: #141829;
+        }
+
+        .btn-accion {
+            background-color: #2e7d32;
+            border-color: #4caf50;
+            display: none;
+        }
+        .btn-modo-editar {
+            background-color: #d84315;
+            border-color: #ff7043;
+            display: none;
+        }
+        .btn-modo-editar.activo {
+            background-color: #c62828;
+            border-color: #ff5252;
+        }
+        .btn-login-logout {
+            background-color: var(--bg-control);
+        }
+        .btn-tema {
+            background-color: var(--bg-control);
+        }
+        .btn-limpiar-filtros {
+            background-color: transparent;
+            border-color: rgba(244, 166, 166, 0.55);
+            color: var(--accent-coral);
+            padding: 7px 11px;
+            font-size: 12px;
+        }
+        .btn-limpiar-filtros:hover {
+            background-color: var(--accent-coral);
+            color: var(--accent-coral-text);
+            border-color: var(--accent-coral);
+        }
+
+        /* FILTROS Y BUSCADOR */
+        .filtro-grupo {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            background-color: var(--bg-control);
+            border: 1px solid var(--border-subtle);
+            padding: 4px 10px;
+            border-radius: 7px;
+            transition: background-color 0.3s, border-color 0.3s;
+            position: relative;
+        }
+        .filtro-grupo.buscador-principal {
+            min-width: 260px;
+            padding: 5px 12px;
+            border-radius: 8px;
+        }
+        .filtro-grupo label {
+            font-size: 12px;
+            color: var(--text-secondary);
+            font-weight: 400;
+            display: inline-flex;
+            align-items: center;
+        }
+        .filtro-grupo select, .filtro-grupo input {
+            font-family: 'Kanit', sans-serif;
+            font-weight: 400;
+            background-color: transparent;
+            color: var(--text-primary);
+            border: none;
+            padding: 3px 4px;
+            font-size: 13px;
+            outline: none;
+        }
+        .filtro-grupo select option {
+            background-color: var(--bg-surface);
+            color: var(--text-primary);
+        }
+        .contenedor-input-busqueda {
+            position: relative;
+            display: flex;
+            align-items: center;
+            flex-grow: 1;
+        }
+        .filtro-grupo.buscador-principal input {
+            width: 100%;
+            min-width: 140px;
+            padding-right: 22px;
+        }
+        .filtro-grupo input {
+            width: 105px;
+            padding-right: 20px;
+        }
+        .filtro-grupo input::placeholder {
+            color: var(--text-secondary);
+        }
+
+        .btn-limpiar-busqueda {
+            position: absolute;
+            right: 4px;
+            background: none;
+            border: none;
+            color: var(--text-secondary);
+            font-size: 13px;
+            cursor: pointer;
+            display: none;
+            padding: 0;
+            line-height: 1;
+        }
+        .btn-limpiar-busqueda:hover {
+            color: var(--text-primary);
+        }
+
+        /* TÍTULO DE SECCIÓN SUPERIOR */
+        .titulo-seccion-vista {
+            font-size: 26px;
+            font-weight: 700;
+            color: var(--text-primary);
+            margin: 0 0 18px 2px;
+            letter-spacing: 0.2px;
+        }
+
+        /* Modales */
+        .modal-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(10, 13, 24, 0.85);
+            display: none;
+            justify-content: center;
+            align-items: center;
+            padding: 16px;
+            box-sizing: border-box;
+            z-index: 1000;
+        }
+        .modal-formulario {
+            background-color: var(--bg-surface);
+            border: 1px solid var(--border-subtle);
+            border-radius: 10px;
+            width: 100%;
+            max-width: 560px;
+            max-height: 90vh;
+            overflow-y: auto;
+            padding: 25px;
+            box-shadow: 0 10px 28px rgba(0, 0, 0, 0.75);
+            box-sizing: border-box;
+            transition: background-color 0.3s, color 0.3s;
+        }
+        .modal-formulario h3 {
+            margin-top: 0;
+            color: var(--accent-coral);
+            text-align: center;
+            margin-bottom: 20px;
+            font-weight: 500;
+        }
+        .form-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+        }
+        .form-group.full {
+            grid-column: span 2;
+        }
+        .form-group label {
+            font-size: 13px;
+            color: var(--text-secondary);
+        }
+        .form-group input, .form-group select {
+            font-family: 'Kanit', sans-serif;
+            font-weight: 400;
+            background-color: var(--bg-canvas);
+            color: var(--text-primary);
+            border: 1px solid var(--border-subtle);
+            padding: 10px 12px;
+            border-radius: 6px;
+            font-size: 14px;
+            outline: none;
+            box-sizing: border-box;
+            width: 100%;
+        }
+        .form-group input[type="file"] {
+            padding: 7px;
+            cursor: pointer;
+        }
+        .form-group input:focus, .form-group select:focus {
+            border-color: var(--accent-coral);
+        }
+
+        /* DESPLEGABLE CON BÚSQUEDA PARA JUEGO BASE ASOCIADO */
+        .combo-busqueda-wrapper {
+            position: relative;
+            width: 100%;
+        }
+        .combo-busqueda-lista {
+            position: absolute;
+            top: calc(100% + 4px);
+            left: 0;
+            right: 0;
+            max-height: 190px;
+            overflow-y: auto;
+            background-color: var(--bg-canvas);
+            border: 1px solid var(--accent-coral);
+            border-radius: 6px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.75);
+            z-index: 1200;
+            display: none;
+        }
+        .combo-busqueda-lista.abierta {
+            display: block;
+        }
+        .combo-busqueda-opcion {
+            padding: 8px 12px;
+            font-size: 13px;
+            color: var(--text-primary);
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px;
+            border-bottom: 1px solid rgba(51, 62, 102, 0.55);
+        }
+        .combo-busqueda-opcion:last-child {
+            border-bottom: none;
+        }
+        .combo-busqueda-opcion:hover,
+        .combo-busqueda-opcion.activa {
+            background-color: var(--bg-control);
+            color: var(--accent-coral);
+        }
+        .combo-busqueda-vacio {
+            padding: 8px 12px;
+            font-size: 12px;
+            color: var(--text-secondary);
+        }
+
+        .form-acciones {
+            grid-column: span 2;
+            display: flex;
+            justify-content: flex-end;
+            gap: 10px;
+            margin-top: 15px;
+        }
+        .btn-guardar {
+            font-family: 'Kanit', sans-serif;
+            font-weight: 500;
+            background-color: var(--accent-gold);
+            color: #141829;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+        .btn-cancelar {
+            font-family: 'Kanit', sans-serif;
+            font-weight: 400;
+            background-color: var(--bg-control);
+            color: var(--text-primary);
+            border: 1px solid var(--border-subtle);
+            padding: 10px 20px;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+        .error-login {
+            color: #ff5252;
+            text-align: center;
+            font-size: 13px;
+            margin-top: 5px;
+            display: none;
+        }
+
+        /* SECCIÓN DE MES / TIEMPO */
+        .seccion-mes {
+            display: flex;
+            flex-direction: column;
+            background-color: var(--bg-surface);
+            border: 1px solid var(--border-subtle);
+            border-radius: 10px;
+            margin-bottom: 22px;
+            overflow: hidden;
+            max-width: 100%;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.28);
+            transition: background-color 0.3s, border-color 0.3s;
+        }
+
+        .columna-tiempo-superior {
+            display: flex;
+            flex-direction: column;
+            width: 100%;
+        }
+
+        .caja-anio, .caja-mes {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 9px 14px;
+            font-weight: 700;
+            font-size: 15px;
+            text-align: center;
+            letter-spacing: 0.8px;
+            width: 100%;
+            box-sizing: border-box;
+        }
+
+        .caja-anio {
+            background-color: #181E34;
+            color: var(--text-primary);
+            border-bottom: 1px solid var(--border-subtle);
+            transition: background-color 0.3s, border-color 0.3s;
+        }
+
+        .caja-mes {
+            background-color: var(--accent-coral);
+            color: var(--accent-coral-text);
+            border-bottom: 1px solid var(--border-subtle);
+            text-transform: uppercase;
+            font-size: 13px;
+            letter-spacing: 1px;
+            transition: background-color 0.3s, color 0.3s, border-color 0.3s;
+        }
+
+        /* ORIENTACIÓN LATERAL EXCLUSIVA PARA LA SECCIÓN DE LANZAMIENTOS */
+        .seccion-mes.seccion-mes--lanzamientos {
+            flex-direction: row;
+            align-items: stretch;
+        }
+
+        .seccion-mes.seccion-mes--lanzamientos .columna-tiempo-superior {
+            width: 138px;
+            min-width: 138px;
+            flex-shrink: 0;
+            border-right: 1px solid var(--border-subtle);
+            background-color: #181E34;
+        }
+
+        .seccion-mes.seccion-mes--lanzamientos .caja-anio {
+            background-color: #181E34;
+            color: var(--text-primary);
+            font-size: 18px;
+            padding: 16px 12px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+        }
+
+        .seccion-mes.seccion-mes--lanzamientos .caja-mes {
+            background-color: var(--accent-coral);
+            color: var(--accent-coral-text);
+            margin: 6px 10px 14px 10px;
+            padding: 5px 10px;
+            border-radius: 5px;
+            border-bottom: none;
+            flex: 0 0 auto;
+            width: auto;
+            font-size: 12px;
+        }
+
+        /* GRILLA DE JUEGOS */
+        .grilla-juegos {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, 250px);
+            align-items: start;
+            justify-content: start;
+            gap: 20px;
+            padding: 20px;
+            flex-grow: 1;
+        }
+
+        /* GRILLA DE EVENTOS (TARJETAS HORIZONTALES) */
+        .grilla-eventos {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(400px, 1fr));
+            gap: 20px;
+            padding: 20px;
+            flex-grow: 1;
+        }
+
+        .tarjeta-evento {
+            background-color: var(--bg-card);
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 14px rgba(0, 0, 0, 0.4);
+            display: flex;
+            flex-direction: row;
+            align-items: stretch;
+            position: relative;
+            min-height: 132px;
+            border: 1px solid var(--border-subtle);
+            transition: background-color 0.3s, box-shadow 0.3s, border-color 0.3s;
+        }
+
+        .tarjeta-evento img {
+            width: 210px;
+            min-width: 210px;
+            height: 100%;
+            min-height: 132px;
+            object-fit: cover;
+            object-position: center;
+            display: block;
+        }
+
+        .info-evento {
+            padding: 14px 16px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: flex-start;
+            gap: 8px;
+            flex-grow: 1;
+            min-width: 0;
+        }
+
+        .info-evento h3.titulo-evento {
+            font-size: 16px;
+            margin: 0;
+            background-color: var(--accent-coral);
+            color: var(--accent-coral-text);
+            padding: 5px 10px;
+            border-radius: 5px;
+            font-weight: 500;
+            max-width: 100%;
+            word-break: break-word;
+        }
+
+        .tarjeta-evento .btn-editar-tarjeta,
+        .tarjeta-evento .btn-eliminar-tarjeta {
+            font-family: 'Kanit', sans-serif;
+            position: absolute;
+            right: 8px;
+            z-index: 20;
+            display: none;
+            cursor: pointer;
+        }
+        .tarjeta-evento .btn-editar-tarjeta {
+            top: 8px;
+            background-color: rgba(20, 24, 41, 0.92);
+            color: var(--accent-gold);
+            border: 1px solid var(--accent-gold);
+            padding: 5px 8px;
+            border-radius: 4px;
+            font-size: 11px;
+        }
+        .tarjeta-evento .btn-editar-tarjeta:hover {
+            background-color: var(--accent-gold);
+            color: #141829;
+        }
+        .tarjeta-evento .btn-eliminar-tarjeta {
+            bottom: 8px;
+            background-color: rgba(200, 0, 0, 0.88);
+            color: #ffffff;
+            border: 1px solid #ff5252;
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            font-size: 13px;
+            font-weight: 700;
+            align-items: center;
+            justify-content: center;
+        }
+        .tarjeta-evento .btn-eliminar-tarjeta:hover {
+            background-color: #ff5252;
+        }
+
+        /* TARJETA DE JUEGO CON PORTADA CUADRADA Y DESPLIEGUE HACIA ARRIBA SIN HUECO INFERIOR */
+        .tarjeta-juego {
+            background-color: var(--bg-card);
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 5px 14px rgba(0, 0, 0, 0.38);
+            display: flex;
+            flex-direction: column;
+            position: relative;
+            width: 250px;
+            height: 332px;
+            flex-shrink: 0;
+            border: 1px solid rgba(155, 167, 196, 0.14);
+            transition: border-color 0.25s ease, box-shadow 0.25s ease, background-color 0.3s;
+        }
+
+        .tarjeta-juego:hover,
+        .tarjeta-juego:focus-within {
+            border-color: rgba(244, 166, 166, 0.55);
+            box-shadow: 0 10px 24px rgba(0, 0, 0, 0.52);
+        }
+
+        .tarjeta-juego img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            object-position: center;
+            display: block;
+            flex-shrink: 0;
+        }
+
+        /* CAJA INFERIOR QUE SE DESLIZA HACIA ARRIBA SOBRE LA PORTADA CUADRADA */
+        .info-juego {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background-color: var(--bg-card);
+            padding: 10px 13px 12px 13px;
+            text-align: left;
+            display: flex;
+            flex-direction: column;
+            z-index: 4;
+            border-top: 1px solid rgba(155, 167, 196, 0.14);
+            transition: background-color 0.25s ease, box-shadow 0.25s ease;
+        }
+
+        .tarjeta-juego:hover .info-juego,
+        .tarjeta-juego:focus-within .info-juego {
+            background-color: #1c2238;
+            box-shadow: 0 -8px 20px rgba(10, 13, 24, 0.72);
+        }
+
+        .info-juego h3.titulo-lanzamiento {
+            font-size: 14.5px;
+            margin: 0 0 3px 0;
+            background-color: transparent;
+            color: var(--text-primary);
+            padding: 0;
+            border-radius: 0;
+            font-weight: 600;
+            line-height: 1.25;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        .fecha {
+            background-color: transparent;
+            color: var(--text-secondary);
+            padding: 0;
+            border-radius: 0;
+            font-weight: 400;
+            font-size: 12px;
+            display: block;
+            margin-bottom: 7px;
+            line-height: 1.2;
+        }
+
+        /* SECCIÓN OCULTA QUE APARECE AL DESLIZARSE HACIA ARRIBA */
+        .extra-hover-juego {
+            max-height: 0;
+            opacity: 0;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+            margin-bottom: 0;
+            transition: max-height 0.28s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.22s ease, margin-bottom 0.28s ease;
+        }
+
+        .tarjeta-juego:hover .extra-hover-juego,
+        .tarjeta-juego:focus-within .extra-hover-juego {
+            max-height: 92px;
+            opacity: 1;
+            margin-bottom: 8px;
+        }
+
+        .fila-meta-juego {
+            display: flex;
+            align-items: center;
+            justify-content: flex-start;
+            gap: 5px;
+            flex-shrink: 0;
+        }
+
+        /* BOTÓN "T" PARA BÚSQUEDA EXACTA POR SERIE */
+        .btn-buscar-serie {
+            font-family: 'Kanit', sans-serif;
+            background-color: #0b0e19;
+            color: #ffffff;
+            border: 1px solid #475569;
+            border-radius: 4px;
+            padding: 2px 6px;
+            font-size: 10px;
+            font-weight: 700;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            line-height: 1.2;
+            transition: background-color 0.2s, color 0.2s, border-color 0.2s;
+        }
+        .btn-buscar-serie:hover {
+            background-color: #1e293b;
+            border-color: var(--accent-coral);
+        }
+
+        /* SIGLA DE TIPO DE LANZAMIENTO (G / U / DLC / RR) */
+        .badge-tipo-lanzamiento {
+            padding: 2px 7px;
+            border-radius: 4px;
+            font-weight: 700;
+            font-size: 11px;
+            letter-spacing: 0.4px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            line-height: 1.25;
+            border: 1px solid transparent;
+        }
+        .badge-tipo-g {
+            background-color: #2E3756;
+            color: #C7D2FE;
+            border-color: #465380;
+        }
+        .badge-tipo-u {
+            background-color: rgba(34, 197, 94, 0.2);
+            color: #4ade80;
+            border-color: rgba(74, 222, 128, 0.5);
+        }
+        .badge-tipo-dlc {
+            background-color: rgba(249, 115, 22, 0.2);
+            color: #fb923c;
+            border-color: rgba(251, 146, 60, 0.5);
+        }
+        .badge-tipo-rr {
+            background-color: rgba(239, 68, 68, 0.22);
+            color: #f87171;
+            border-color: rgba(248, 113, 113, 0.6);
+        }
+
+        /* BOTÓN CADENA */
+        .btn-vinculos-juego {
+            background-color: var(--bg-control);
+            color: var(--text-secondary);
+            border: 1px solid var(--border-subtle);
+            border-radius: 4px;
+            padding: 2px 6px;
+            font-size: 10px;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            line-height: 1.2;
+            transition: background-color 0.2s, color 0.2s, border-color 0.2s;
+        }
+        .btn-vinculos-juego:hover {
+            background-color: var(--accent-coral);
+            color: var(--accent-coral-text);
+            border-color: var(--accent-coral);
+        }
+
+        .grupo-etiquetas-entidad {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: flex-start;
+            gap: 4px;
+        }
+        .desarrollador-tarjeta, .distribuidor-tarjeta {
+            background-color: #2D3654;
+            color: #B9C5E2;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-size: 10px;
+            display: inline-block;
+            cursor: pointer;
+            border: 1px solid rgba(155, 167, 196, 0.18);
+            transition: background-color 0.2s, color 0.2s, border-color 0.2s;
+        }
+        .desarrollador-tarjeta:hover {
+            background-color: #9FB3C8;
+            color: #141829;
+        }
+        .distribuidor-tarjeta {
+            color: var(--accent-coral);
+            background-color: #161B2E;
+            border: 1px solid rgba(244, 166, 166, 0.28);
+        }
+        .distribuidor-tarjeta:hover {
+            background-color: var(--accent-coral);
+            color: var(--accent-coral-text);
+        }
+
+        .pie-tarjeta-juego {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 6px;
+            flex-shrink: 0;
+        }
+
+        .plataformas {
+            background-color: transparent;
+            color: var(--text-secondary);
+            padding: 0;
+            border-radius: 0;
+            font-size: 11px;
+            display: block;
+            line-height: 1.25;
+            flex-grow: 1;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            transition: color 0.3s;
+        }
+
+        .sin-resultados, .estado-carga-error {
+            text-align: center;
+            color: var(--text-secondary);
+            padding: 40px;
+            font-size: 16px;
+        }
+        .estado-carga-error p {
+            margin: 0 0 14px 0;
+            color: var(--accent-coral);
+        }
+        .btn-reintentar-carga {
+            font-family: 'Kanit', sans-serif;
+            font-weight: 400;
+            background-color: var(--bg-control);
+            color: var(--text-primary);
+            border: 1px solid var(--accent-coral);
+            padding: 8px 16px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 14px;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .btn-reintentar-carga:hover {
+            background-color: var(--accent-coral);
+            color: var(--accent-coral-text);
+        }
+
+        /* BOTONES DE EDICIÓN / ELIMINACIÓN */
+        .tarjeta-juego .btn-editar-tarjeta,
+        .tarjeta-juego .btn-eliminar-tarjeta,
+        .tarjeta-goty-premium .btn-editar-tarjeta,
+        .tarjeta-goty-premium .btn-eliminar-tarjeta {
+            font-family: 'Kanit', sans-serif;
+            position: absolute;
+            z-index: 20;
+            display: none;
+            cursor: pointer;
+        }
+        .tarjeta-juego .btn-editar-tarjeta,
+        .tarjeta-goty-premium .btn-editar-tarjeta {
+            top: 8px;
+            right: 8px;
+            background-color: rgba(20, 24, 41, 0.92);
+            color: var(--accent-gold);
+            border: 1px solid var(--accent-gold);
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-size: 11px;
+        }
+        .tarjeta-juego .btn-editar-tarjeta:hover,
+        .tarjeta-goty-premium .btn-editar-tarjeta:hover {
+            background-color: var(--accent-gold);
+            color: #141829;
+        }
+        .tarjeta-juego .btn-eliminar-tarjeta,
+        .tarjeta-goty-premium .btn-eliminar-tarjeta {
+            top: 8px;
+            left: 8px;
+            background-color: rgba(200, 0, 0, 0.88);
+            color: #ffffff;
+            border: 1px solid #ff5252;
+            width: 26px;
+            height: 26px;
+            border-radius: 50%;
+            font-size: 12px;
+            font-weight: 700;
+            align-items: center;
+            justify-content: center;
+        }
+        .tarjeta-juego .btn-eliminar-tarjeta:hover,
+        .tarjeta-goty-premium .btn-eliminar-tarjeta:hover {
+            background-color: #ff5252;
+        }
+
+        /* SECCIÓN GLOBAL DE RESULTADOS */
+        .seccion-global-resultados {
+            background-color: var(--bg-surface);
+            border: 1px solid var(--border-subtle);
+            border-radius: 10px;
+            margin-bottom: 20px;
+            overflow: hidden;
+            padding: 20px;
+        }
+        .seccion-global-resultados .grilla-juegos,
+        .seccion-global-resultados .grilla-goty,
+        .seccion-global-resultados .grilla-eventos {
+            padding: 0;
+        }
+        .titulo-seccion-global {
+            font-size: 16px;
+            color: var(--accent-coral);
+            margin-top: 0;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            line-height: 1.2;
+        }
+        .titulo-seccion-global .separador-barra {
+            color: var(--text-secondary);
+            font-weight: 300;
+        }
+        .titulo-seccion-global .contador-resultados {
+            color: var(--text-secondary);
+            font-size: 14px;
+            font-weight: 400;
+        }
+
+        /* GOTY PREMIUM */
+        .seccion-goty-container {
+            max-width: 1680px;
+            margin: 0 auto;
+            padding: 10px 0 20px 0;
+        }
+
+        .goty-titulo-seccion {
+            text-align: center;
+            font-size: 26px;
+            font-weight: 700;
+            color: var(--accent-gold);
+            margin-bottom: 30px;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        .grilla-goty {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, 250px);
+            grid-auto-rows: 1fr;
+            justify-content: start;
+            gap: 20px;
+            padding: 0;
+        }
+
+        .seccion-goty-container .grilla-goty {
+            justify-content: center;
+            gap: 25px;
+            padding: 15px 0;
+        }
+
+        .tarjeta-goty-premium {
+            background: linear-gradient(145deg, var(--bg-card) 0%, var(--bg-canvas) 100%);
+            border: 2px solid var(--accent-gold);
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 8px 24px rgba(224, 159, 60, 0.15);
+            display: flex;
+            flex-direction: column;
+            height: 362px;
+            position: relative;
+            width: 250px;
+            flex-shrink: 0;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .tarjeta-goty-premium:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 12px 32px rgba(224, 159, 60, 0.28);
+        }
+
+        .goty-badge-corona {
+            background: linear-gradient(135deg, #e09f3c 0%, #c48325 100%);
+            color: #141829;
+            padding: 6px 10px;
+            font-size: 13px;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            width: 100%;
+            box-sizing: border-box;
+            flex-shrink: 0;
+        }
+
+        .tarjeta-goty-premium img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            object-position: center;
+            display: block;
+            flex-shrink: 0;
+        }
+
+        .info-goty-premium {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            z-index: 4;
+            padding: 9px 10px 10px;
+            text-align: left;
+            background: var(--bg-card);
+            border-top: 1px solid rgba(155, 167, 196, 0.14);
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+            transition: background-color 0.25s ease, box-shadow 0.25s ease;
+        }
+
+        .tarjeta-goty-premium:hover .info-goty-premium,
+        .tarjeta-goty-premium:focus-within .info-goty-premium {
+            background-color: #1c2238;
+            box-shadow: 0 -8px 20px rgba(10, 13, 24, 0.72);
+        }
+
+        .info-goty-premium h3.titulo-goty {
+            font-size: 14.5px;
+            margin: 0 0 3px;
+            color: var(--text-primary);
+            font-weight: 600;
+            line-height: 1.25;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        .info-goty-premium .fecha {
+            margin-bottom: 4px;
+        }
+
+        .pie-tarjeta-goty {
+            align-items: center;
+            gap: 5px;
+        }
+
+        .pie-tarjeta-goty .plataformas {
+            min-width: 0;
+        }
+
+        .pie-tarjeta-goty .fila-meta-juego {
+            flex-shrink: 0;
+            gap: 4px;
+        }
+
+        .info-goty-premium .extra-hover-juego {
+            width: 100%;
+        }
+
+        .tarjeta-goty-premium:hover .extra-hover-juego,
+        .tarjeta-goty-premium:focus-within .extra-hover-juego {
+            max-height: 92px;
+            opacity: 1;
+            margin-bottom: 8px;
+        }
+
+        .tarjeta-goty-premium .desarrollador-goty,
+        .tarjeta-goty-premium .distribuidor-goty {
+            margin: 0;
+            align-self: flex-start;
+        }
+
+        .desarrollador-goty, .distribuidor-goty {
+            background-color: var(--bg-control);
+            color: var(--accent-gold);
+            padding: 3px 8px;
+            border-radius: 4px;
+            font-size: 11px;
+            display: inline-block;
+            border: 1px solid rgba(224, 159, 60, 0.35);
+            cursor: pointer;
+            margin: 2px;
+        }
+        .desarrollador-goty:hover {
+            background-color: var(--accent-gold);
+            color: #141829;
+        }
+        .distribuidor-goty {
+            color: var(--text-secondary);
+            background-color: var(--bg-canvas);
+            border-color: var(--border-subtle);
+        }
+
+        /* MODO CLARO */
+        body.light-mode {
+            background-color: #F4FBFF;
+            color: #0B1026;
+        }
+        body.light-mode .header-fijo {
+            background-color: rgba(244, 251, 255, 0.96);
+            border-bottom-color: #C7CCFF;
+        }
+        body.light-mode .header-fila-inferior {
+            border-top-color: rgba(199, 204, 255, 0.75);
+        }
+        body.light-mode h1,
+        body.light-mode .titulo-seccion-vista {
+            color: #0B1026;
+        }
+        body.light-mode .btn-navegacion,
+        body.light-mode .btn-login-logout,
+        body.light-mode .btn-tema {
+            background-color: #D7E6E8;
+            color: #0B1026;
+            border-color: #C7CCFF;
+        }
+        body.light-mode .btn-navegacion:hover,
+        body.light-mode .btn-navegacion.activa,
+        body.light-mode .btn-login-logout:hover,
+        body.light-mode .btn-tema:hover {
+            background-color: #6E73F5;
+            border-color: #6E73F5;
+            color: #F4FBFF;
+        }
+        body.light-mode .btn-limpiar-filtros {
+            background-color: #FFF2D6;
+            color: #7a4905;
+            border-color: #e09f3c;
+        }
+        body.light-mode .filtro-grupo {
+            background-color: #D7E6E8;
+            border-color: #C7CCFF;
+        }
+        body.light-mode .filtro-grupo label {
+            color: #3a42b8;
+        }
+        body.light-mode .filtro-grupo select,
+        body.light-mode .filtro-grupo input,
+        body.light-mode .filtro-grupo input::placeholder {
+            color: #0B1026;
+        }
+        body.light-mode .filtro-grupo select option {
+            background-color: #F4FBFF;
+            color: #0B1026;
+        }
+        body.light-mode .seccion-mes,
+        body.light-mode .seccion-global-resultados {
+            background-color: #E3EFF2;
+            border-color: #C7CCFF;
+        }
+        body.light-mode .caja-anio,
+        body.light-mode .seccion-mes.seccion-mes--lanzamientos .columna-tiempo-superior,
+        body.light-mode .seccion-mes.seccion-mes--lanzamientos .caja-anio {
+            background-color: #C7CCFF;
+            color: #0B1026;
+            border-color: #9FA6F5;
+        }
+        body.light-mode .caja-mes,
+        body.light-mode .seccion-mes.seccion-mes--lanzamientos .caja-mes {
+            background-color: #FFF2D6;
+            color: #7a4905;
+        }
+        body.light-mode .tarjeta-juego,
+        body.light-mode .tarjeta-evento {
+            background-color: #F4FBFF;
+            border-color: #C7CCFF;
+        }
+        body.light-mode .info-juego {
+            background-color: #F4FBFF;
+            border-top-color: #C7CCFF;
+        }
+        body.light-mode .tarjeta-juego:hover .info-juego,
+        body.light-mode .tarjeta-juego:focus-within .info-juego {
+            background-color: #EAF4F7;
+            box-shadow: 0 -8px 20px rgba(110, 115, 245, 0.22);
+        }
+        body.light-mode .info-juego h3.titulo-lanzamiento {
+            color: #0B1026;
+        }
+        body.light-mode .fecha,
+        body.light-mode .plataformas {
+            color: #475569;
+        }
+        body.light-mode .badge-tipo-g {
+            background-color: #E0E7FF;
+            color: #1E3A8A;
+            border-color: #93C5FD;
+        }
+        body.light-mode .desarrollador-tarjeta {
+            background-color: #D7E6E8;
+            color: #0B1026;
+        }
+        body.light-mode .distribuidor-tarjeta {
+            background-color: #FFF2D6;
+            color: #7a4905;
+        }
+        body.light-mode .info-evento h3.titulo-evento {
+            background-color: #6E73F5;
+            color: #F4FBFF;
+        }
+        body.light-mode .tarjeta-goty-premium {
+            background: linear-gradient(145deg, #F4FBFF 0%, #FFF2D6 100%);
+        }
+        body.light-mode .info-goty-premium {
+            background: #FFF2D6;
+            border-top-color: #C7CCFF;
+        }
+        body.light-mode .tarjeta-goty-premium:hover .info-goty-premium,
+        body.light-mode .tarjeta-goty-premium:focus-within .info-goty-premium {
+            background: #EAF4F7;
+            box-shadow: 0 -8px 20px rgba(110, 115, 245, 0.22);
+        }
+        body.light-mode .info-goty-premium .fecha {
+            color: #475569;
+        }
+        body.light-mode .info-goty-premium h3.titulo-goty {
+            color: #0B1026;
+        }
+        body.light-mode .modal-formulario {
+            background-color: #F4FBFF;
+            border-color: #C7CCFF;
+            color: #0B1026;
+        }
+        body.light-mode .form-group input,
+        body.light-mode .form-group select {
+            background-color: #D7E6E8;
+            color: #0B1026;
+            border-color: #C7CCFF;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 1500px) {
+            .seccion-goty-container .grilla-goty {
+                grid-template-columns: repeat(auto-fill, 250px);
+                justify-content: start;
+            }
+        }
+
+        @media (max-width: 768px) {
+            body {
+                padding: 10px;
+            }
+
+            .header-fijo {
+                padding: 10px;
+                border-radius: 8px;
+            }
+
+            .header-controles-principales {
+                width: 100%;
+                justify-content: stretch;
+            }
+
+            .filtro-grupo.buscador-principal {
+                width: 100%;
+                min-width: 0;
+            }
+
+            .header-fila-inferior {
+                flex-direction: column;
+                align-items: stretch;
+            }
+
+            .nav-centro {
+                width: 100%;
+                flex-direction: column;
+                align-items: stretch;
+            }
+
+            .filtro-grupo {
+                width: 100%;
+                box-sizing: border-box;
+            }
+
+            .filtro-grupo input {
+                width: 100%;
+                padding-right: 25px;
+            }
+
+            .seccion-mes.seccion-mes--lanzamientos {
+                flex-direction: column;
+            }
+
+            .seccion-mes.seccion-mes--lanzamientos .columna-tiempo-superior {
+                width: 100%;
+                min-width: 0;
+                border-right: none;
+                border-bottom: 1px solid var(--border-subtle);
+            }
+
+            .seccion-mes.seccion-mes--lanzamientos .caja-anio {
+                padding: 10px 12px;
+                font-size: 16px;
+            }
+
+            .seccion-mes.seccion-mes--lanzamientos .caja-mes {
+                margin: 0;
+                border-radius: 0;
+                padding: 7px 12px;
+            }
+
+            .grilla-eventos {
+                grid-template-columns: 1fr;
+                padding: 15px;
+            }
+
+            .tarjeta-evento {
+                flex-direction: column;
+            }
+
+            .tarjeta-evento img {
+                width: 100%;
+                min-width: 0;
+                height: 150px;
+            }
+
+            .grilla-juegos, .grilla-goty {
+                display: flex;
+                overflow-x: auto;
+                scroll-snap-type: x mandatory;
+                -webkit-overflow-scrolling: touch;
+                gap: 18px;
+                padding: 15px;
+                justify-content: start;
+                align-items: flex-start;
+            }
+
+            .seccion-global-resultados .grilla-juegos,
+            .seccion-global-resultados .grilla-goty {
+                padding: 0;
+            }
+
+            .tarjeta-juego, .tarjeta-goty-premium {
+                scroll-snap-align: start;
+            }
+            .tarjeta-goty-premium {
+                height: 362px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- CABECERA FIJA SUPERIOR -->
+    <div class="header-fijo">
+        <div class="header-fila-superior">
+            <div class="header-izquierda" onclick="cambiarVista('calendario')">
+                <svg class="logo-svg-marca" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Logo Calendario de Lanzamientos">
+                    <rect x="2" y="2" width="36" height="36" rx="9" fill="#232B47" stroke="#5B6796" stroke-width="1.6"/>
+                    <path d="M11 19.5C11 16.5 13.2 14.5 16 14.5H24C26.8 14.5 29 16.5 29 19.5L30.3 25.2C30.7 27.1 29.2 28.8 27.3 28.8C26.2 28.8 25.2 28.2 24.7 27.2L23.8 25.4H16.2L15.3 27.2C14.8 28.2 13.8 28.8 12.7 28.8C10.8 28.8 9.3 27.1 9.7 25.2L11 19.5Z" fill="#E6ECFF"/>
+                    <path d="M15.5 17.5V21.5M13.5 19.5H17.5" stroke="#1E253E" stroke-width="2" stroke-linecap="round"/>
+                    <circle cx="24.5" cy="18.2" r="1.3" fill="#4F46E5"/>
+                    <circle cx="26.8" cy="20.2" r="1.3" fill="#F4A6A6"/>
+                    <path d="M18.2 10.5H21.8V12.8C21.8 13.8 21 14.5 20 14.5C19 14.5 18.2 13.8 18.2 12.8V10.5Z" fill="#FBBF24"/>
+                </svg>
+                <h1>Calendario de Lanzamientos</h1>
+            </div>
+
+            <div class="header-controles-principales">
+                <!-- BUSCADOR PRINCIPAL -->
+                <div class="filtro-grupo buscador-principal">
+                    <label for="input-busqueda"><i class="fa-solid fa-magnifying-glass"></i></label>
+                    <div class="contenedor-input-busqueda">
+                        <input type="text" id="input-busqueda" placeholder="Buscar..." oninput="manejarEntradaBusqueda()">
+                        <button id="btn-limpiar-busqueda" class="btn-limpiar-busqueda" onclick="limpiarBusqueda()" title="Limpiar búsqueda">
+                            <i class="fa-solid fa-xmark"></i>
+                        </button>
+                    </div>
+                    <select id="filtro-alcance-busqueda" onchange="manejarCambioAlcanceBusqueda()" title="Alcance de búsqueda" style="border-left: 1px solid var(--border-subtle); padding-left: 8px; cursor: pointer;">
+                        <option value="seccion">Sección actual</option>
+                        <option value="global">Global (Todo)</option>
+                    </select>
+                </div>
+
+                <!-- FILTRO DE PLATAFORMA EN CABECERA -->
+                <div class="filtro-grupo" id="grupo-filtro-plataforma">
+                    <label for="filtro-plataforma">Plataforma:</label>
+                    <select id="filtro-plataforma" onchange="renderizarSegunVista(false)">
+                        <option value="todas">Todas</option>
+                        <option value="Steam">Steam</option>
+                        <option value="PlayStation 5">PlayStation 5</option>
+                        <option value="PlayStation 4">PlayStation 4</option>
+                        <option value="Nintendo Switch">Nintendo Switch</option>
+                        <option value="Nintendo Switch 2">Nintendo Switch 2</option>
+                    </select>
+                </div>
+
+                <button id="btn-tema" class="btn-tema" onclick="alternarTema()">
+                    <i class="fa-solid fa-sun"></i> Modo Claro
+                </button>
+
+                <button id="btn-login-logout" class="btn-login-logout" onclick="gestionarSesion()">
+                    <i class="fa-solid fa-lock"></i> Iniciar Sesión
+                </button>
+            </div>
+        </div>
+
+        <div class="header-fila-inferior">
+            <div class="nav-centro">
+                <button id="nav-calendario" class="btn-navegacion activa" onclick="cambiarVista('calendario')">
+                    <i class="fa-solid fa-calendar-days"></i> Calendario
+                </button>
+                <button id="nav-tbd" class="btn-navegacion" onclick="cambiarVista('tbd')">
+                    <i class="fa-solid fa-hourglass-half"></i> TBA
+                </button>
+                <button id="nav-goty" class="btn-navegacion btn-goty-estilo" onclick="cambiarVista('goty')">
+                    <i class="fa-solid fa-trophy"></i> GOTY List
+                </button>
+                <button id="nav-eventos" class="btn-navegacion" onclick="cambiarVista('eventos')">
+                    <i class="fa-solid fa-masks-theater"></i> Eventos
+                </button>
+
+                <div id="panel-filtros" style="display: flex; gap: 8px; flex-wrap: wrap; align-items: center;">
+                    <!-- FILTRO DE AÑO -->
+                    <div class="filtro-grupo" id="grupo-filtro-anio">
+                        <label for="filtro-anio">Año:</label>
+                        <select id="filtro-anio" onchange="renderizarSegunVista(false)">
+                            <option value="todos">Todos</option>
+                        </select>
+                    </div>
+
+                    <!-- BOTÓN LIMPIAR -->
+                    <button class="btn-limpiar-filtros" onclick="limpiarFiltrosAvanzados()" title="Quitar filtros, texto y restablecer a sección actual">
+                        <i class="fa-solid fa-filter-circle-xmark"></i> Limpiar
+                    </button>
+                </div>
+
+                <button id="btn-agregar" class="btn-accion" onclick="abrirModalCrear()">
+                    <i class="fa-solid fa-plus"></i> Agregar Nuevo Juego
+                </button>
+                <button id="btn-modo-editar" class="btn-modo-editar" onclick="alternarModoEdicion()">
+                    <i class="fa-solid fa-pen-to-square"></i> Activar Edición
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL DE LOGIN -->
+    <div id="modal-overlay-login" class="modal-overlay">
+        <div class="modal-formulario">
+            <h3>Acceso de Administrador</h3>
+            <form onsubmit="procesarLogin(event)">
+                <div class="form-grid">
+                    <div class="form-group full">
+                        <label for="input-usuario">Usuario</label>
+                        <input type="text" id="input-usuario" required placeholder="Usuario">
+                    </div>
+                    <div class="form-group full">
+                        <label for="input-pass">GitHub Personal Access Token</label>
+                        <input type="password" id="input-pass" required placeholder="Token de GitHub">
+                    </div>
+                    <div class="form-group full">
+                        <div id="error-login" class="error-login">Token inválido o error de autenticación.</div>
+                    </div>
+                    <div class="form-acciones">
+                        <button type="button" class="btn-cancelar" onclick="cerrarModalLogin()">Cancelar</button>
+                        <button type="submit" class="btn-guardar">Entrar</button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- MODAL DE FORMULARIO -->
+    <div id="modal-overlay-formulario" class="modal-overlay">
+        <div class="modal-formulario">
+            <h3 id="titulo-form">Registrar Juego</h3>
+            <form id="form-nuevo-juego" onsubmit="guardarJuego(event)" autocomplete="off">
+                <input type="hidden" id="input-index" value="-1">
+                <input type="hidden" id="input-origen-vista" value="calendario">
+
+                <div class="form-grid">
+                    <div class="form-group full">
+                        <label id="label-titulo" for="input-titulo">Título del Juego</label>
+                        <input type="text" id="input-titulo" required placeholder="Ej. Hollow Knight: Silksong">
+                    </div>
+
+                    <div id="grupo-serie" class="form-group campo-calendario-tbd campo-solo-juego campo-goty-serie">
+                        <label for="input-serie">Serie / Franquicia</label>
+                        <input type="text" id="input-serie" placeholder="Ej. Metro, Dark Souls">
+                    </div>
+
+                    <div id="grupo-tipo" class="form-group campo-calendario-tbd campo-solo-juego campo-goty-tipo">
+                        <label for="input-tipo">Tipo de Lanzamiento</label>
+                        <select id="input-tipo" onchange="actualizarCampoJuegoBase()">
+                            <option value="G">Juego completo (G)</option>
+                            <option value="U">Actualización (U)</option>
+                            <option value="DLC">DLC / Expansión (DLC)</option>
+                            <option value="RR">Re-Lanzamiento (RR)</option>
+                        </select>
+                    </div>
+
+                    <div id="grupo-juego-base" class="form-group full" style="display: none;">
+                        <label id="label-juego-base" for="input-juego-base">Juego Vinculado (Actualización / DLC)</label>
+                        <div class="combo-busqueda-wrapper" id="combo-juego-base-wrapper">
+                            <input
+                                type="text"
+                                id="input-juego-base"
+                                placeholder="Buscar o escribir el juego base vinculado..."
+                                onfocus="abrirDesplegableJuegoBase()"
+                                oninput="filtrarDesplegableJuegoBase()"
+                                onkeydown="manejarTeclasJuegoBase(event)"
+                            >
+                            <div id="lista-juego-base" class="combo-busqueda-lista" role="listbox"></div>
+                        </div>
+                    </div>
+
+                    <div class="form-group campo-calendario-tbd campo-evento-fecha">
+                        <label id="label-fecha" for="input-fecha">Fecha de Lanzamiento (Dejar en blanco para TBA)</label>
+                        <input type="date" id="input-fecha">
+                    </div>
+
+                    <div class="form-group campo-tbd-anio campo-evento-tbd" style="display: none;">
+                        <label id="label-anio-estimado" for="input-anio-estimado">Año Posible/Estimado (TBA)</label>
+                        <input type="number" id="input-anio-estimado" min="2024" max="2035" placeholder="Ej. 2027">
+                    </div>
+
+                    <div class="form-group campo-calendario-tbd campo-solo-juego campo-goty-plataformas">
+                        <label for="input-plataformas">Plataformas</label>
+                        <input type="text" id="input-plataformas" placeholder="Ej. Steam, Nintendo Switch">
+                    </div>
+
+                    <div class="form-group campo-solo-juego">
+                        <label for="input-desarrollador">Desarrollador</label>
+                        <input type="text" id="input-desarrollador" placeholder="Ej. Fool's Theory, Atlus (P-Studio)">
+                    </div>
+
+                    <div class="form-group campo-solo-juego">
+                        <label for="input-distribuidor">Distribuidor</label>
+                        <input type="text" id="input-distribuidor" placeholder="Ej. Sega, Atlus">
+                    </div>
+
+                    <div class="form-group campo-goty" style="display: none;">
+                        <label for="input-anio-goty">Año GOTY</label>
+                        <input type="number" id="input-anio-goty" min="2004" max="2030" placeholder="Ej. 2026">
+                    </div>
+
+                    <div class="form-group full">
+                        <label for="input-imagen-file">Imagen de Portada (Opcional)</label>
+                        <input type="file" id="input-imagen-file" accept="image/*">
+                        <input type="hidden" id="input-imagen-actual" value="">
+                        <small style="color: var(--text-secondary); margin-top: 4px; display: block;">Si no seleccionas ninguna, se usará una imagen por defecto.</small>
+                    </div>
+
+                    <div class="form-acciones">
+                        <button type="button" class="btn-cancelar" onclick="ocultarFormularios()">Cancelar</button>
+                        <button type="submit" id="btn-guardar-form" class="btn-guardar">Guardar</button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <div id="vista-contenido"></div>
+
+    <script>
+        const GITHUB_REPO = "sflorentin21/lanzamientos-gotylist";
+        const API_URL = `https://api.github.com/repos/${GITHUB_REPO}/contents/juegos.json`;
+        const RAW_BASE_URL = `https://raw.githubusercontent.com/${GITHUB_REPO}`;
+
+        let juegos = [];
+        let juegosTbd = [];
+        let listaGoty = [];
+        let listaEventos = [];
+        let fileSHA = "";
+        let githubTokenSesion = sessionStorage.getItem('github_token') || "";
+        let errorCargaDatos = false;
+
+        let filtroVinculoJuegoBase = "";
+        let filtroSerieExacta = "";
+
+        let opcionesJuegoBaseFiltradas = [];
+        let indiceActivoJuegoBase = -1;
+
+        let vistaActual = 'calendario';
+        let modoEdicionActivo = false;
+        let esAdmin = !!githubTokenSesion;
+
+        function escaparHtml(texto) {
+            if (!texto) return '';
+            return texto
+                .replace(/&/g, "&amp;")
+                .replace(/</g, "&lt;")
+                .replace(/>/g, "&gt;")
+                .replace(/"/g, "&quot;")
+                .replace(/'/g, "&#039;");
+        }
+
+        function actualizarEstadoBotonesNavegacion() {
+            ['calendario', 'tbd', 'goty', 'eventos'].forEach(v => {
+                const btn = document.getElementById(`nav-${v}`);
+                if (btn) btn.classList.toggle('activa', vistaActual === v);
+            });
+        }
+
+        function normalizarTipoLanzamiento(tipo) {
+            const val = (tipo || 'G').toString().trim().toUpperCase();
+            if (val === 'U' || val === 'UPDATE' || val === 'ACTUALIZACION' || val === 'ACTUALIZACIÓN') return 'U';
+            if (val === 'DLC' || val === 'EXPANSION' || val === 'EXPANSIÓN') return 'DLC';
+            if (val === 'RR' || val === 'RE-LANZAMIENTO' || val === 'RELANZAMIENTO' || val === 'REMASTER') return 'RR';
+            return 'G';
+        }
+
+        function requiereJuegoBaseAsociado(tipo) {
+            const norm = normalizarTipoLanzamiento(tipo);
+            return norm === 'DLC' || norm === 'U' || norm === 'RR';
+        }
+
+        function obtenerCatalogoJuegosBase() {
+            const mapaTitulos = new Map();
+            const fuentes = [juegos, juegosTbd, listaGoty];
+
+            fuentes.forEach(lista => {
+                (lista || []).forEach(item => {
+                    if (!item || !item.titulo) return;
+                    if (normalizarTipoLanzamiento(item.tipo) === 'G') {
+                        const limpio = item.titulo.trim();
+                        if (!limpio) return;
+                        const clave = limpio.toLowerCase();
+                        if (!mapaTitulos.has(clave)) {
+                            mapaTitulos.set(clave, limpio);
+                        }
+                    }
+                });
+            });
+
+            return Array.from(mapaTitulos.values()).sort((a, b) => a.localeCompare(b, 'es', { sensitivity: 'base' }));
+        }
+
+        function renderizarListaJuegoBase() {
+            const listaEl = document.getElementById('lista-juego-base');
+            const inputEl = document.getElementById('input-juego-base');
+            if (!listaEl || !inputEl) return;
+
+            const consulta = inputEl.value.trim().toLowerCase();
+            const todosBase = obtenerCatalogoJuegosBase();
+
+            opcionesJuegoBaseFiltradas = consulta
+                ? todosBase.filter(titulo => titulo.toLowerCase().includes(consulta))
+                : todosBase;
+
+            if (indiceActivoJuegoBase >= opcionesJuegoBaseFiltradas.length) {
+                indiceActivoJuegoBase = opcionesJuegoBaseFiltradas.length - 1;
+            }
+
+            if (!opcionesJuegoBaseFiltradas.length) {
+                listaEl.innerHTML = `<div class="combo-busqueda-vacio">Sin coincidencias en juegos base (se guardará el texto ingresado).</div>`;
+                return;
+            }
+
+            listaEl.innerHTML = opcionesJuegoBaseFiltradas.map((titulo, idx) => {
+                const claseActiva = idx === indiceActivoJuegoBase ? ' activa' : '';
+                const esc = escaparHtml(titulo);
+                return `<div class="combo-busqueda-opcion${claseActiva}" role="option" data-valor="${esc}" onmousedown="seleccionarJuegoBaseDesdeLista(this.getAttribute('data-valor'), event)"><span>${esc}</span></div>`;
+            }).join('');
+        }
+
+        function abrirDesplegableJuegoBase() {
+            const listaEl = document.getElementById('lista-juego-base');
+            if (!listaEl) return;
+            indiceActivoJuegoBase = -1;
+            renderizarListaJuegoBase();
+            listaEl.classList.add('abierta');
+        }
+
+        function cerrarDesplegableJuegoBase() {
+            const listaEl = document.getElementById('lista-juego-base');
+            if (listaEl) {
+                listaEl.classList.remove('abierta');
+            }
+            indiceActivoJuegoBase = -1;
+        }
+
+        function filtrarDesplegableJuegoBase() {
+            indiceActivoJuegoBase = -1;
+            renderizarListaJuegoBase();
+            const listaEl = document.getElementById('lista-juego-base');
+            if (listaEl && !listaEl.classList.contains('abierta')) {
+                listaEl.classList.add('abierta');
+            }
+        }
+
+        function seleccionarJuegoBaseDesdeLista(valor, event) {
+            if (event) event.preventDefault();
+            const inputEl = document.getElementById('input-juego-base');
+            if (inputEl) {
+                inputEl.value = valor || '';
+            }
+            cerrarDesplegableJuegoBase();
+        }
+
+        function manejarTeclasJuegoBase(event) {
+            const listaEl = document.getElementById('lista-juego-base');
+            if (!listaEl) return;
+
+            if (!listaEl.classList.contains('abierta') && (event.key === 'ArrowDown' || event.key === 'ArrowUp')) {
+                abrirDesplegableJuegoBase();
+                event.preventDefault();
+                return;
+            }
+
+            if (!opcionesJuegoBaseFiltradas.length) return;
+
+            if (event.key === 'ArrowDown') {
+                event.preventDefault();
+                indiceActivoJuegoBase = (indiceActivoJuegoBase + 1) % opcionesJuegoBaseFiltradas.length;
+                renderizarListaJuegoBase();
+            } else if (event.key === 'ArrowUp') {
+                event.preventDefault();
+                indiceActivoJuegoBase = (indiceActivoJuegoBase - 1 + opcionesJuegoBaseFiltradas.length) % opcionesJuegoBaseFiltradas.length;
+                renderizarListaJuegoBase();
+            } else if (event.key === 'Enter' && listaEl.classList.contains('abierta') && indiceActivoJuegoBase >= 0) {
+                event.preventDefault();
+                const elegido = opcionesJuegoBaseFiltradas[indiceActivoJuegoBase];
+                seleccionarJuegoBaseDesdeLista(elegido);
+            } else if (event.key === 'Escape') {
+                cerrarDesplegableJuegoBase();
+            }
+        }
+
+        document.addEventListener('click', function(event) {
+            const wrapper = document.getElementById('combo-juego-base-wrapper');
+            if (wrapper && !wrapper.contains(event.target)) {
+                cerrarDesplegableJuegoBase();
+            }
+        });
+
+        function obtenerEtiquetaTipo(tipo) {
+            const norm = normalizarTipoLanzamiento(tipo);
+            if (norm === 'U') {
+                return `<span class="badge-tipo-lanzamiento badge-tipo-u" title="Actualización">U</span>`;
+            }
+            if (norm === 'DLC') {
+                return `<span class="badge-tipo-lanzamiento badge-tipo-dlc" title="DLC">DLC</span>`;
+            }
+            if (norm === 'RR') {
+                return `<span class="badge-tipo-lanzamiento badge-tipo-rr" title="Re-Lanzamiento">RR</span>`;
+            }
+            return `<span class="badge-tipo-lanzamiento badge-tipo-g" title="Juego completo">G</span>`;
+        }
+
+        function obtenerTituloBaseVinculo(item) {
+            if (!item) return '';
+            const tipo = normalizarTipoLanzamiento(item.tipo);
+            if (requiereJuegoBaseAsociado(tipo)) {
+                return ((item.juegoBase || '').trim() || (item.titulo || '').trim());
+            }
+            return (item.titulo || '').trim();
+        }
+
+        function perteneceAlGrupoVinculado(item, tituloBaseObjetivo) {
+            const objetivo = (tituloBaseObjetivo || '').trim().toLowerCase();
+            if (!objetivo || !item) return false;
+            const tituloItem = (item.titulo || '').trim().toLowerCase();
+            const baseItem = (item.juegoBase || '').trim().toLowerCase();
+            return tituloItem === objetivo || (baseItem !== "" && baseItem === objetivo);
+        }
+
+        function buscarVinculosJuego(tituloBase) {
+            const limpio = (tituloBase || '').trim();
+            if (!limpio) return;
+
+            filtroVinculoJuegoBase = limpio;
+            filtroSerieExacta = "";
+            document.getElementById('input-busqueda').value = "";
+            document.getElementById('btn-limpiar-busqueda').style.display = 'none';
+            document.getElementById('filtro-alcance-busqueda').value = 'global';
+            document.getElementById('grupo-filtro-plataforma').style.display = (vistaActual === 'calendario' || vistaActual === 'tbd') ? 'flex' : 'none';
+
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+            renderizarSegunVista(false);
+        }
+
+        function renderizarBotonCadenaJuego(juego) {
+            const tituloBase = obtenerTituloBaseVinculo(juego);
+            if (!tituloBase) return '';
+            const escBase = escaparHtml(tituloBase);
+            return `<button type="button" class="btn-vinculos-juego" data-base="${escBase}" onclick="event.stopPropagation(); buscarVinculosJuego(this.getAttribute('data-base'))" title="Ver juego base, DLCs, actualizaciones y re-lanzamientos de &quot;${escBase}&quot;"><i class="fa-solid fa-link"></i></button>`;
+        }
+
+        function coincideSerieExacta(item, serieObjetivo) {
+            const objetivo = (serieObjetivo || '').trim().toLowerCase();
+            if (!objetivo || !item) return false;
+            const serieItem = (item.serie || '').trim().toLowerCase();
+            const tituloItem = (item.titulo || '').trim().toLowerCase();
+            return serieItem === objetivo || tituloItem === objetivo;
+        }
+
+        function buscarPorSerieOculta(termino) {
+            const valorBusqueda = (termino || '').trim();
+            if (!valorBusqueda) return;
+
+            filtroVinculoJuegoBase = "";
+            filtroSerieExacta = valorBusqueda;
+            const inputBusqueda = document.getElementById('input-busqueda');
+            const selectAlcance = document.getElementById('filtro-alcance-busqueda');
+            const btnLimpiar = document.getElementById('btn-limpiar-busqueda');
+            const grupoPlataforma = document.getElementById('grupo-filtro-plataforma');
+
+            inputBusqueda.value = valorBusqueda;
+            selectAlcance.value = 'global';
+            btnLimpiar.style.display = 'block';
+            grupoPlataforma.style.display = (vistaActual === 'calendario' || vistaActual === 'tbd') ? 'flex' : 'none';
+
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+            renderizarSegunVista(false);
+        }
+
+        function renderizarBotonSerieT(juego) {
+            const serieValor = (juego.serie || '').trim();
+            const respaldoTitulo = (juego.titulo || '').trim();
+            const termino = serieValor || respaldoTitulo;
+            if (!termino) return '';
+
+            const escTermino = escaparHtml(termino);
+            const tituloTooltip = serieValor
+                ? `Buscar exactamente la serie: &quot;${escTermino}&quot;`
+                : `Buscar exactamente el título: &quot;${escTermino}&quot;`;
+
+            return `<button type="button" class="btn-buscar-serie" data-serie="${escTermino}" onclick="event.stopPropagation(); buscarPorSerieOculta(this.getAttribute('data-serie'))" title="${tituloTooltip}">T</button>`;
+        }
+
+        function dividirEntidades(valor) {
+            if (!valor) return [];
+            return valor
+                .split(',')
+                .map(s => s.trim())
+                .filter(Boolean);
+        }
+
+        function renderizarEtiquetasEntidad(valor, claseBase, accionTooltip = 'Buscar') {
+            const entidades = dividirEntidades(valor);
+            if (!entidades.length) return '';
+
+            const chips = entidades.map(entidad => {
+                const esc = escaparHtml(entidad);
+                return `<span class="${claseBase}" data-entidad="${esc}" onclick="event.stopPropagation(); buscarPorEntidad(this.getAttribute('data-entidad'))" title="${accionTooltip} ${esc}">${esc}</span>`;
+            }).join('');
+
+            return `<div class="grupo-etiquetas-entidad">${chips}</div>`;
+        }
+
+        function buscarPorEntidad(nombre) {
+            if (!nombre) return;
+            filtroVinculoJuegoBase = "";
+            filtroSerieExacta = "";
+            const inputBusqueda = document.getElementById('input-busqueda');
+            const selectAlcance = document.getElementById('filtro-alcance-busqueda');
+            const btnLimpiar = document.getElementById('btn-limpiar-busqueda');
+            const grupoPlataforma = document.getElementById('grupo-filtro-plataforma');
+
+            inputBusqueda.value = nombre;
+            selectAlcance.value = 'global';
+            btnLimpiar.style.display = 'block';
+            grupoPlataforma.style.display = (vistaActual === 'calendario' || vistaActual === 'tbd') ? 'flex' : 'none';
+
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+            renderizarSegunVista(false);
+        }
+
+        function inicializarTema() {
+            const temaGuardado = localStorage.getItem('pref_tema');
+            const btnTema = document.getElementById('btn-tema');
+            if (temaGuardado === 'light') {
+                document.body.classList.add('light-mode');
+                btnTema.innerHTML = '<i class="fa-solid fa-moon"></i> Modo Oscuro';
+            } else {
+                document.body.classList.remove('light-mode');
+                btnTema.innerHTML = '<i class="fa-solid fa-sun"></i> Modo Claro';
+            }
+        }
+
+        function alternarTema() {
+            const esClaro = document.body.classList.toggle('light-mode');
+            const btnTema = document.getElementById('btn-tema');
+
+            if (esClaro) {
+                btnTema.innerHTML = '<i class="fa-solid fa-moon"></i> Modo Oscuro';
+                localStorage.setItem('pref_tema', 'light');
+            } else {
+                btnTema.innerHTML = '<i class="fa-solid fa-sun"></i> Modo Claro';
+                localStorage.setItem('pref_tema', 'dark');
+            }
+        }
+
+        function manejarEntradaBusqueda() {
+            filtroVinculoJuegoBase = "";
+            filtroSerieExacta = "";
+            const input = document.getElementById('input-busqueda');
+            const btnLimpiar = document.getElementById('btn-limpiar-busqueda');
+            btnLimpiar.style.display = input.value.trim().length > 0 ? 'block' : 'none';
+            renderizarSegunVista(false);
+        }
+
+        function manejarCambioAlcanceBusqueda() {
+            const input = document.getElementById('input-busqueda');
+            if (filtroSerieExacta && input.value.trim().toLowerCase() !== filtroSerieExacta.trim().toLowerCase()) {
+                filtroSerieExacta = "";
+            }
+            renderizarSegunVista(false);
+        }
+
+        function limpiarBusqueda() {
+            filtroVinculoJuegoBase = "";
+            filtroSerieExacta = "";
+            document.getElementById('input-busqueda').value = "";
+            document.getElementById('btn-limpiar-busqueda').style.display = 'none';
+            renderizarSegunVista(false);
+        }
+
+        function limpiarFiltrosAvanzados() {
+            filtroVinculoJuegoBase = "";
+            filtroSerieExacta = "";
+            document.getElementById('filtro-anio').value = "todos";
+            document.getElementById('filtro-plataforma').value = "todas";
+            document.getElementById('input-busqueda').value = "";
+            document.getElementById('filtro-alcance-busqueda').value = "seccion";
+            document.getElementById('btn-limpiar-busqueda').style.display = 'none';
+            const grupoPlataforma = document.getElementById('grupo-filtro-plataforma');
+            grupoPlataforma.style.display = (vistaActual === 'calendario' || vistaActual === 'tbd') ? 'flex' : 'none';
+            renderizarSegunVista(false);
+        }
+
+        function posicionarEnElementoMasProximo(selectorTarjeta) {
+            const alcance = document.getElementById('filtro-alcance-busqueda').value;
+            const textoBusqueda = document.getElementById('input-busqueda').value.trim();
+            const anioFiltro = document.getElementById('filtro-anio').value;
+            const platFiltro = document.getElementById('filtro-plataforma').value;
+
+            if (filtroVinculoJuegoBase || filtroSerieExacta || (alcance === 'global' && textoBusqueda !== "") || textoBusqueda !== "" || anioFiltro !== "todos" || platFiltro !== "todas") {
+                window.scrollTo({ top: 0, behavior: 'instant' });
+                return;
+            }
+
+            const ahora = new Date();
+            const hoy = new Date(ahora.getFullYear(), ahora.getMonth(), ahora.getDate());
+
+            const tarjetas = document.querySelectorAll(selectorTarjeta);
+            if (tarjetas.length === 0) return;
+
+            let tarjetaMasCercana = null;
+            let menorDiferencia = Infinity;
+
+            tarjetas.forEach(tarjeta => {
+                const fechaStr = tarjeta.getAttribute('data-fecha');
+                if (fechaStr) {
+                    const partes = fechaStr.split('-');
+                    if (partes.length === 3) {
+                        const fechaItem = new Date(parseInt(partes[0]), parseInt(partes[1]) - 1, parseInt(partes[2]));
+                        const diff = fechaItem - hoy;
+
+                        if (diff >= 0 && diff < menorDiferencia) {
+                            menorDiferencia = diff;
+                            tarjetaMasCercana = tarjeta;
+                        }
+                    }
+                }
+            });
+
+            if (!tarjetaMasCercana && tarjetas.length > 0) {
+                tarjetaMasCercana = tarjetas[tarjetas.length - 1];
+            }
+
+            if (tarjetaMasCercana) {
+                tarjetaMasCercana.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            }
+        }
+
+        function posicionarEnJuegoMasProximo() {
+            if (vistaActual !== 'calendario') return;
+            posicionarEnElementoMasProximo('.tarjeta-juego[data-fecha]');
+        }
+
+        function posicionarEnEventoMasProximo() {
+            if (vistaActual !== 'eventos') return;
+            posicionarEnElementoMasProximo('.tarjeta-evento[data-fecha]');
+        }
+
+        function desplazarHaciaJuego(nombreTitulo) {
+            setTimeout(() => {
+                const titulos = document.querySelectorAll('.titulo-lanzamiento, .titulo-goty, .titulo-evento');
+                for (let t of titulos) {
+                    if (t.textContent.trim().toLowerCase() === nombreTitulo.trim().toLowerCase()) {
+                        const tarjeta = t.closest('.tarjeta-juego, .tarjeta-goty-premium, .tarjeta-evento');
+                        if (tarjeta) {
+                            tarjeta.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                            break;
+                        }
+                    }
+                }
+            }, 100);
+        }
+
+        function actualizarOpcionesFiltroAnio() {
+            const selectorAnio = document.getElementById('filtro-anio');
+            const valorActual = selectorAnio.value;
+
+            const todosLosAnios = [
+                ...juegos.map(j => j.anio),
+                ...juegosTbd.map(j => j.anio),
+                ...listaGoty.map(g => g.anio),
+                ...listaEventos.map(ev => ev.anio)
+            ].filter(Boolean);
+
+            const aniosExistentes = [...new Set(todosLosAnios)].sort((a, b) => parseInt(a) - parseInt(b));
+
+            selectorAnio.innerHTML = `<option value="todos">Todos</option>`;
+            aniosExistentes.forEach(anio => {
+                const option = document.createElement('option');
+                option.value = anio;
+                option.textContent = anio;
+                selectorAnio.appendChild(option);
+            });
+
+            selectorAnio.value = aniosExistentes.includes(valorActual) ? valorActual : "todos";
+        }
+
+        function aplicarJsonDatos(jsonDatos) {
+            juegos = jsonDatos.calendario || [];
+            juegosTbd = jsonDatos.tbd || [];
+            listaGoty = jsonDatos.goty || [];
+            listaEventos = jsonDatos.eventos || [];
+            errorCargaDatos = false;
+        }
+
+        function renderizarAvisoErrorCarga(contenedor) {
+            contenedor.innerHTML = `
+                <div class="estado-carga-error">
+                    <p><i class="fa-solid fa-triangle-exclamation"></i> No se pudieron cargar los datos desde GitHub.</p>
+                    <button type="button" class="btn-reintentar-carga" onclick="cargarDatosGitHub()">
+                        <i class="fa-solid fa-rotate-right"></i> Reintentar carga
+                    </button>
+                </div>
+            `;
+        }
+
+        async function obtenerJsonDesdeRaw() {
+            const cacheBust = Date.now();
+            for (const rama of ['main', 'master']) {
+                const urlRaw = `${RAW_BASE_URL}/${rama}/juegos.json?t=${cacheBust}`;
+                const resp = await fetch(urlRaw, { cache: 'no-store' });
+                if (resp.ok) {
+                    return await resp.json();
+                }
+                if (resp.status !== 404) {
+                    throw new Error(`HTTP ${resp.status} al leer desde raw.githubusercontent.com`);
+                }
+            }
+            throw new Error("No se encontró juegos.json en las ramas main/master de raw.githubusercontent.com");
+        }
+
+        async function cargarDatosGitHub() {
+            try {
+                if (githubTokenSesion) {
+                    const cabeceras = {
+                        'Accept': 'application/vnd.github.v3+json',
+                        'Authorization': `Bearer ${githubTokenSesion}`
+                    };
+                    const respuesta = await fetch(API_URL, { headers: cabeceras, cache: 'no-store' });
+                    if (!respuesta.ok) {
+                        throw new Error(`HTTP ${respuesta.status} desde API de GitHub`);
+                    }
+                    const data = await respuesta.json();
+                    fileSHA = data.sha;
+                    const jsonDatos = JSON.parse(decodeURIComponent(escape(atob(data.content))));
+                    aplicarJsonDatos(jsonDatos);
+                } else {
+                    const jsonDatos = await obtenerJsonDesdeRaw();
+                    aplicarJsonDatos(jsonDatos);
+                }
+
+                actualizarOpcionesFiltroAnio();
+                renderizarSegunVista(true);
+            } catch (error) {
+                console.error("Error al cargar datos de juegos:", error);
+                errorCargaDatos = true;
+                renderizarSegunVista(false);
+            }
+        }
+
+        async function subirImagenAGitHub(file) {
+            const fileName = file.name.replace(/\s+/g, '-').toLowerCase();
+            const imageUrl = `https://api.github.com/repos/${GITHUB_REPO}/contents/img/${fileName}`;
+
+            return new Promise((resolve, reject) => {
+                const reader = new FileReader();
+                reader.onload = async function() {
+                    const base64Content = reader.result.split(',')[1];
+                    try {
+                        let existingSha = null;
+                        const checkRes = await fetch(imageUrl, {
+                            headers: { 'Authorization': `Bearer ${githubTokenSesion}`, 'Accept': 'application/vnd.github.v3+json' }
+                        });
+                        if (checkRes.ok) {
+                            const checkData = await checkRes.json();
+                            existingSha = checkData.sha;
+                        }
+
+                        const bodyData = {
+                            message: `Subir imagen ${fileName} desde panel admin`,
+                            content: base64Content
+                        };
+                        if (existingSha) bodyData.sha = existingSha;
+
+                        const uploadRes = await fetch(imageUrl, {
+                            method: 'PUT',
+                            headers: {
+                                'Authorization': `Bearer ${githubTokenSesion}`,
+                                'Accept': 'application/vnd.github.v3+json',
+                                'Content-Type': 'application/json'
+                            },
+                            body: JSON.stringify(bodyData)
+                        });
+
+                        if (uploadRes.ok) {
+                            resolve(fileName);
+                        } else {
+                            const errJson = await uploadRes.json();
+                            reject(errJson.message || "Error al subir la imagen.");
+                        }
+                    } catch (e) {
+                        reject("Error de red al subir la imagen.");
+                    }
+                };
+                reader.onerror = () => reject("No se pudo leer el archivo de imagen.");
+                reader.readAsDataURL(file);
+            });
+        }
+
+        async function guardarEnGitHub() {
+            const contenidoNuevo = JSON.stringify({
+                calendario: juegos,
+                tbd: juegosTbd,
+                goty: listaGoty,
+                eventos: listaEventos
+            }, null, 2);
+            const contenidoBase64 = btoa(unescape(encodeURIComponent(contenidoNuevo)));
+
+            const respuesta = await fetch(API_URL, {
+                method: 'PUT',
+                headers: {
+                    'Authorization': `Bearer ${githubTokenSesion}`,
+                    'Accept': 'application/vnd.github.v3+json',
+                    'Content-Type': 'application/json'
+                },
+                body: JSON.stringify({
+                    message: "Actualización desde panel admin",
+                    content: contenidoBase64,
+                    sha: fileSHA
+                })
+            });
+
+            if (respuesta.ok) {
+                const resJson = await respuesta.json();
+                fileSHA = resJson.content.sha;
+            } else {
+                const errData = await respuesta.json();
+                throw new Error(errData.message || 'Verifica permisos de GitHub');
+            }
+        }
+
+        function cambiarVista(vista) {
+            vistaActual = vista;
+            filtroVinculoJuegoBase = "";
+            filtroSerieExacta = "";
+            ocultarFormularios();
+            actualizarEstadoBotonesNavegacion();
+            const grupoPlataforma = document.getElementById('grupo-filtro-plataforma');
+            grupoPlataforma.style.display = (vistaActual === 'calendario' || vistaActual === 'tbd') ? 'flex' : 'none';
+            actualizarTextoBotonAgregar();
+
+            window.scrollTo({ top: 0, behavior: 'instant' });
+            renderizarSegunVista(true);
+        }
+
+        function renderizarSegunVista(esCambioDeVista = false) {
+            const contenedor = document.getElementById('vista-contenido');
+            if (errorCargaDatos) {
+                renderizarAvisoErrorCarga(contenedor);
+                return;
+            }
+
+            const alcance = document.getElementById('filtro-alcance-busqueda').value;
+            const textoBusqueda = document.getElementById('input-busqueda').value.toLowerCase().trim();
+
+            if (filtroVinculoJuegoBase) {
+                renderizarVinculosPorJuegoBase(filtroVinculoJuegoBase);
+            } else if (filtroSerieExacta) {
+                renderizarBusquedaSerieExacta(filtroSerieExacta);
+            } else if (alcance === 'global' && textoBusqueda !== "") {
+                renderizarBusquedaGlobal(textoBusqueda);
+            } else {
+                if (vistaActual === 'calendario') renderizarCalendario(esCambioDeVista);
+                else if (vistaActual === 'tbd') renderizarTbd();
+                else if (vistaActual === 'goty') renderizarGoty();
+                else if (vistaActual === 'eventos') renderizarEventos(esCambioDeVista);
+            }
+        }
+
+        function obtenerItemPorColeccion(coleccion, index) {
+            if (coleccion === 'calendario') return juegos[index];
+            if (coleccion === 'tbd') return juegosTbd[index];
+            if (coleccion === 'goty') return listaGoty[index];
+            if (coleccion === 'eventos') return listaEventos[index];
+            return null;
+        }
+
+        async function eliminarJuego(coleccion, index, event) {
+            event.stopPropagation();
+            if (!esAdmin) return;
+
+            const item = obtenerItemPorColeccion(coleccion, index);
+            if (!item) return;
+            const nombreElemento = item.titulo;
+
+            if (confirm(`¿Estás seguro de que deseas eliminar "${nombreElemento}"?`)) {
+                if (coleccion === 'calendario') juegos.splice(index, 1);
+                else if (coleccion === 'tbd') juegosTbd.splice(index, 1);
+                else if (coleccion === 'goty') listaGoty.splice(index, 1);
+                else if (coleccion === 'eventos') listaEventos.splice(index, 1);
+
+                actualizarOpcionesFiltroAnio();
+                renderizarSegunVista(false);
+                try {
+                    await guardarEnGitHub();
+                    alert("¡Cambios guardados con éxito!");
+                } catch (e) {
+                    alert(`Error al guardar: ${e.message}`);
+                }
+            }
+        }
+
+        function gestionarSesion() {
+            if (esAdmin) {
+                sessionStorage.removeItem('github_token');
+                githubTokenSesion = "";
+                esAdmin = false;
+                modoEdicionActivo = false;
+                actualizarInterfazAdmin();
+                alert("Has cerrado sesión como administrador.");
+            } else {
+                document.getElementById('error-login').style.display = 'none';
+                document.getElementById('modal-overlay-login').style.display = 'flex';
+            }
+        }
+
+        async function procesarLogin(event) {
+            event.preventDefault();
+            const passToken = document.getElementById('input-pass').value.trim();
+            if (!passToken) return;
+
+            try {
+                const res = await fetch(API_URL, { headers: { 'Authorization': `Bearer ${passToken}`, 'Accept': 'application/vnd.github.v3+json' } });
+                if (res.ok) {
+                    githubTokenSesion = passToken;
+                    sessionStorage.setItem('github_token', passToken);
+                    esAdmin = true;
+                    cerrarModalLogin();
+                    actualizarInterfazAdmin();
+                    await cargarDatosGitHub();
+                } else {
+                    document.getElementById('error-login').innerText = "Token inválido o error de autenticación.";
+                    document.getElementById('error-login').style.display = 'block';
+                }
+            } catch (err) {
+                document.getElementById('error-login').innerText = "Error de red al conectar con GitHub";
+                document.getElementById('error-login').style.display = 'block';
+            }
+        }
+
+        function cerrarModalLogin() {
+            document.getElementById('modal-overlay-login').style.display = 'none';
+            document.getElementById('input-usuario').value = "";
+            document.getElementById('input-pass').value = "";
+        }
+
+        function actualizarTextoBotonAgregar() {
+            const btnAgregar = document.getElementById('btn-agregar');
+            if (!btnAgregar) return;
+            if (vistaActual === 'eventos') {
+                btnAgregar.innerHTML = '<i class="fa-solid fa-plus"></i> Agregar Nuevo Evento';
+            } else {
+                btnAgregar.innerHTML = '<i class="fa-solid fa-plus"></i> Agregar Nuevo Juego';
+            }
+        }
+
+        function actualizarInterfazAdmin() {
+            const btnAgregar = document.getElementById('btn-agregar');
+            const btnModoEditar = document.getElementById('btn-modo-editar');
+            const btnLoginLogout = document.getElementById('btn-login-logout');
+
+            if (esAdmin) {
+                actualizarTextoBotonAgregar();
+                btnAgregar.style.display = 'inline-flex';
+                btnModoEditar.style.display = 'inline-flex';
+                btnLoginLogout.innerHTML = '<i class="fa-solid fa-lock-open"></i> Cerrar Sesión';
+                btnLoginLogout.style.backgroundColor = "#c62828";
+            } else {
+                btnAgregar.style.display = 'none';
+                btnModoEditar.style.display = 'none';
+                btnModoEditar.innerHTML = '<i class="fa-solid fa-pen-to-square"></i> Activar Edición';
+                btnModoEditar.classList.remove('activo');
+                btnLoginLogout.innerHTML = '<i class="fa-solid fa-lock"></i> Iniciar Sesión';
+                btnLoginLogout.style.backgroundColor = "var(--bg-control)";
+            }
+            renderizarSegunVista(false);
+        }
+
+        function alternarModoEdicion() {
+            if (!esAdmin) return;
+            modoEdicionActivo = !modoEdicionActivo;
+            const btnModo = document.getElementById('btn-modo-editar');
+            btnModo.innerHTML = modoEdicionActivo ? '<i class="fa-solid fa-xmark"></i> Salir de Edición' : '<i class="fa-solid fa-pen-to-square"></i> Activar Edición';
+            btnModo.classList.toggle('activo', modoEdicionActivo);
+            renderizarSegunVista(false);
+        }
+
+        function actualizarCampoJuegoBase() {
+            const origen = document.getElementById('input-origen-vista').value;
+            const grupoBase = document.getElementById('grupo-juego-base');
+            const labelBase = document.getElementById('label-juego-base');
+            const inputBase = document.getElementById('input-juego-base');
+            const tipoSel = normalizarTipoLanzamiento(document.getElementById('input-tipo').value);
+
+            const mostrarBase = origen !== 'eventos' && requiereJuegoBaseAsociado(tipoSel);
+            grupoBase.style.display = mostrarBase ? 'flex' : 'none';
+            if (!mostrarBase) {
+                inputBase.value = "";
+                cerrarDesplegableJuegoBase();
+            } else {
+                if (labelBase) {
+                    labelBase.innerText = tipoSel === 'DLC'
+                        ? 'Juego Base Vinculado (DLC / Expansión)'
+                        : (tipoSel === 'U'
+                            ? 'Juego Base Vinculado (Actualización)'
+                            : 'Juego Base Vinculado (Re-Lanzamiento)');
+                }
+                renderizarListaJuegoBase();
+            }
+        }
+
+        function abrirModalCrear() {
+            if (!esAdmin) return;
+            document.getElementById('form-nuevo-juego').reset();
+            document.getElementById('input-index').value = "-1";
+            document.getElementById('input-origen-vista').value = vistaActual;
+            document.getElementById('input-imagen-actual').value = "";
+            document.getElementById('input-serie').value = "";
+            document.getElementById('input-tipo').value = "G";
+            document.getElementById('input-juego-base').value = "";
+            cerrarDesplegableJuegoBase();
+            configurarCamposFormulario(vistaActual);
+            document.getElementById('modal-overlay-formulario').style.display = 'flex';
+        }
+
+        function configurarCamposFormulario(contextoVista = vistaActual) {
+            const tituloForm = document.getElementById('titulo-form');
+            const labelTitulo = document.getElementById('label-titulo');
+            const inputTitulo = document.getElementById('input-titulo');
+            const labelFecha = document.getElementById('label-fecha');
+            const labelAnioEstimado = document.getElementById('label-anio-estimado');
+            const inputAnioEstimado = document.getElementById('input-anio-estimado');
+            const grupoSerie = document.getElementById('grupo-serie');
+            const grupoTipo = document.getElementById('grupo-tipo');
+
+            const esNuevo = document.getElementById('input-index').value == "-1";
+            const isGoty = contextoVista === 'goty';
+            const isEvento = contextoVista === 'eventos';
+            const etiquetaSeccion = contextoVista === 'tbd' ? 'TBA' : contextoVista.toUpperCase();
+
+            if (isGoty) {
+                tituloForm.innerText = esNuevo ? "Registrar Juego GOTY" : "Editar Juego GOTY";
+            } else if (isEvento) {
+                tituloForm.innerText = esNuevo ? "Registrar Evento" : "Editar Evento";
+            } else {
+                tituloForm.innerText = esNuevo ? `Registrar Juego (${etiquetaSeccion})` : "Editar Juego";
+            }
+
+            labelTitulo.innerText = isEvento ? "Nombre del Evento" : "Título del Juego";
+            inputTitulo.placeholder = isEvento ? "Ej. The Game Awards, Summer Game Fest" : "Ej. Hollow Knight: Silksong";
+
+            labelFecha.innerText = isEvento
+                ? "Fecha del Evento (Dejar en blanco para TBA)"
+                : "Fecha de Lanzamiento (Dejar en blanco para TBA)";
+
+            labelAnioEstimado.innerText = isEvento
+                ? "Año Posible/Estimado del Evento (TBA)"
+                : "Año Posible/Estimado (TBA)";
+            inputAnioEstimado.placeholder = isEvento ? "Ej. 2027" : "Ej. 2027";
+
+            document.querySelectorAll('.campo-calendario-tbd').forEach(el => {
+                el.style.display = (isGoty || isEvento) ? 'none' : 'flex';
+            });
+
+            document.querySelectorAll('.campo-goty-serie, .campo-goty-tipo, .campo-goty-plataformas').forEach(el => {
+                el.style.display = isGoty ? 'flex' : 'none';
+            });
+
+            if (grupoSerie) grupoSerie.style.display = isEvento ? 'none' : 'flex';
+            if (grupoTipo) grupoTipo.style.display = isEvento ? 'none' : 'flex';
+
+            document.querySelectorAll('.campo-evento-fecha').forEach(el => {
+                el.style.display = isGoty ? 'none' : 'flex';
+            });
+
+            document.querySelectorAll('.campo-tbd-anio').forEach(el => {
+                el.style.display = (!isGoty && !isEvento && contextoVista === 'tbd') ? 'flex' : 'none';
+            });
+
+            document.querySelectorAll('.campo-evento-tbd').forEach(el => {
+                if (isEvento) el.style.display = 'flex';
+            });
+
+            document.querySelectorAll('.campo-goty').forEach(el => {
+                el.style.display = isGoty ? 'flex' : 'none';
+            });
+
+            document.getElementById('input-plataformas').required = (!isGoty && !isEvento);
+            document.getElementById('input-anio-goty').required = isGoty;
+            document.getElementById('input-imagen-file').required = false;
+
+            actualizarCampoJuegoBase();
+        }
+
+        function ocultarFormularios() {
+            cerrarDesplegableJuegoBase();
+            document.getElementById('modal-overlay-formulario').style.display = 'none';
+            document.getElementById('modal-overlay-login').style.display = 'none';
+        }
+
+        function abrirModalEditar(coleccion, index) {
+            if (!esAdmin) return;
+            abrirModalCrear();
+            document.getElementById('input-index').value = index;
+            document.getElementById('input-origen-vista').value = coleccion;
+            configurarCamposFormulario(coleccion);
+
+            const item = obtenerItemPorColeccion(coleccion, index);
+            if (!item) return;
+
+            document.getElementById('input-titulo').value = item.titulo;
+            document.getElementById('input-desarrollador').value = item.desarrollador || "";
+            document.getElementById('input-distribuidor').value = item.distribuidor || "";
+            document.getElementById('input-imagen-actual').value = item.imagen || "";
+
+            if (coleccion === 'goty') {
+                document.getElementById('input-anio-goty').value = item.anio;
+                document.getElementById('input-serie').value = item.serie || "";
+                document.getElementById('input-tipo').value = normalizarTipoLanzamiento(item.tipo);
+                document.getElementById('input-juego-base').value = item.juegoBase || "";
+                document.getElementById('input-plataformas').value = item.plataformas || "";
+            } else if (coleccion === 'eventos') {
+                document.getElementById('input-fecha').value = item.fechaOrden || "";
+                document.getElementById('input-anio-estimado').value = item.anio && item.anio !== "TBD" && item.anio !== "TBA" ? item.anio : "";
+            } else {
+                document.getElementById('input-serie').value = item.serie || "";
+                document.getElementById('input-tipo').value = normalizarTipoLanzamiento(item.tipo);
+                document.getElementById('input-juego-base').value = item.juegoBase || "";
+                document.getElementById('input-fecha').value = item.fechaOrden || "";
+                document.getElementById('input-plataformas').value = item.plataformas || "";
+                if (coleccion === 'tbd') document.getElementById('input-anio-estimado').value = item.anio || "";
+            }
+
+            actualizarCampoJuegoBase();
+        }
+
+        async function guardarJuego(event) {
+            event.preventDefault();
+            if (!esAdmin) return;
+
+            const btnGuardar = document.getElementById('btn-guardar-form');
+            btnGuardar.disabled = true;
+            btnGuardar.innerText = "Procesando...";
+
+            try {
+                const index = parseInt(document.getElementById('input-index').value);
+                const origen = document.getElementById('input-origen-vista').value;
+
+                const titulo = document.getElementById('input-titulo').value.trim();
+                const desarrollador = document.getElementById('input-desarrollador').value;
+                const distribuidor = document.getElementById('input-distribuidor').value;
+
+                let nombreImagen = document.getElementById('input-imagen-actual').value;
+                const fileInput = document.getElementById('input-imagen-file');
+
+                if (fileInput.files && fileInput.files[0]) {
+                    btnGuardar.innerText = "Subiendo imagen...";
+                    nombreImagen = await subirImagenAGitHub(fileInput.files[0]);
+                }
+
+                if (!nombreImagen) {
+                    nombreImagen = "default.jpg";
+                }
+
+                btnGuardar.innerText = "Guardando datos...";
+                const meses = ["Enero", "Febrero", "Marzo", "Abril", "Mayo", "Junio", "Julio", "Agosto", "Septiembre", "Octubre", "Noviembre", "Diciembre"];
+
+                if (origen === 'goty') {
+                    const serie = document.getElementById('input-serie').value.trim();
+                    const tipo = normalizarTipoLanzamiento(document.getElementById('input-tipo').value);
+                    const juegoBase = requiereJuegoBaseAsociado(tipo) ? document.getElementById('input-juego-base').value.trim() : "";
+                    const plataformas = document.getElementById('input-plataformas').value.trim();
+                    const obj = { anio: document.getElementById('input-anio-goty').value, titulo, serie, tipo, juegoBase, plataformas, desarrollador, distribuidor, imagen: nombreImagen };
+                    if (index === -1) listaGoty.push(obj); else listaGoty[index] = obj;
+                } else if (origen === 'eventos') {
+                    const fechaInput = document.getElementById('input-fecha').value;
+                    if (fechaInput) {
+                        const partes = fechaInput.split('-');
+                        const obj = {
+                            titulo,
+                            anio: partes[0],
+                            mes: meses[parseInt(partes[1]) - 1],
+                            fechaOrden: fechaInput,
+                            fechaFormateada: `${partes[2]}/${partes[1]}/${partes[0]}`,
+                            imagen: nombreImagen
+                        };
+                        if (index !== -1) listaEventos[index] = obj; else listaEventos.push(obj);
+                    } else {
+                        const anioEst = document.getElementById('input-anio-estimado').value || "TBA";
+                        const obj = {
+                            titulo,
+                            anio: anioEst,
+                            fechaFormateada: "Por Anunciar",
+                            imagen: nombreImagen
+                        };
+                        if (index !== -1) listaEventos[index] = obj; else listaEventos.push(obj);
+                    }
+                } else {
+                    const serie = document.getElementById('input-serie').value.trim();
+                    const tipo = normalizarTipoLanzamiento(document.getElementById('input-tipo').value);
+                    const juegoBase = requiereJuegoBaseAsociado(tipo) ? document.getElementById('input-juego-base').value.trim() : "";
+                    const fechaInput = document.getElementById('input-fecha').value;
+                    const plataformas = document.getElementById('input-plataformas').value;
+
+                    if (fechaInput) {
+                        const partes = fechaInput.split('-');
+                        const obj = { titulo, serie, tipo, juegoBase, anio: partes[0], mes: meses[parseInt(partes[1]) - 1], fechaOrden: fechaInput, fechaFormateada: `${partes[2]}/${partes[1]}/${partes[0]}`, plataformas, desarrollador, distribuidor, imagen: nombreImagen };
+
+                        if (origen === 'tbd' && index !== -1) juegosTbd.splice(index, 1);
+                        if (index !== -1 && origen === 'calendario') juegos[index] = obj; else juegos.push(obj);
+                    } else {
+                        const obj = { titulo, serie, tipo, juegoBase, anio: document.getElementById('input-anio-estimado').value || "TBA", fechaFormateada: "Por Anunciar", plataformas, desarrollador, distribuidor, imagen: nombreImagen };
+
+                        if (origen === 'calendario' && index !== -1) juegos.splice(index, 1);
+                        if (index !== -1 && origen === 'tbd') juegosTbd[index] = obj; else juegosTbd.push(obj);
+                    }
+                }
+
+                await guardarEnGitHub();
+                ocultarFormularios();
+                actualizarOpcionesFiltroAnio();
+
+                renderizarSegunVista(false);
+                desplazarHaciaJuego(titulo);
+
+                alert("¡Guardado en GitHub con éxito!");
+            } catch (err) {
+                alert(`Error: ${err.message || err}`);
+            } finally {
+                btnGuardar.disabled = false;
+                btnGuardar.innerText = "Guardar";
+            }
+        }
+
+        function crearHtmlTarjetaJuego(j, idx, coleccion, etiquetaFecha, attrFecha = '') {
+            const devHtml = renderizarEtiquetasEntidad(j.desarrollador, 'desarrollador-tarjeta', 'Buscar juegos de');
+            const distHtml = renderizarEtiquetasEntidad(j.distribuidor, 'distribuidor-tarjeta', 'Buscar juegos publicados por');
+            const btnSerieT = renderizarBotonSerieT(j);
+            const badgeTipo = obtenerEtiquetaTipo(j.tipo);
+            const btnCadena = renderizarBotonCadenaJuego(j);
+            const tieneExtra = Boolean(devHtml || distHtml);
+
+            return `
+                <div class="tarjeta-juego"${attrFecha}>
+                    <button class="btn-eliminar-tarjeta" style="display: ${(esAdmin && modoEdicionActivo) ? 'flex' : 'none'};" onclick="eliminarJuego('${coleccion}', ${idx}, event)"><i class="fa-solid fa-xmark"></i></button>
+                    <button class="btn-editar-tarjeta" style="display: ${(esAdmin && modoEdicionActivo) ? 'block' : 'none'};" onclick="abrirModalEditar('${coleccion}', ${idx})"><i class="fa-solid fa-pen"></i> Editar</button>
+                    <img src="img/${escaparHtml(j.imagen)}" alt="${escaparHtml(j.titulo)}">
+                    <div class="info-juego">
+                        ${tieneExtra ? `<div class="extra-hover-juego">${devHtml}${distHtml}</div>` : ''}
+                        <h3 class="titulo-lanzamiento" title="${escaparHtml(j.titulo)}">${escaparHtml(j.titulo)}</h3>
+                        <span class="fecha">${etiquetaFecha}</span>
+                        <div class="pie-tarjeta-juego">
+                            <span class="plataformas" title="${escaparHtml(j.plataformas)}">${escaparHtml(j.plataformas)}</span>
+                            <div class="fila-meta-juego">
+                                ${btnSerieT}
+                                ${badgeTipo}
+                                ${btnCadena}
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            `;
+        }
+
+        function crearHtmlTarjetaGoty(g) {
+            const badge = `<div class="goty-badge-corona"><i class="fa-solid fa-trophy"></i> GOTY</div>`;
+            const devHtml = renderizarEtiquetasEntidad(g.desarrollador, 'desarrollador-goty', 'Buscar juegos de');
+            const distHtml = renderizarEtiquetasEntidad(g.distribuidor, 'distribuidor-goty', 'Buscar juegos publicados por');
+            const tieneExtra = Boolean(devHtml || distHtml);
+            const btnSerieT = renderizarBotonSerieT(g);
+            const badgeTipo = obtenerEtiquetaTipo(g.tipo);
+            const btnCadena = renderizarBotonCadenaJuego(g);
+            const plataformas = (g.plataformas || '').trim() || 'Plataformas no especificadas';
+
+            return `
+                <div class="tarjeta-goty-premium">
+                    <button class="btn-eliminar-tarjeta" style="display: ${(esAdmin && modoEdicionActivo) ? 'flex' : 'none'};" onclick="eliminarJuego('goty', ${g.idx}, event)"><i class="fa-solid fa-xmark"></i></button>
+                    <button class="btn-editar-tarjeta" style="display: ${(esAdmin && modoEdicionActivo) ? 'block' : 'none'};" onclick="abrirModalEditar('goty', ${g.idx})"><i class="fa-solid fa-pen"></i> Editar</button>
+                    ${badge}
+                    <img src="img/${escaparHtml(g.imagen)}" alt="${escaparHtml(g.titulo)}">
+                    <div class="info-goty-premium">
+                        ${tieneExtra ? `<div class="extra-hover-juego">${devHtml}${distHtml}</div>` : ''}
+                        <h3 class="titulo-goty" title="${escaparHtml(g.titulo)}">${escaparHtml(g.titulo)}</h3>
+                        <span class="fecha">${escaparHtml(g.anio)}</span>
+                        <div class="pie-tarjeta-juego pie-tarjeta-goty">
+                            <span class="plataformas" title="${escaparHtml(plataformas)}">${escaparHtml(plataformas)}</span>
+                            <div class="fila-meta-juego">${btnSerieT}${badgeTipo}${btnCadena}</div>
+                        </div>
+                    </div>
+                </div>
+            `;
+        }
+
+        function crearHtmlTarjetaEvento(ev, idx) {
+            const esTbd = !ev.fechaOrden;
+            const fechaEtiqueta = esTbd
+                ? `TBA (${escaparHtml(ev.anio || 'TBA')})`
+                : escaparHtml(ev.fechaFormateada);
+            const attrFecha = ev.fechaOrden ? ` data-fecha="${escaparHtml(ev.fechaOrden)}"` : '';
+
+            return `
+                <div class="tarjeta-evento"${attrFecha}>
+                    <button class="btn-eliminar-tarjeta" style="display: ${(esAdmin && modoEdicionActivo) ? 'flex' : 'none'};" onclick="eliminarJuego('eventos', ${idx}, event)" title="Eliminar evento"><i class="fa-solid fa-xmark"></i></button>
+                    <button class="btn-editar-tarjeta" style="display: ${(esAdmin && modoEdicionActivo) ? 'block' : 'none'};" onclick="abrirModalEditar('eventos', ${idx})" title="Editar evento"><i class="fa-solid fa-pen"></i> Editar</button>
+                    <img src="img/${escaparHtml(ev.imagen || 'default.jpg')}" alt="${escaparHtml(ev.titulo)}">
+                    <div class="info-evento">
+                        <h3 class="titulo-evento">${escaparHtml(ev.titulo)}</h3>
+                        <span class="fecha">${fechaEtiqueta}</span>
+                    </div>
+                </div>
+            `;
+        }
+
+        function renderizarBusquedaSerieExacta(serieObjetivo) {
+            const contenedor = document.getElementById('vista-contenido');
+            contenedor.innerHTML = "";
+
+            const anioSel = document.getElementById('filtro-anio').value;
+            const platSel = document.getElementById('filtro-plataforma').value;
+
+            const filtrarJuego = (item) => {
+                const cAnio = anioSel === "todos" || item.anio === anioSel;
+                const cPlat = platSel === "todas" || (item.plataformas && item.plataformas.includes(platSel));
+                return cAnio && cPlat && coincideSerieExacta(item, serieObjetivo);
+            };
+
+            const cal = juegos.map((j, i) => ({ ...j, idx: i })).filter(filtrarJuego);
+            cal.sort((a, b) => new Date(a.fechaOrden) - new Date(b.fechaOrden) || a.titulo.localeCompare(b.titulo));
+
+            const tbd = juegosTbd.map((j, i) => ({ ...j, idx: i })).filter(filtrarJuego);
+            tbd.sort((a, b) => a.titulo.localeCompare(b.titulo));
+
+            const goty = listaGoty.map((g, i) => ({ ...g, idx: i })).filter(g => {
+                const cAnio = anioSel === "todos" || g.anio === anioSel;
+                return cAnio && coincideSerieExacta(g, serieObjetivo);
+            });
+            goty.sort((a, b) => parseInt(a.anio) - parseInt(b.anio) || a.titulo.localeCompare(b.titulo));
+
+            if (!cal.length && !tbd.length && !goty.length) {
+                contenedor.innerHTML = `<div class="sin-resultados">No se encontraron títulos de la serie "${escaparHtml(serieObjetivo)}" con los filtros actuales.</div>`;
+                return;
+            }
+
+            if (cal.length) {
+                const sec = document.createElement('div');
+                sec.className = 'seccion-global-resultados';
+                sec.innerHTML = `
+                    <h3 class="titulo-seccion-global">
+                        <i class="fa-solid fa-calendar-days"></i> Serie exacta: ${escaparHtml(serieObjetivo)} (Calendario)
+                        <span class="separador-barra">|</span>
+                        <span class="contador-resultados">${cal.length} resultado${cal.length > 1 ? 's' : ''}</span>
+                    </h3>`;
+                const grilla = document.createElement('div');
+                grilla.className = 'grilla-juegos';
+                cal.forEach(j => {
+                    grilla.innerHTML += crearHtmlTarjetaJuego(j, j.idx, 'calendario', j.fechaFormateada, ` data-fecha="${j.fechaOrden}"`);
+                });
+                sec.appendChild(grilla);
+                contenedor.appendChild(sec);
+            }
+
+            if (tbd.length) {
+                const sec = document.createElement('div');
+                sec.className = 'seccion-global-resultados';
+                sec.innerHTML = `
+                    <h3 class="titulo-seccion-global">
+                        <i class="fa-solid fa-hourglass-half"></i> Serie exacta: ${escaparHtml(serieObjetivo)} (TBA)
+                        <span class="separador-barra">|</span>
+                        <span class="contador-resultados">${tbd.length} resultado${tbd.length > 1 ? 's' : ''}</span>
+                    </h3>`;
+                const grilla = document.createElement('div');
+                grilla.className = 'grilla-juegos';
+                tbd.forEach(j => {
+                    grilla.innerHTML += crearHtmlTarjetaJuego(j, j.idx, 'tbd', `TBA (${j.anio})`);
+                });
+                sec.appendChild(grilla);
+                contenedor.appendChild(sec);
+            }
+
+            if (goty.length) {
+                const sec = document.createElement('div');
+                sec.className = 'seccion-global-resultados';
+                sec.innerHTML = `
+                    <h3 class="titulo-seccion-global">
+                        <i class="fa-solid fa-trophy"></i> Serie exacta: ${escaparHtml(serieObjetivo)} (GOTY)
+                        <span class="separador-barra">|</span>
+                        <span class="contador-resultados">${goty.length} resultado${goty.length > 1 ? 's' : ''}</span>
+                    </h3>`;
+                const grilla = document.createElement('div');
+                grilla.className = 'grilla-goty';
+                goty.forEach(g => {
+                    grilla.innerHTML += crearHtmlTarjetaGoty(g);
+                });
+                sec.appendChild(grilla);
+                contenedor.appendChild(sec);
+            }
+        }
+
+        function renderizarVinculosPorJuegoBase(tituloBase) {
+            const contenedor = document.getElementById('vista-contenido');
+            contenedor.innerHTML = "";
+
+            const anioSel = document.getElementById('filtro-anio').value;
+            const platSel = document.getElementById('filtro-plataforma').value;
+
+            const filtrarJuego = (item) => {
+                const cAnio = anioSel === "todos" || item.anio === anioSel;
+                const cPlat = platSel === "todas" || (item.plataformas && item.plataformas.includes(platSel));
+                return cAnio && cPlat && perteneceAlGrupoVinculado(item, tituloBase);
+            };
+
+            const cal = juegos.map((j, i) => ({ ...j, idx: i })).filter(filtrarJuego);
+            cal.sort((a, b) => new Date(a.fechaOrden) - new Date(b.fechaOrden) || a.titulo.localeCompare(b.titulo));
+
+            const tbd = juegosTbd.map((j, i) => ({ ...j, idx: i })).filter(filtrarJuego);
+            tbd.sort((a, b) => a.titulo.localeCompare(b.titulo));
+
+            const goty = listaGoty.map((g, i) => ({ ...g, idx: i })).filter(g => {
+                const cAnio = anioSel === "todos" || g.anio === anioSel;
+                return cAnio && perteneceAlGrupoVinculado(g, tituloBase);
+            });
+            goty.sort((a, b) => parseInt(a.anio) - parseInt(b.anio) || a.titulo.localeCompare(b.titulo));
+
+            if (!cal.length && !tbd.length && !goty.length) {
+                contenedor.innerHTML = `<div class="sin-resultados">No se encontraron elementos vinculados a "${escaparHtml(tituloBase)}" con los filtros actuales.</div>`;
+                return;
+            }
+
+            if (cal.length) {
+                const sec = document.createElement('div');
+                sec.className = 'seccion-global-resultados';
+                sec.innerHTML = `
+                    <h3 class="titulo-seccion-global">
+                        <i class="fa-solid fa-link"></i> Vínculos en Calendario (${escaparHtml(tituloBase)})
+                        <span class="separador-barra">|</span>
+                        <span class="contador-resultados">${cal.length} resultado${cal.length > 1 ? 's' : ''}</span>
+                    </h3>`;
+                const grilla = document.createElement('div');
+                grilla.className = 'grilla-juegos';
+                cal.forEach(j => {
+                    grilla.innerHTML += crearHtmlTarjetaJuego(j, j.idx, 'calendario', j.fechaFormateada, ` data-fecha="${j.fechaOrden}"`);
+                });
+                sec.appendChild(grilla);
+                contenedor.appendChild(sec);
+            }
+
+            if (tbd.length) {
+                const sec = document.createElement('div');
+                sec.className = 'seccion-global-resultados';
+                sec.innerHTML = `
+                    <h3 class="titulo-seccion-global">
+                        <i class="fa-solid fa-link"></i> Vínculos en TBA (${escaparHtml(tituloBase)})
+                        <span class="separador-barra">|</span>
+                        <span class="contador-resultados">${tbd.length} resultado${tbd.length > 1 ? 's' : ''}</span>
+                    </h3>`;
+                const grilla = document.createElement('div');
+                grilla.className = 'grilla-juegos';
+                tbd.forEach(j => {
+                    grilla.innerHTML += crearHtmlTarjetaJuego(j, j.idx, 'tbd', `TBA (${j.anio})`);
+                });
+                sec.appendChild(grilla);
+                contenedor.appendChild(sec);
+            }
+
+            if (goty.length) {
+                const sec = document.createElement('div');
+                sec.className = 'seccion-global-resultados';
+                sec.innerHTML = `
+                    <h3 class="titulo-seccion-global">
+                        <i class="fa-solid fa-trophy"></i> Vínculos en Salón de la Fama GOTY (${escaparHtml(tituloBase)})
+                        <span class="separador-barra">|</span>
+                        <span class="contador-resultados">${goty.length} resultado${goty.length > 1 ? 's' : ''}</span>
+                    </h3>`;
+                const grilla = document.createElement('div');
+                grilla.className = 'grilla-goty';
+                goty.forEach(g => {
+                    grilla.innerHTML += crearHtmlTarjetaGoty(g);
+                });
+                sec.appendChild(grilla);
+                contenedor.appendChild(sec);
+            }
+        }
+
+        function renderizarBusquedaGlobal(texto) {
+            const contenedor = document.getElementById('vista-contenido');
+            contenedor.innerHTML = "";
+
+            const anioSel = document.getElementById('filtro-anio').value;
+            const platSel = document.getElementById('filtro-plataforma').value;
+
+            const filtrar = (item) => {
+                const cAnio = anioSel === "todos" || item.anio === anioSel;
+                const cPlat = platSel === "todas" || (item.plataformas && item.plataformas.includes(platSel));
+                const cText = (item.titulo && item.titulo.toLowerCase().includes(texto)) || (item.desarrollador && item.desarrollador.toLowerCase().includes(texto)) || (item.distribuidor && item.distribuidor.toLowerCase().includes(texto));
+                return cAnio && cPlat && cText;
+            };
+
+            const cal = juegos.map((j, i) => ({ ...j, idx: i })).filter(filtrar);
+            cal.sort((a, b) => new Date(a.fechaOrden) - new Date(b.fechaOrden) || a.titulo.localeCompare(b.titulo));
+
+            const tbd = juegosTbd.map((j, i) => ({ ...j, idx: i })).filter(filtrar);
+            tbd.sort((a, b) => a.titulo.localeCompare(b.titulo));
+
+            const goty = listaGoty.map((g, i) => ({ ...g, idx: i })).filter(g => {
+                return (anioSel === "todos" || g.anio === anioSel) && ((g.titulo && g.titulo.toLowerCase().includes(texto)) || (g.desarrollador && g.desarrollador.toLowerCase().includes(texto)) || (g.distribuidor && g.distribuidor.toLowerCase().includes(texto)));
+            });
+            goty.sort((a, b) => parseInt(a.anio) - parseInt(b.anio) || a.titulo.localeCompare(b.titulo));
+
+            const eventosFiltrados = listaEventos.map((ev, i) => ({ ...ev, idx: i })).filter(ev => {
+                const cAnio = anioSel === "todos" || ev.anio === anioSel;
+                const cText = ev.titulo && ev.titulo.toLowerCase().includes(texto);
+                return cAnio && cText;
+            });
+            eventosFiltrados.sort((a, b) => {
+                if (a.fechaOrden && b.fechaOrden) return new Date(a.fechaOrden) - new Date(b.fechaOrden) || a.titulo.localeCompare(b.titulo);
+                if (a.fechaOrden) return -1;
+                if (b.fechaOrden) return 1;
+                return a.titulo.localeCompare(b.titulo);
+            });
+
+            if (!cal.length && !tbd.length && !goty.length && !eventosFiltrados.length) {
+                contenedor.innerHTML = `<div class="sin-resultados">No se encontraron resultados globales que coincidan con los filtros.</div>`;
+                return;
+            }
+
+            if (cal.length) {
+                const sec = document.createElement('div');
+                sec.className = 'seccion-global-resultados';
+                sec.innerHTML = `
+                    <h3 class="titulo-seccion-global">
+                        <i class="fa-solid fa-calendar-days"></i> Resultados en Calendario
+                        <span class="separador-barra">|</span>
+                        <span class="contador-resultados">${cal.length} resultado${cal.length > 1 ? 's' : ''}</span>
+                    </h3>`;
+                const grilla = document.createElement('div');
+                grilla.className = 'grilla-juegos';
+                cal.forEach(j => {
+                    grilla.innerHTML += crearHtmlTarjetaJuego(j, j.idx, 'calendario', j.fechaFormateada, ` data-fecha="${j.fechaOrden}"`);
+                });
+                sec.appendChild(grilla);
+                contenedor.appendChild(sec);
+            }
+
+            if (tbd.length) {
+                const sec = document.createElement('div');
+                sec.className = 'seccion-global-resultados';
+                sec.innerHTML = `
+                    <h3 class="titulo-seccion-global">
+                        <i class="fa-solid fa-hourglass-half"></i> Resultados en TBA
+                        <span class="separador-barra">|</span>
+                        <span class="contador-resultados">${tbd.length} resultado${tbd.length > 1 ? 's' : ''}</span>
+                    </h3>`;
+                const grilla = document.createElement('div');
+                grilla.className = 'grilla-juegos';
+                tbd.forEach(j => {
+                    grilla.innerHTML += crearHtmlTarjetaJuego(j, j.idx, 'tbd', `TBA (${j.anio})`);
+                });
+                sec.appendChild(grilla);
+                contenedor.appendChild(sec);
+            }
+
+            if (goty.length) {
+                const sec = document.createElement('div');
+                sec.className = 'seccion-global-resultados';
+                sec.innerHTML = `
+                    <h3 class="titulo-seccion-global">
+                        <i class="fa-solid fa-trophy"></i> Resultados en Salón de la Fama GOTY
+                        <span class="separador-barra">|</span>
+                        <span class="contador-resultados">${goty.length} resultado${goty.length > 1 ? 's' : ''}</span>
+                    </h3>`;
+                const grilla = document.createElement('div');
+                grilla.className = 'grilla-goty';
+                goty.forEach(g => {
+                    grilla.innerHTML += crearHtmlTarjetaGoty(g);
+                });
+                sec.appendChild(grilla);
+                contenedor.appendChild(sec);
+            }
+
+            if (eventosFiltrados.length) {
+                const sec = document.createElement('div');
+                sec.className = 'seccion-global-resultados';
+                sec.innerHTML = `
+                    <h3 class="titulo-seccion-global">
+                        <i class="fa-solid fa-masks-theater"></i> Resultados en Eventos
+                        <span class="separador-barra">|</span>
+                        <span class="contador-resultados">${eventosFiltrados.length} resultado${eventosFiltrados.length > 1 ? 's' : ''}</span>
+                    </h3>`;
+                const grilla = document.createElement('div');
+                grilla.className = 'grilla-eventos';
+                eventosFiltrados.forEach(ev => {
+                    grilla.innerHTML += crearHtmlTarjetaEvento(ev, ev.idx);
+                });
+                sec.appendChild(grilla);
+                contenedor.appendChild(sec);
+            }
+        }
+
+        function renderizarCalendario(esCambioDeVista = false) {
+            const contenedor = document.getElementById('vista-contenido');
+            contenedor.innerHTML = `<h2 class="titulo-seccion-vista">Calendario</h2>`;
+
+            const texto = document.getElementById('input-busqueda').value.toLowerCase().trim();
+            const anioSel = document.getElementById('filtro-anio').value;
+            const platSel = document.getElementById('filtro-plataforma').value;
+
+            const filtrados = juegos.map((j, i) => ({ ...j, idx: i })).filter(j => {
+                const cAnio = anioSel === "todos" || j.anio === anioSel;
+                const cPlat = platSel === "todas" || (j.plataformas && j.plataformas.includes(platSel));
+                const cText = texto === "" || (j.titulo && j.titulo.toLowerCase().includes(texto)) || (j.desarrollador && j.desarrollador.toLowerCase().includes(texto)) || (j.distribuidor && j.distribuidor.toLowerCase().includes(texto));
+                return cAnio && cPlat && cText;
+            });
+
+            if (!filtrados.length) {
+                contenedor.innerHTML += `<div class="sin-resultados">No se encontraron lanzamientos con fecha confirmada según los filtros.</div>`;
+                return;
+            }
+
+            const grupos = {};
+            filtrados.forEach(j => {
+                const clave = `${j.anio}-${j.mes}`;
+                if (!grupos[clave]) grupos[clave] = { anio: j.anio, mes: j.mes, fechaRef: new Date(j.fechaOrden), items: [] };
+                grupos[clave].items.push(j);
+            });
+
+            Object.values(grupos).sort((a, b) => a.anio !== b.anio ? parseInt(a.anio) - parseInt(b.anio) : a.fechaRef - b.fechaRef).forEach(grupo => {
+                grupo.items.sort((a, b) => new Date(a.fechaOrden) - new Date(b.fechaOrden) || a.titulo.localeCompare(b.titulo));
+
+                const seccion = document.createElement('div');
+                seccion.className = 'seccion-mes seccion-mes--lanzamientos';
+                seccion.innerHTML = `
+                    <div class="columna-tiempo-superior">
+                        <div class="caja-anio">${grupo.anio}</div>
+                        <div class="caja-mes">${grupo.mes}</div>
+                    </div>
+                `;
+                const grilla = document.createElement('div');
+                grilla.className = 'grilla-juegos';
+                grupo.items.forEach(j => {
+                    grilla.innerHTML += crearHtmlTarjetaJuego(j, j.idx, 'calendario', j.fechaFormateada, ` data-fecha="${j.fechaOrden}"`);
+                });
+                seccion.appendChild(grilla);
+                contenedor.appendChild(seccion);
+            });
+
+            if (esCambioDeVista) setTimeout(posicionarEnJuegoMasProximo, 100);
+        }
+
+        function renderizarTbd() {
+            const contenedor = document.getElementById('vista-contenido');
+            contenedor.innerHTML = `<h2 class="titulo-seccion-vista">TBA (Por Anunciar)</h2>`;
+
+            const texto = document.getElementById('input-busqueda').value.toLowerCase().trim();
+            const anioSel = document.getElementById('filtro-anio').value;
+            const platSel = document.getElementById('filtro-plataforma').value;
+
+            const filtrados = juegosTbd.map((j, i) => ({ ...j, idx: i })).filter(j => {
+                const cAnio = anioSel === "todos" || j.anio === anioSel;
+                const cPlat = platSel === "todas" || (j.plataformas && j.plataformas.includes(platSel));
+                const cText = texto === "" || (j.titulo && j.titulo.toLowerCase().includes(texto)) || (j.desarrollador && j.desarrollador.toLowerCase().includes(texto)) || (j.distribuidor && j.distribuidor.toLowerCase().includes(texto));
+                return cAnio && cPlat && cText;
+            });
+
+            if (!filtrados.length) {
+                contenedor.innerHTML += `<div class="sin-resultados">No hay juegos pendientes o TBA que coincidan con los filtros.</div>`;
+                return;
+            }
+
+            const grupos = {};
+            filtrados.forEach(j => {
+                const clave = j.anio || "Por Anunciar";
+                if (!grupos[clave]) grupos[clave] = { anio: clave, items: [] };
+                grupos[clave].items.push(j);
+            });
+
+            Object.values(grupos).sort((a, b) => (a.anio === "TBD" || a.anio === "TBA" ? 1 : (b.anio === "TBD" || b.anio === "TBA" ? -1 : parseInt(a.anio) - parseInt(b.anio)))).forEach(grupo => {
+                grupo.items.sort((a, b) => a.titulo.localeCompare(b.titulo));
+
+                const seccion = document.createElement('div');
+                seccion.className = 'seccion-mes';
+                seccion.innerHTML = `
+                    <div class="columna-tiempo-superior">
+                        <div class="caja-anio">Año Estimado: ${grupo.anio}</div>
+                        <div class="caja-mes">Fecha Exacta Pendiente (TBA)</div>
+                    </div>
+                `;
+                const grilla = document.createElement('div');
+                grilla.className = 'grilla-juegos';
+                grupo.items.forEach(j => {
+                    grilla.innerHTML += crearHtmlTarjetaJuego(j, j.idx, 'tbd', `TBA (${j.anio})`);
+                });
+                seccion.appendChild(grilla);
+                contenedor.appendChild(seccion);
+            });
+        }
+
+        function renderizarGoty() {
+            const contenedor = document.getElementById('vista-contenido');
+            contenedor.innerHTML = "";
+
+            const texto = document.getElementById('input-busqueda').value.toLowerCase().trim();
+            const anioSel = document.getElementById('filtro-anio').value;
+            const filtrados = listaGoty.map((g, i) => ({ ...g, idx: i })).filter(g => {
+                const cAnio = anioSel === "todos" || g.anio === anioSel;
+                const cText = texto === "" || (g.titulo && g.titulo.toLowerCase().includes(texto)) || (g.desarrollador && g.desarrollador.toLowerCase().includes(texto)) || (g.distribuidor && g.distribuidor.toLowerCase().includes(texto));
+                return cAnio && cText;
+            });
+
+            if (!filtrados.length) {
+                contenedor.innerHTML = `<div class="sin-resultados">No se encontraron juegos GOTY para los filtros seleccionados.</div>`;
+                return;
+            }
+
+            filtrados.sort((a, b) => parseInt(b.anio) - parseInt(a.anio));
+
+            const seccion = document.createElement('div');
+            seccion.className = 'seccion-goty-container';
+            seccion.innerHTML = `<h2 class="goty-titulo-seccion"><i class="fa-solid fa-trophy"></i> Salón de la Fama GOTY</h2>`;
+
+            const grilla = document.createElement('div');
+            grilla.className = 'grilla-goty';
+
+            filtrados.forEach(g => {
+                grilla.innerHTML += crearHtmlTarjetaGoty(g);
+            });
+
+            seccion.appendChild(grilla);
+            contenedor.appendChild(seccion);
+        }
+
+        function renderizarEventos(esCambioDeVista = false) {
+            const contenedor = document.getElementById('vista-contenido');
+            contenedor.innerHTML = `<h2 class="titulo-seccion-vista">Eventos</h2>`;
+
+            const texto = document.getElementById('input-busqueda').value.toLowerCase().trim();
+            const anioSel = document.getElementById('filtro-anio').value;
+
+            const filtrados = listaEventos.map((ev, i) => ({ ...ev, idx: i })).filter(ev => {
+                const cAnio = anioSel === "todos" || ev.anio === anioSel;
+                const cText = texto === "" || (ev.titulo && ev.titulo.toLowerCase().includes(texto));
+                return cAnio && cText;
+            });
+
+            if (!filtrados.length) {
+                contenedor.innerHTML += `<div class="sin-resultados">No se encontraron eventos que coincidan con los filtros.</div>`;
+                return;
+            }
+
+            const conFecha = filtrados.filter(ev => !!ev.fechaOrden);
+            const sinFecha = filtrados.filter(ev => !ev.fechaOrden);
+
+            const grupos = {};
+            conFecha.forEach(ev => {
+                const clave = `${ev.anio}-${ev.mes}`;
+                if (!grupos[clave]) grupos[clave] = { anio: ev.anio, mes: ev.mes, fechaRef: new Date(ev.fechaOrden), items: [] };
+                grupos[clave].items.push(ev);
+            });
+
+            Object.values(grupos)
+                .sort((a, b) => a.anio !== b.anio ? parseInt(a.anio) - parseInt(b.anio) : a.fechaRef - b.fechaRef)
+                .forEach(grupo => {
+                    grupo.items.sort((a, b) => new Date(a.fechaOrden) - new Date(b.fechaOrden) || a.titulo.localeCompare(b.titulo));
+
+                    const seccion = document.createElement('div');
+                    seccion.className = 'seccion-mes';
+                    seccion.innerHTML = `
+                        <div class="columna-tiempo-superior">
+                            <div class="caja-anio">${grupo.anio}</div>
+                            <div class="caja-mes">${grupo.mes}</div>
+                        </div>
+                    `;
+                    const grilla = document.createElement('div');
+                    grilla.className = 'grilla-eventos';
+                    grupo.items.forEach(ev => {
+                        grilla.innerHTML += crearHtmlTarjetaEvento(ev, ev.idx);
+                    });
+                    seccion.appendChild(grilla);
+                    contenedor.appendChild(seccion);
+                });
+
+            if (sinFecha.length) {
+                const gruposTbd = {};
+                sinFecha.forEach(ev => {
+                    const clave = ev.anio || "TBA";
+                    if (!gruposTbd[clave]) gruposTbd[clave] = { anio: clave, items: [] };
+                    gruposTbd[clave].items.push(ev);
+                });
+
+                Object.values(gruposTbd)
+                    .sort((a, b) => (a.anio === "TBD" || a.anio === "TBA" ? 1 : (b.anio === "TBD" || b.anio === "TBA" ? -1 : parseInt(a.anio) - parseInt(b.anio))))
+                    .forEach(grupo => {
+                        grupo.items.sort((a, b) => a.titulo.localeCompare(b.titulo));
+
+                        const seccion = document.createElement('div');
+                        seccion.className = 'seccion-mes';
+                        seccion.innerHTML = `
+                            <div class="columna-tiempo-superior">
+                                <div class="caja-anio">Año Estimado: ${grupo.anio}</div>
+                                <div class="caja-mes">Fecha Exacta Pendiente (TBA)</div>
+                            </div>
+                        `;
+                        const grilla = document.createElement('div');
+                        grilla.className = 'grilla-eventos';
+                        grupo.items.forEach(ev => {
+                            grilla.innerHTML += crearHtmlTarjetaEvento(ev, ev.idx);
+                        });
+                        seccion.appendChild(grilla);
+                        contenedor.appendChild(seccion);
+                    });
+            }
+
+            if (esCambioDeVista) setTimeout(posicionarEnEventoMasProximo, 100);
+        }
+
+        actualizarEstadoBotonesNavegacion();
+        inicializarTema();
+        actualizarInterfazAdmin();
+        cargarDatosGitHub();
+    </script>
+</body>
+</html>
