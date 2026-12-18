@@ -3243,6 +3243,20 @@
       "desarrollador": "Santa Monica Studio",
       "distribuidor": "Sony Interactive Entertainment",
       "imagen": "god-of-war-2018.jpg"
+    },
+    {
+      "titulo": "God of War Ragnarök",
+      "serie": "God of War",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2022",
+      "mes": "Noviembre",
+      "fechaOrden": "2022-11-09",
+      "fechaFormateada": "09/11/2022",
+      "plataformas": "PS4, PS5",
+      "desarrollador": "Santa Monica Studio",
+      "distribuidor": "Sony Interactive Entertainment",
+      "imagen": "god-of-war-ragnarok.jpg"
     }
   ],
   "tbd": [
