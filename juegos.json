@@ -3257,6 +3257,20 @@
       "desarrollador": "Santa Monica Studio",
       "distribuidor": "Sony Interactive Entertainment",
       "imagen": "god-of-war-ragnarok.jpg"
+    },
+    {
+      "titulo": "God of War: Ascension",
+      "serie": "God of War",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2013",
+      "mes": "Marzo",
+      "fechaOrden": "2013-03-12",
+      "fechaFormateada": "12/03/2013",
+      "plataformas": "PS3",
+      "desarrollador": "Santa Monica Studio",
+      "distribuidor": "Sony Computer Entertainment",
+      "imagen": "god-of-war-ascension.jpg"
     }
   ],
   "tbd": [
