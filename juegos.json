@@ -3218,20 +3218,6 @@
     },
     {
       "titulo": "prueba",
-      "serie": "",
-      "tipo": "G",
-      "juegoBase": "",
-      "anio": "2027",
-      "mes": "Enero",
-      "fechaOrden": "2027-01-21",
-      "fechaFormateada": "21/01/2027",
-      "plataformas": "",
-      "desarrollador": "prueba",
-      "distribuidor": "prueba",
-      "imagen": "default.jpg"
-    },
-    {
-      "titulo": "prueba",
       "serie": "asd",
       "tipo": "G",
       "juegoBase": "",
