@@ -3229,6 +3229,20 @@
       "desarrollador": "prueba",
       "distribuidor": "prueba",
       "imagen": "default.jpg"
+    },
+    {
+      "titulo": "prueba",
+      "serie": "asd",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2027",
+      "mes": "Enero",
+      "fechaOrden": "2027-01-22",
+      "fechaFormateada": "22/01/2027",
+      "plataformas": "",
+      "desarrollador": "asd",
+      "distribuidor": "prueba",
+      "imagen": "the-order-1886.avif"
     }
   ],
   "tbd": [
