@@ -3800,6 +3800,18 @@
       "desarrollador": "Clovers, M-Two, Machine Head Works",
       "distribuidor": "Capcom",
       "imagen": "okami.sequel.jpeg"
+    },
+    {
+      "titulo": "asd",
+      "serie": "asd",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "TBD",
+      "fechaFormateada": "Por Anunciar",
+      "plataformas": "ads",
+      "desarrollador": "asd",
+      "distribuidor": "asd",
+      "imagen": "default.jpg"
     }
   ],
   "goty": [
