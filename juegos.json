@@ -3327,6 +3327,20 @@
       "desarrollador": "Ryu Ga Gotoku Studio, YUKE'S",
       "distribuidor": "Sega",
       "imagen": "yakuza-kiwami-3-dark-ties.jpg"
+    },
+    {
+      "titulo": "Atomic Heart",
+      "serie": "Atomic Heart",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2023",
+      "mes": "Febrero",
+      "fechaOrden": "2023-02-21",
+      "fechaFormateada": "21/02/2023",
+      "plataformas": "Steam",
+      "desarrollador": "Mundfish",
+      "distribuidor": "Focus Entertainment",
+      "imagen": "atomic-heart.jpg"
     }
   ],
   "tbd": [
