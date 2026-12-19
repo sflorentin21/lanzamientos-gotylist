@@ -3313,6 +3313,20 @@
       "desarrollador": "Ryu Ga Gotoku Studio",
       "distribuidor": "Sega",
       "imagen": "yakuza-kiwami-2.avif"
+    },
+    {
+      "titulo": "Yakuza Kiwami 3 & Dark Ties",
+      "serie": "Yakuza",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2026",
+      "mes": "Febrero",
+      "fechaOrden": "2026-02-12",
+      "fechaFormateada": "12/02/2026",
+      "plataformas": "Steam",
+      "desarrollador": "Ryu Ga Gotoku Studio, YUKE'S",
+      "distribuidor": "Sega",
+      "imagen": "yakuza-kiwami-3-dark-ties.jpg"
     }
   ],
   "tbd": [
