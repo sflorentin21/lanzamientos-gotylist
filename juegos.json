@@ -3868,6 +3868,18 @@
       "desarrollador": "Mundfish",
       "distribuidor": "Mundfish",
       "imagen": "atomic-heart-the-cube.jpg"
+    },
+    {
+      "titulo": "Yakuza 0 Director's Cut",
+      "serie": "Yakuza",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "TBD",
+      "fechaFormateada": "Por Anunciar",
+      "plataformas": "Steam",
+      "desarrollador": "Ryu Ga Gotoku Studio",
+      "distribuidor": "Sega",
+      "imagen": "yakuza-0-directors-cut.avif"
     }
   ],
   "goty": [
