@@ -3285,6 +3285,20 @@
       "desarrollador": "Ryu Ga Gotoku Studio",
       "distribuidor": "Sega",
       "imagen": "yakuza-0-directors-cut.avif"
+    },
+    {
+      "titulo": "Yakuza Kiwami",
+      "serie": "Yakuza",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2019",
+      "mes": "Febrero",
+      "fechaOrden": "2019-02-10",
+      "fechaFormateada": "10/02/2019",
+      "plataformas": "Steam",
+      "desarrollador": "Ryu Ga Gotoku Studio",
+      "distribuidor": "Sega",
+      "imagen": "yakuza-kiwami.avif"
     }
   ],
   "tbd": [
