@@ -3924,6 +3924,18 @@
       "desarrollador": "Mundfish",
       "distribuidor": "Mundfish",
       "imagen": "atomic-heart-the-cube.jpg"
+    },
+    {
+      "titulo": "Atomic Heart 2",
+      "serie": "Atomic Heart",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "TBD",
+      "fechaFormateada": "Por Anunciar",
+      "plataformas": "Steam",
+      "desarrollador": "Mundfish",
+      "distribuidor": "Mundfish",
+      "imagen": "default.jpg"
     }
   ],
   "goty": [
