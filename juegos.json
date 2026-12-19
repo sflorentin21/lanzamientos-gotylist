@@ -3299,6 +3299,20 @@
       "desarrollador": "Ryu Ga Gotoku Studio",
       "distribuidor": "Sega",
       "imagen": "yakuza-kiwami.avif"
+    },
+    {
+      "titulo": "Yakuza Kiwami 2",
+      "serie": "Yakuza",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2019",
+      "mes": "Mayo",
+      "fechaOrden": "2019-05-09",
+      "fechaFormateada": "09/05/2019",
+      "plataformas": "Steam",
+      "desarrollador": "Ryu Ga Gotoku Studio",
+      "distribuidor": "Sega",
+      "imagen": "yakuza-kiwami-2.avif"
     }
   ],
   "tbd": [
