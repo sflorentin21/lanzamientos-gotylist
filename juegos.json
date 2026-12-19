@@ -3271,6 +3271,20 @@
       "desarrollador": "Santa Monica Studio",
       "distribuidor": "Sony Computer Entertainment",
       "imagen": "god-of-war-ascension.jpg"
+    },
+    {
+      "titulo": "Yakuza 0 Director's Cut",
+      "serie": "Yakuza",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2025",
+      "mes": "Diciembre",
+      "fechaOrden": "2025-12-08",
+      "fechaFormateada": "08/12/2025",
+      "plataformas": "Steam",
+      "desarrollador": "Ryu Ga Gotoku Studio",
+      "distribuidor": "Sega",
+      "imagen": "yakuza-0-directors-cut.avif"
     }
   ],
   "tbd": [
@@ -3868,18 +3882,6 @@
       "desarrollador": "Mundfish",
       "distribuidor": "Mundfish",
       "imagen": "atomic-heart-the-cube.jpg"
-    },
-    {
-      "titulo": "Yakuza 0 Director's Cut",
-      "serie": "Yakuza",
-      "tipo": "G",
-      "juegoBase": "",
-      "anio": "TBD",
-      "fechaFormateada": "Por Anunciar",
-      "plataformas": "Steam",
-      "desarrollador": "Ryu Ga Gotoku Studio",
-      "distribuidor": "Sega",
-      "imagen": "yakuza-0-directors-cut.avif"
     }
   ],
   "goty": [
