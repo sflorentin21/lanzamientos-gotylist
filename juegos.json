@@ -3341,6 +3341,20 @@
       "desarrollador": "Mundfish",
       "distribuidor": "Focus Entertainment",
       "imagen": "atomic-heart.jpg"
+    },
+    {
+      "titulo": "sdad",
+      "serie": "asd",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2026",
+      "mes": "Diciembre",
+      "fechaOrden": "2026-12-21",
+      "fechaFormateada": "21/12/2026",
+      "plataformas": "Steam",
+      "desarrollador": "",
+      "distribuidor": "",
+      "imagen": "default.jpg"
     }
   ],
   "tbd": [
