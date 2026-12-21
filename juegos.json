@@ -3667,8 +3667,8 @@
     {
       "titulo": "Resident Evil 4 - Separate Ways",
       "serie": "Resident Evil",
-      "tipo": "G",
-      "juegoBase": "",
+      "tipo": "DLC",
+      "juegoBase": "Resident Evil 4",
       "anio": "2023",
       "mes": "Septiembre",
       "fechaOrden": "2023-09-21",
