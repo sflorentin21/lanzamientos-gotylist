@@ -4174,6 +4174,18 @@
       "desarrollador": "Mundfish",
       "distribuidor": "Mundfish",
       "imagen": "default.jpg"
+    },
+    {
+      "titulo": "Silent Hill 1",
+      "serie": "",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2027",
+      "fechaFormateada": "Por Anunciar",
+      "plataformas": "Steam",
+      "desarrollador": "Bloober Team",
+      "distribuidor": "Konami",
+      "imagen": "default.jpg"
     }
   ],
   "goty": [
