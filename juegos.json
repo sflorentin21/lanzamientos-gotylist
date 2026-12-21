@@ -3425,6 +3425,20 @@
       "desarrollador": "Insomniac Games",
       "distribuidor": "Sony Interactive Entertainment",
       "imagen": "marvels-spiderman-remastered.avif"
+    },
+    {
+      "titulo": "Marvel's Spider-Man 2",
+      "serie": "Insomniac Games",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2023",
+      "mes": "Octubre",
+      "fechaOrden": "2023-10-20",
+      "fechaFormateada": "20/10/2023",
+      "plataformas": "PS5",
+      "desarrollador": "Insomniac Games",
+      "distribuidor": "Sony Interactive Entertainment",
+      "imagen": "marvels-spiderman-2.avif"
     }
   ],
   "tbd": [
