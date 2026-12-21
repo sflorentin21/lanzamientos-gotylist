@@ -4336,6 +4336,10 @@
     {
       "anio": "2006",
       "titulo": "The Elder Scrolls IV: Oblivion",
+      "serie": "The Elder Scrolls",
+      "tipo": "G",
+      "juegoBase": "",
+      "plataformas": "Windows, Xbox 360",
       "desarrollador": "Bethesda Game Studios",
       "distribuidor": "Bethesda Softworks",
       "imagen": "the elder scrolls oblivion.jpg"
