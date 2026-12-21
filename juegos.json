@@ -3453,6 +3453,20 @@
       "desarrollador": "Insomniac Games",
       "distribuidor": "Sony Interactive Entertainment",
       "imagen": "ratchet-and-clank-rift-apart.jpg"
+    },
+    {
+      "titulo": "Ghost of Tsushima",
+      "serie": "Ghost of",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2020",
+      "mes": "Julio",
+      "fechaOrden": "2020-07-17",
+      "fechaFormateada": "17/07/2020",
+      "plataformas": "PlayStation 4",
+      "desarrollador": "Sucker Punch Productions",
+      "distribuidor": "Sony Interactive Entertainment",
+      "imagen": "default.jpg"
     }
   ],
   "tbd": [
