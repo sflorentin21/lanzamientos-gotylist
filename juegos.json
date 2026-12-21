@@ -3369,6 +3369,20 @@
       "desarrollador": "id Software",
       "distribuidor": "Bethesda Softworks",
       "imagen": "doom-2016-alt.avif"
+    },
+    {
+      "titulo": "DOOM Eternal",
+      "serie": "DOOM",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2020",
+      "mes": "Marzo",
+      "fechaOrden": "2020-03-20",
+      "fechaFormateada": "20/03/2020",
+      "plataformas": "Steam",
+      "desarrollador": "id Software",
+      "distribuidor": "Bethesda Softworks",
+      "imagen": "doom-eternal.avif"
     }
   ],
   "tbd": [
