@@ -3565,6 +3565,20 @@
       "desarrollador": "Bloober Team",
       "distribuidor": "Konami",
       "imagen": "silent-hill-ii-remake.avif"
+    },
+    {
+      "titulo": "Silent Hill f",
+      "serie": "Silent Hill",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2025",
+      "mes": "Septiembre",
+      "fechaOrden": "2025-09-25",
+      "fechaFormateada": "25/09/2025",
+      "plataformas": "Steam",
+      "desarrollador": "NeoBards Entertainment",
+      "distribuidor": "Konami",
+      "imagen": "silent-hill-f.avif"
     }
   ],
   "tba": [
