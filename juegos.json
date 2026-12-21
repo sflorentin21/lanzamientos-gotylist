@@ -3495,6 +3495,20 @@
       "desarrollador": "Sucker Punch Productions",
       "distribuidor": "Sony Computer Entertainment",
       "imagen": "infamous-first-light.jpg"
+    },
+    {
+      "titulo": "Diablo II: Resurrected",
+      "serie": "Diablo",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2021",
+      "mes": "Septiembre",
+      "fechaOrden": "2021-09-23",
+      "fechaFormateada": "23/09/2021",
+      "plataformas": "Steam, Nintendo Switch, PS5",
+      "desarrollador": "Blizzard Entertainment, Vicarious Visions",
+      "distribuidor": "Blizzard Entertainment",
+      "imagen": "diablo-ii-resurrected.avif"
     }
   ],
   "tba": [
