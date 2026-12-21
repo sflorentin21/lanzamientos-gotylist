@@ -3467,6 +3467,20 @@
       "desarrollador": "Sucker Punch Productions",
       "distribuidor": "Sony Interactive Entertainment",
       "imagen": "default.jpg"
+    },
+    {
+      "titulo": "inFAMOUS: Second Son",
+      "serie": "inFAMOUS",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2014",
+      "mes": "Marzo",
+      "fechaOrden": "2014-03-21",
+      "fechaFormateada": "21/03/2014",
+      "plataformas": "PlayStation 4",
+      "desarrollador": "Sucker Punch Productions",
+      "distribuidor": "Sony Computer Entertainment",
+      "imagen": "default.jpg"
     }
   ],
   "tbd": [
