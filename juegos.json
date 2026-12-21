@@ -3513,8 +3513,8 @@
     {
       "titulo": "Diablo III: Eternal Collection",
       "serie": "Diablo",
-      "tipo": "G",
-      "juegoBase": "",
+      "tipo": "RR",
+      "juegoBase": "Diablo III",
       "anio": "2017",
       "mes": "Junio",
       "fechaOrden": "2017-06-27",
