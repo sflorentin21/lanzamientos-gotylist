@@ -3383,6 +3383,20 @@
       "desarrollador": "id Software",
       "distribuidor": "Bethesda Softworks",
       "imagen": "doom-eternal.avif"
+    },
+    {
+      "titulo": "DOOM: The Dark Ages",
+      "serie": "DOOM",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2025",
+      "mes": "Mayo",
+      "fechaOrden": "2025-05-15",
+      "fechaFormateada": "15/05/2025",
+      "plataformas": "Steam",
+      "desarrollador": "id Software",
+      "distribuidor": "Bethesda Softworks",
+      "imagen": "doom-the-dark-ages.avif"
     }
   ],
   "tbd": [
