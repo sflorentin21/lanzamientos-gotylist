@@ -3607,6 +3607,20 @@
       "desarrollador": "Capcom",
       "distribuidor": "Capcom",
       "imagen": "resident-evil-3.avif"
+    },
+    {
+      "titulo": "Resident Evil 3",
+      "serie": "Resident Evil",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2020",
+      "mes": "Abril",
+      "fechaOrden": "2020-04-03",
+      "fechaFormateada": "03/04/2020",
+      "plataformas": "Steam",
+      "desarrollador": "Capcom",
+      "distribuidor": "Capcom",
+      "imagen": "resident-evil-3-remake.png"
     }
   ],
   "tba": [
