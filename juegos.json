@@ -4364,6 +4364,10 @@
     {
       "anio": "2011",
       "titulo": "The Elder Scrolls V: Skyrim",
+      "serie": "The Elder Scrolls",
+      "tipo": "G",
+      "juegoBase": "",
+      "plataformas": "Windows, PlayStation 3, Xbox 360",
       "desarrollador": "Bethesda Game Studios",
       "distribuidor": "Bethesda Softworks",
       "imagen": "the elder scrolls v - skyrim.jpg"
