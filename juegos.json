@@ -3495,9 +3495,23 @@
       "desarrollador": "Sucker Punch Productions",
       "distribuidor": "Sony Computer Entertainment",
       "imagen": "infamous-first-light.jpg"
+    },
+    {
+      "titulo": "prueba",
+      "serie": "prueba",
+      "tipo": "EA",
+      "juegoBase": "",
+      "anio": "2026",
+      "mes": "Diciembre",
+      "fechaOrden": "2026-12-21",
+      "fechaFormateada": "21/12/2026",
+      "plataformas": "Steam",
+      "desarrollador": "prueba",
+      "distribuidor": "prueba",
+      "imagen": "default.jpg"
     }
   ],
-  "tbd": [
+  "tba": [
     {
       "titulo": "The Expanse: Osiris Reborn",
       "serie": "The Expanse",
