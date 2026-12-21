@@ -3677,6 +3677,20 @@
       "desarrollador": "Capcom",
       "distribuidor": "Capcom",
       "imagen": "resident-evil-4-remake-separate-ways.avif"
+    },
+    {
+      "titulo": "Resident Evil 7: Biohazard",
+      "serie": "Resident Evil",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2017",
+      "mes": "Enero",
+      "fechaOrden": "2017-01-24",
+      "fechaFormateada": "24/01/2017",
+      "plataformas": "Steam",
+      "desarrollador": "Capcom",
+      "distribuidor": "Capcom",
+      "imagen": "resident-evil-vii.avif"
     }
   ],
   "tba": [
