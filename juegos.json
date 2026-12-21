@@ -3411,6 +3411,20 @@
       "desarrollador": "Insomniac Games",
       "distribuidor": "Sony Interactive Entertainment",
       "imagen": "default.jpg"
+    },
+    {
+      "titulo": "Marvel's Spider-Man Remastered",
+      "serie": "Marvel",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2020",
+      "mes": "Noviembre",
+      "fechaOrden": "2020-11-12",
+      "fechaFormateada": "12/11/2020",
+      "plataformas": "PS5",
+      "desarrollador": "Insomniac Games",
+      "distribuidor": "Sony Interactive Entertainment",
+      "imagen": "marvels-spiderman-remastered.avif"
     }
   ],
   "tbd": [
