@@ -3355,6 +3355,20 @@
       "desarrollador": "MachineGames",
       "distribuidor": "Bethesda Softworks",
       "imagen": "wolfenstein-the-new-colossus.avif"
+    },
+    {
+      "titulo": "Doom",
+      "serie": "Doom",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2016",
+      "mes": "Mayo",
+      "fechaOrden": "2016-05-13",
+      "fechaFormateada": "13/05/2016",
+      "plataformas": "Steam",
+      "desarrollador": "id Software",
+      "distribuidor": "Bethesda Softworks",
+      "imagen": "doom-2016-alt.avif"
     }
   ],
   "tbd": [
