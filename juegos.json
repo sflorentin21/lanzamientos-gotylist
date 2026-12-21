@@ -4160,6 +4160,18 @@
       "desarrollador": "Mundfish",
       "distribuidor": "Mundfish",
       "imagen": "default.jpg"
+    },
+    {
+      "titulo": "Silent Hill 2",
+      "serie": "Silent Hill",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "TBA",
+      "fechaFormateada": "Por Anunciar",
+      "plataformas": "Steam",
+      "desarrollador": "Bloober Team",
+      "distribuidor": "Konami",
+      "imagen": "silent-hill-ii-remake.avif"
     }
   ],
   "goty": [
