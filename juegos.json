@@ -3537,6 +3537,20 @@
       "desarrollador": "Blizzard Entertainment",
       "distribuidor": "Blizzard Entertainment",
       "imagen": "diablo-3.jpg"
+    },
+    {
+      "titulo": "Diablo III: Reaper of Souls – Ultimate Evil Edition",
+      "serie": "Diablo",
+      "tipo": "DLC",
+      "juegoBase": "Diablo III",
+      "anio": "2014",
+      "mes": "Agosto",
+      "fechaOrden": "2014-08-19",
+      "fechaFormateada": "19/08/2014",
+      "plataformas": "Windows",
+      "desarrollador": "Blizzard Entertainment",
+      "distribuidor": "Blizzard Entertainment",
+      "imagen": "diablo-3-ultimate-evil-edition.jpg"
     }
   ],
   "tba": [
