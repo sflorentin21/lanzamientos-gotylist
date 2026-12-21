@@ -3439,6 +3439,20 @@
       "desarrollador": "Insomniac Games",
       "distribuidor": "Sony Interactive Entertainment",
       "imagen": "marvels-spiderman-2.avif"
+    },
+    {
+      "titulo": "Ratchet & Clank: Rift Apart",
+      "serie": "Ratchet & Clank",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2021",
+      "mes": "Junio",
+      "fechaOrden": "2021-06-11",
+      "fechaFormateada": "11/06/2021",
+      "plataformas": "PS5",
+      "desarrollador": "Insomniac Games",
+      "distribuidor": "Sony Interactive Entertainment",
+      "imagen": "ratchet-and-clank-rift-apart.jpg"
     }
   ],
   "tbd": [
