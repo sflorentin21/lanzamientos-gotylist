@@ -3635,6 +3635,20 @@
       "desarrollador": "Capcom",
       "distribuidor": "Capcom",
       "imagen": "resident-evil-4.avif"
+    },
+    {
+      "titulo": "Resident Evil 2",
+      "serie": "Resident Evil",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2019",
+      "mes": "Enero",
+      "fechaOrden": "2019-01-05",
+      "fechaFormateada": "05/01/2019",
+      "plataformas": "Steam",
+      "desarrollador": "Capcom",
+      "distribuidor": "Capcom",
+      "imagen": "resident-evil-2.avif"
     }
   ],
   "tba": [
