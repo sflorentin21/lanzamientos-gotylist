@@ -3593,6 +3593,20 @@
       "desarrollador": "Capcom",
       "distribuidor": "Capcom",
       "imagen": "resident-evil-4-remake.avif"
+    },
+    {
+      "titulo": "Resident Evil 3: Nemesis",
+      "serie": "Resident Evil",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "1999",
+      "mes": "Septiembre",
+      "fechaOrden": "1999-09-22",
+      "fechaFormateada": "22/09/1999",
+      "plataformas": "PlayStation",
+      "desarrollador": "Capcom",
+      "distribuidor": "Capcom",
+      "imagen": "resident-evil-3.avif"
     }
   ],
   "tba": [
