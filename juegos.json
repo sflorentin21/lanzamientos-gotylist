@@ -3397,6 +3397,34 @@
       "desarrollador": "id Software",
       "distribuidor": "Bethesda Softworks",
       "imagen": "doom-the-dark-ages.avif"
+    },
+    {
+      "titulo": "Marvel's Spider-Man: Miles Morales",
+      "serie": "Marvel",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2020",
+      "mes": "Noviembre",
+      "fechaOrden": "2020-11-12",
+      "fechaFormateada": "12/11/2020",
+      "plataformas": "PS5",
+      "desarrollador": "Insomniac Games",
+      "distribuidor": "Sony Interactive Entertainment",
+      "imagen": "default.jpg"
+    },
+    {
+      "titulo": "Marvel's Spider-Man: Miles Morales",
+      "serie": "Marvel",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2020",
+      "mes": "Noviembre",
+      "fechaOrden": "2020-11-12",
+      "fechaFormateada": "12/11/2020",
+      "plataformas": "PS5",
+      "desarrollador": "Insomniac Games",
+      "distribuidor": "Sony Interactive Entertainment",
+      "imagen": "default.jpg"
     }
   ],
   "tbd": [
