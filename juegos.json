@@ -3481,6 +3481,20 @@
       "desarrollador": "Sucker Punch Productions",
       "distribuidor": "Sony Computer Entertainment",
       "imagen": "infamous-second-son.jpg"
+    },
+    {
+      "titulo": "Infamous: First Light",
+      "serie": "",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2014",
+      "mes": "Agosto",
+      "fechaOrden": "2014-08-26",
+      "fechaFormateada": "26/08/2014",
+      "plataformas": "PlayStation 4",
+      "desarrollador": "Sucker Punch Productions",
+      "distribuidor": "Sony Computer Entertainment",
+      "imagen": "default.jpg"
     }
   ],
   "tbd": [
