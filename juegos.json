@@ -3523,6 +3523,20 @@
       "desarrollador": "Blizzard Entertainment",
       "distribuidor": "Blizzard Entertainment",
       "imagen": "diablo-iii-eternal-collection.avif"
+    },
+    {
+      "titulo": "Diablo III",
+      "serie": "Diablo",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2012",
+      "mes": "Mayo",
+      "fechaOrden": "2012-05-15",
+      "fechaFormateada": "15/05/2012",
+      "plataformas": "Windows",
+      "desarrollador": "Blizzard Entertainment",
+      "distribuidor": "Blizzard Entertainment",
+      "imagen": "diablo-3.jpg"
     }
   ],
   "tba": [
