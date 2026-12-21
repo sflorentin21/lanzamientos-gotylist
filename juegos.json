@@ -4225,9 +4225,13 @@
     {
       "anio": "2005",
       "titulo": "Resident Evil 4",
+      "serie": "Resident Evil",
+      "tipo": "G",
+      "juegoBase": "",
+      "plataformas": "GameCube, PlayStation 2",
       "desarrollador": "Capcom",
       "distribuidor": "Capcom",
-      "imagen": "re4 2005.jpg"
+      "imagen": "resident-evil-4.avif"
     },
     {
       "anio": "2006",
