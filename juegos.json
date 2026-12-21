@@ -3483,8 +3483,8 @@
       "imagen": "infamous-second-son.jpg"
     },
     {
-      "titulo": "Infamous: First Light",
-      "serie": "",
+      "titulo": "inFAMOUS: First Light",
+      "serie": "inFAMOUS",
       "tipo": "G",
       "juegoBase": "",
       "anio": "2014",
@@ -3494,7 +3494,7 @@
       "plataformas": "PlayStation 4",
       "desarrollador": "Sucker Punch Productions",
       "distribuidor": "Sony Computer Entertainment",
-      "imagen": "default.jpg"
+      "imagen": "infamous-first-light.jpg"
     }
   ],
   "tbd": [
