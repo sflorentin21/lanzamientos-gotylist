@@ -3579,6 +3579,20 @@
       "desarrollador": "NeoBards Entertainment",
       "distribuidor": "Konami",
       "imagen": "silent-hill-f.avif"
+    },
+    {
+      "titulo": "Resident Evil 4",
+      "serie": "Resident Evil",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2023",
+      "mes": "Marzo",
+      "fechaOrden": "2023-03-24",
+      "fechaFormateada": "24/03/2023",
+      "plataformas": "Steam",
+      "desarrollador": "Capcom",
+      "distribuidor": "Capcom",
+      "imagen": "resident-evil-4-remake.avif"
     }
   ],
   "tba": [
@@ -4200,18 +4214,6 @@
       "desarrollador": "Bloober Team",
       "distribuidor": "Konami",
       "imagen": "default.jpg"
-    },
-    {
-      "titulo": "Resident Evil 4",
-      "serie": "Resident Evil",
-      "tipo": "G",
-      "juegoBase": "",
-      "anio": "TBA",
-      "fechaFormateada": "Por Anunciar",
-      "plataformas": "Steam",
-      "desarrollador": "Capcom",
-      "distribuidor": "Capcom",
-      "imagen": "resident-evil-4-remake.avif"
     }
   ],
   "goty": [
