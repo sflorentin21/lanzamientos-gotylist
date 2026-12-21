@@ -3649,6 +3649,20 @@
       "desarrollador": "Capcom",
       "distribuidor": "Capcom",
       "imagen": "resident-evil-2.avif"
+    },
+    {
+      "titulo": "Resident Evil 5",
+      "serie": "Resident Evil",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2009",
+      "mes": "Marzo",
+      "fechaOrden": "2009-03-13",
+      "fechaFormateada": "13/03/2009",
+      "plataformas": "PlayStation 3, Xbox 360",
+      "desarrollador": "Capcom",
+      "distribuidor": "Capcom",
+      "imagen": "resident-evil-5.avif"
     }
   ],
   "tba": [
