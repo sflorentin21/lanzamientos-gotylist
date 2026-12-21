@@ -3551,6 +3551,20 @@
       "desarrollador": "Blizzard Entertainment",
       "distribuidor": "Blizzard Entertainment",
       "imagen": "diablo-3-ultimate-evil-edition.jpg"
+    },
+    {
+      "titulo": "Silent Hill 2",
+      "serie": "Silent Hill",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2024",
+      "mes": "Octubre",
+      "fechaOrden": "2024-10-08",
+      "fechaFormateada": "08/10/2024",
+      "plataformas": "Steam",
+      "desarrollador": "Bloober Team",
+      "distribuidor": "Konami",
+      "imagen": "silent-hill-ii-remake.avif"
     }
   ],
   "tba": [
@@ -4160,18 +4174,6 @@
       "desarrollador": "Mundfish",
       "distribuidor": "Mundfish",
       "imagen": "default.jpg"
-    },
-    {
-      "titulo": "Silent Hill 2",
-      "serie": "Silent Hill",
-      "tipo": "G",
-      "juegoBase": "",
-      "anio": "TBA",
-      "fechaFormateada": "Por Anunciar",
-      "plataformas": "Steam",
-      "desarrollador": "Bloober Team",
-      "distribuidor": "Konami",
-      "imagen": "silent-hill-ii-remake.avif"
     }
   ],
   "goty": [
