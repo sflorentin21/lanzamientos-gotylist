@@ -2289,8 +2289,8 @@
     {
       "titulo": "Persona 5 Royal",
       "serie": "Persona",
-      "tipo": "G",
-      "juegoBase": "",
+      "tipo": "RR",
+      "juegoBase": "Persona 5",
       "anio": "2022",
       "mes": "Octubre",
       "fechaOrden": "2022-10-20",
