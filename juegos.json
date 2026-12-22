@@ -3915,6 +3915,20 @@
       "desarrollador": "Naughty Dog",
       "distribuidor": "Sony Computer Entertainment",
       "imagen": "the-last-of-us-part-i.jpg"
+    },
+    {
+      "titulo": "Uncharted 4: A Thief's End",
+      "serie": "Uncharted",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2016",
+      "mes": "Mayo",
+      "fechaOrden": "2016-05-10",
+      "fechaFormateada": "10/05/2016",
+      "plataformas": "PlayStation 4",
+      "desarrollador": "Naughty Dog",
+      "distribuidor": "Sony Computer Entertainment",
+      "imagen": "uncharted-4.jpg"
     }
   ],
   "tba": [
