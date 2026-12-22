@@ -3775,6 +3775,20 @@
       "desarrollador": "Guerrilla Games",
       "distribuidor": "Sony Interactive Entertainment",
       "imagen": "horizon-zero-dawn.avif"
+    },
+    {
+      "titulo": "Horizon Zero Dawn: The Frozen Wilds",
+      "serie": "Horizon",
+      "tipo": "DLC",
+      "juegoBase": "Horizon Zero Dawn",
+      "anio": "2017",
+      "mes": "Noviembre",
+      "fechaOrden": "2017-11-07",
+      "fechaFormateada": "07/11/2017",
+      "plataformas": "PlayStation 4",
+      "desarrollador": "Guerrilla Games",
+      "distribuidor": "Sony Interactive Entertainment",
+      "imagen": "hoizon-zero-daw-frozen-wilds.png"
     }
   ],
   "tba": [
