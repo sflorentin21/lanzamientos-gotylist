@@ -3859,6 +3859,20 @@
       "desarrollador": "FromSoftware",
       "distribuidor": "Activision",
       "imagen": "sekiro.jpg"
+    },
+    {
+      "titulo": "Days Gone",
+      "serie": "Days Gone",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2019",
+      "mes": "Abril",
+      "fechaOrden": "2019-04-26",
+      "fechaFormateada": "26/04/2019",
+      "plataformas": "PlayStation 4",
+      "desarrollador": "Bend Studio",
+      "distribuidor": "Sony Interactive Entertainment",
+      "imagen": "days-gone.jpg"
     }
   ],
   "tba": [
