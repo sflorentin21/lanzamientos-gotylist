@@ -3733,6 +3733,20 @@
       "desarrollador": "Moon Studios",
       "distribuidor": "Xbox Game Studios",
       "imagen": "ori-and-the-blind-forest-definitive-edition.avif"
+    },
+    {
+      "titulo": "Ori and the Will of the Wisps",
+      "serie": "Ori",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2020",
+      "mes": "Marzo",
+      "fechaOrden": "2020-03-11",
+      "fechaFormateada": "11/03/2020",
+      "plataformas": "Steam, Xbox One",
+      "desarrollador": "Moon Studios",
+      "distribuidor": "Xbox Game Studios",
+      "imagen": "ori-and-the-will-of-the-wisps.avif"
     }
   ],
   "tba": [
