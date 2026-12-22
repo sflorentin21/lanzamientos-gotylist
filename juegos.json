@@ -3845,6 +3845,20 @@
       "desarrollador": "Team Ninja, Kou Shibusawa",
       "distribuidor": "Koei Tecmo",
       "imagen": "nioh-2.jfif"
+    },
+    {
+      "titulo": "Sekiro: Shadows Die Twice",
+      "serie": "Sekiro",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2019",
+      "mes": "Marzo",
+      "fechaOrden": "2019-03-22",
+      "fechaFormateada": "22/03/2019",
+      "plataformas": "PlayStation 4, Steam, Xbox One",
+      "desarrollador": "FromSoftware",
+      "distribuidor": "Activision",
+      "imagen": "sekiro.jpg"
     }
   ],
   "tba": [
