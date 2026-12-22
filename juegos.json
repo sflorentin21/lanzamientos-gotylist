@@ -3691,6 +3691,20 @@
       "desarrollador": "Capcom",
       "distribuidor": "Capcom",
       "imagen": "resident-evil-vii.avif"
+    },
+    {
+      "titulo": "Resident Evil 6",
+      "serie": "Resident Evil",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2012",
+      "mes": "Octubre",
+      "fechaOrden": "2012-10-02",
+      "fechaFormateada": "02/10/2012",
+      "plataformas": "PlayStation 3, Xbox 360",
+      "desarrollador": "Capcom",
+      "distribuidor": "Capcom",
+      "imagen": "resident-evil-6.jpeg"
     }
   ],
   "tba": [
