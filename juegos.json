@@ -3747,6 +3747,20 @@
       "desarrollador": "Moon Studios",
       "distribuidor": "Xbox Game Studios",
       "imagen": "ori-and-the-will-of-the-wisps.avif"
+    },
+    {
+      "titulo": "Horizon Forbidden West",
+      "serie": "Horizon",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2022",
+      "mes": "Febrero",
+      "fechaOrden": "2022-02-18",
+      "fechaFormateada": "18/02/2022",
+      "plataformas": "PlayStation 4, PlayStation 5",
+      "desarrollador": "Guerrilla Games",
+      "distribuidor": "Sony Interactive Entertainment",
+      "imagen": "horizon-forbidden-west.jpeg"
     }
   ],
   "tba": [
