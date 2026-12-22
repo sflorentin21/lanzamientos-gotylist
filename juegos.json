@@ -3901,6 +3901,20 @@
       "desarrollador": "Naughty Dog",
       "distribuidor": "Sony Interactive Entertainment",
       "imagen": "default.jpg"
+    },
+    {
+      "titulo": "The Last of Us",
+      "serie": "The Last of Us",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2013",
+      "mes": "Junio",
+      "fechaOrden": "2013-06-14",
+      "fechaFormateada": "14/06/2013",
+      "plataformas": "PlayStation 3",
+      "desarrollador": "Naughty Dog",
+      "distribuidor": "Sony Computer Entertainment",
+      "imagen": "the-last-of-us-part-i.jpg"
     }
   ],
   "tba": [
