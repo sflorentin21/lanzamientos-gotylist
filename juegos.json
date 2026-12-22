@@ -3719,6 +3719,20 @@
       "desarrollador": "Bugbear Entertainment",
       "distribuidor": "THQ Nordic",
       "imagen": "wreckfest.jpg"
+    },
+    {
+      "titulo": "Ori and the Blind Forest: Definitive Edition",
+      "serie": "Ori",
+      "tipo": "RR",
+      "juegoBase": "Ori and the Blind",
+      "anio": "2016",
+      "mes": "Marzo",
+      "fechaOrden": "2016-03-11",
+      "fechaFormateada": "11/03/2016",
+      "plataformas": "Xbox One",
+      "desarrollador": "Moon Studios",
+      "distribuidor": "Xbox Game Studios",
+      "imagen": "ori-and-the-blind-forest-definitive-edition.avif"
     }
   ],
   "tba": [
