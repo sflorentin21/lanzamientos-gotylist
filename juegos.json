@@ -3817,6 +3817,20 @@
       "desarrollador": "Team NINJA",
       "distribuidor": "Koei Tecmo",
       "imagen": "ninja-gaiden-master-collection.jpg"
+    },
+    {
+      "titulo": "Ninja Gaiden 2 Black",
+      "serie": "NINJA GAIDEN",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2025",
+      "mes": "Enero",
+      "fechaOrden": "2025-01-03",
+      "fechaFormateada": "03/01/2025",
+      "plataformas": "Steam, PlayStation 5, and Xbox Series X/S",
+      "desarrollador": "Team Ninja",
+      "distribuidor": "Koei Tecmo",
+      "imagen": "ninja-gaiden-2-black.jpg"
     }
   ],
   "tba": [
