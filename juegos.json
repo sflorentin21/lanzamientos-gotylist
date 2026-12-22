@@ -3705,6 +3705,20 @@
       "desarrollador": "Capcom",
       "distribuidor": "Capcom",
       "imagen": "resident-evil-6.jpeg"
+    },
+    {
+      "titulo": "Wreckfest",
+      "serie": "Wreckfest",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2018",
+      "mes": "Junio",
+      "fechaOrden": "2018-06-14",
+      "fechaFormateada": "14/06/2018",
+      "plataformas": "Steam",
+      "desarrollador": "Bugbear Entertainment",
+      "distribuidor": "THQ Nordic",
+      "imagen": "wreckfest.jpg"
     }
   ],
   "tba": [
