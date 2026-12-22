@@ -3803,6 +3803,20 @@
       "desarrollador": "Guerrilla Games",
       "distribuidor": "Sony Interactive Entertainment",
       "imagen": "horizon-forbidden-west-burning-shores.avif"
+    },
+    {
+      "titulo": "Ninja Gaiden: Master Collection",
+      "serie": "NINJA GAIDEN",
+      "tipo": "RR",
+      "juegoBase": "Ninja Gaiden",
+      "anio": "2021",
+      "mes": "Junio",
+      "fechaOrden": "2021-06-10",
+      "fechaFormateada": "10/06/2021",
+      "plataformas": "PlayStation 4, Nintendo Switch, Xbox One, Steam",
+      "desarrollador": "Team NINJA",
+      "distribuidor": "Koei Tecmo",
+      "imagen": "ninja-gaiden-master-collection.jpg"
     }
   ],
   "tba": [
