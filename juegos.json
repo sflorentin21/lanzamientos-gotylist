@@ -3873,6 +3873,20 @@
       "desarrollador": "Bend Studio",
       "distribuidor": "Sony Interactive Entertainment",
       "imagen": "days-gone.jpg"
+    },
+    {
+      "titulo": "The Last of Us Part I",
+      "serie": "The Last of Us",
+      "tipo": "RR",
+      "juegoBase": "The Last of Us",
+      "anio": "2022",
+      "mes": "Septiembre",
+      "fechaOrden": "2022-09-02",
+      "fechaFormateada": "02/09/2022",
+      "plataformas": "PlayStation 5",
+      "desarrollador": "Naughty Dog",
+      "distribuidor": "Sony Interactive Entertainment",
+      "imagen": "the-last-of-us-part-i-remake.jpg"
     }
   ],
   "tba": [
