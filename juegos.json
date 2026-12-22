@@ -3789,6 +3789,20 @@
       "desarrollador": "Guerrilla Games",
       "distribuidor": "Sony Interactive Entertainment",
       "imagen": "hoizon-zero-daw-frozen-wilds.png"
+    },
+    {
+      "titulo": "Horizon Forbidden West: Burning Shores",
+      "serie": "Horizon",
+      "tipo": "DLC",
+      "juegoBase": "Horizon Forbidden West",
+      "anio": "2023",
+      "mes": "Abril",
+      "fechaOrden": "2023-04-19",
+      "fechaFormateada": "19/04/2023",
+      "plataformas": "PlayStation 5",
+      "desarrollador": "Guerrilla Games",
+      "distribuidor": "Sony Interactive Entertainment",
+      "imagen": "horizon-forbidden-west-burning-shores.avif"
     }
   ],
   "tba": [
