@@ -3943,6 +3943,20 @@
       "desarrollador": "Naughty Dog",
       "distribuidor": "Sony Computer Entertainment",
       "imagen": "uncharted-3.jpeg"
+    },
+    {
+      "titulo": "The Elder Scrolls V: Skyrim",
+      "serie": "The Elder Scrolls",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2011",
+      "mes": "Noviembre",
+      "fechaOrden": "2011-11-11",
+      "fechaFormateada": "11/11/2011",
+      "plataformas": "PC, PlayStation 3, Xbox 360",
+      "desarrollador": "Bethesda Game Studios",
+      "distribuidor": "Bethesda Softworks",
+      "imagen": "the-elder-scrolls-skyrim-original.jpeg"
     }
   ],
   "tba": [
