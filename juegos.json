@@ -3957,6 +3957,20 @@
       "desarrollador": "Bethesda Game Studios",
       "distribuidor": "Bethesda Softworks",
       "imagen": "the-elder-scrolls-skyrim-original.jpeg"
+    },
+    {
+      "titulo": "Ratchet & Clank",
+      "serie": "Ratchet & Clank",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2016",
+      "mes": "Abril",
+      "fechaOrden": "2016-04-12",
+      "fechaFormateada": "12/04/2016",
+      "plataformas": "PlayStation 4",
+      "desarrollador": "Insomniac Games",
+      "distribuidor": "Sony Interactive Entertainment",
+      "imagen": "ratchet-and-clank.jpeg"
     }
   ],
   "tba": [
