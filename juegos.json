@@ -3831,6 +3831,20 @@
       "desarrollador": "Team Ninja",
       "distribuidor": "Koei Tecmo",
       "imagen": "ninja-gaiden-2-black.jpg"
+    },
+    {
+      "titulo": "Nioh 2",
+      "serie": "Nioh",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2020",
+      "mes": "Marzo",
+      "fechaOrden": "2020-03-13",
+      "fechaFormateada": "13/03/2020",
+      "plataformas": "PlayStation 4",
+      "desarrollador": "Team Ninja, Kou Shibusawa",
+      "distribuidor": "Koei Tecmo",
+      "imagen": "nioh-2.jfif"
     }
   ],
   "tba": [
