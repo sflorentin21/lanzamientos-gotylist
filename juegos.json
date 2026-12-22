@@ -3929,6 +3929,20 @@
       "desarrollador": "Naughty Dog",
       "distribuidor": "Sony Computer Entertainment",
       "imagen": "uncharted-4.jpg"
+    },
+    {
+      "titulo": "Uncharted 3: Drake's Deception",
+      "serie": "Uncharted",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2011",
+      "mes": "Noviembre",
+      "fechaOrden": "2011-11-01",
+      "fechaFormateada": "01/11/2011",
+      "plataformas": "PlayStation 3",
+      "desarrollador": "Naughty Dog",
+      "distribuidor": "Sony Computer Entertainment",
+      "imagen": "default.jpg"
     }
   ],
   "tba": [
