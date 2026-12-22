@@ -4480,6 +4480,18 @@
       "desarrollador": "Bloober Team",
       "distribuidor": "Konami",
       "imagen": "default.jpg"
+    },
+    {
+      "titulo": "Physint",
+      "serie": "Physint",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2030",
+      "fechaFormateada": "Por Anunciar",
+      "plataformas": "Steam",
+      "desarrollador": "Kojima Productions",
+      "distribuidor": "Xbox Game Studios",
+      "imagen": "physint.jpeg"
     }
   ],
   "goty": [
