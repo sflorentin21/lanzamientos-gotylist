@@ -3761,6 +3761,20 @@
       "desarrollador": "Guerrilla Games",
       "distribuidor": "Sony Interactive Entertainment",
       "imagen": "horizon-forbidden-west.jpeg"
+    },
+    {
+      "titulo": "Horizon Zero Dawn",
+      "serie": "Horizon",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2017",
+      "mes": "Febrero",
+      "fechaOrden": "2017-02-28",
+      "fechaFormateada": "28/02/2017",
+      "plataformas": "PlayStation 4",
+      "desarrollador": "Guerrilla Games",
+      "distribuidor": "Sony Interactive Entertainment",
+      "imagen": "horizon-zero-dawn.avif"
     }
   ],
   "tba": [
