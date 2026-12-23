@@ -3971,6 +3971,20 @@
       "desarrollador": "Insomniac Games",
       "distribuidor": "Sony Interactive Entertainment",
       "imagen": "ratchet-and-clank.jpeg"
+    },
+    {
+      "titulo": "Bloodstained: Ritual of the Night",
+      "serie": "Bloodstained",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2019",
+      "mes": "Junio",
+      "fechaOrden": "2019-06-18",
+      "fechaFormateada": "18/06/2019",
+      "plataformas": "Steam, PlayStation 4, and Xbox One",
+      "desarrollador": "ArtPlay",
+      "distribuidor": "505 Games",
+      "imagen": "bloodstained-ritual-of-the-night.jpg"
     }
   ],
   "tba": [
