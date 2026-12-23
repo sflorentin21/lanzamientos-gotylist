@@ -3999,6 +3999,20 @@
       "desarrollador": "Square One Games, Black Isle Studios",
       "distribuidor": "Snowblind Studios",
       "imagen": "baldurs-gate-dark.alliance-re.avif"
+    },
+    {
+      "titulo": "Baldur's Gate: Dark Alliance II",
+      "serie": "Baldur's Gate",
+      "tipo": "RR",
+      "juegoBase": "Baldur's Gate: Dark Alliance II",
+      "anio": "2022",
+      "mes": "Julio",
+      "fechaOrden": "2022-07-20",
+      "fechaFormateada": "20/07/2022",
+      "plataformas": "Steam",
+      "desarrollador": "Square One Games, Black Isle Studios",
+      "distribuidor": "Interplay Entertainment",
+      "imagen": "baldurs-gate-dark.alliance-2-re.avif"
     }
   ],
   "tba": [
