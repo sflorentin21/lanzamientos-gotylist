@@ -4633,6 +4633,18 @@
       "desarrollador": "Kojima Productions",
       "distribuidor": "Xbox Game Studios",
       "imagen": "od.jpeg"
+    },
+    {
+      "titulo": "Hollow Knight: Silksong - Steelslayer",
+      "serie": "Hollow Knight",
+      "tipo": "DLC",
+      "juegoBase": "Hollow Knight: Silksong",
+      "anio": "2027",
+      "fechaFormateada": "Por Anunciar",
+      "plataformas": "Steam",
+      "desarrollador": "Team Cherry",
+      "distribuidor": "Team Cherry",
+      "imagen": "default.jpg"
     }
   ],
   "goty": [
