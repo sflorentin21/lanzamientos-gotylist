@@ -4834,7 +4834,11 @@
     },
     {
       "anio": "2023",
-      "titulo": "Baldurs Gate 3",
+      "titulo": "Baldur's Gate 3",
+      "serie": "Baldur's Gate",
+      "tipo": "G",
+      "juegoBase": "",
+      "plataformas": "Steam",
       "desarrollador": "Larian Studios",
       "distribuidor": "Larian Studios",
       "imagen": "BALDURS GATE III.avif"
