@@ -3985,6 +3985,20 @@
       "desarrollador": "ArtPlay",
       "distribuidor": "505 Games",
       "imagen": "bloodstained-ritual-of-the-night.jpg"
+    },
+    {
+      "titulo": "Baldur's Gate: Dark Alliance",
+      "serie": "Baldur's Gate",
+      "tipo": "RR",
+      "juegoBase": "Baldur's Gate: Dark Alliance",
+      "anio": "2021",
+      "mes": "Diciembre",
+      "fechaOrden": "2021-12-17",
+      "fechaFormateada": "17/12/2021",
+      "plataformas": "Steam",
+      "desarrollador": "Square One Games, Black Isle Studios",
+      "distribuidor": "Snowblind Studios",
+      "imagen": "baldurs-gate-dark.alliance-re.avif"
     }
   ],
   "tba": [
