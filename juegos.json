@@ -4893,6 +4893,14 @@
       "fechaOrden": "2027-04-22",
       "fechaFormateada": "22/04/2027",
       "imagen": "pax-east.png"
+    },
+    {
+      "titulo": "Gamescom",
+      "anio": "2027",
+      "mes": "Agosto",
+      "fechaOrden": "2027-08-23",
+      "fechaFormateada": "23/08/2027",
+      "imagen": "default.jpg"
     }
   ]
 }
