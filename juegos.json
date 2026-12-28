@@ -4083,6 +4083,20 @@
       "desarrollador": "Square Enix, Virtuos",
       "distribuidor": "Square Enix",
       "imagen": "final-fantasy-xii-the-zodiac-age.avif"
+    },
+    {
+      "titulo": "Final Fantasy VII Rebirth",
+      "serie": "Final Fantasy",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2025",
+      "mes": "Enero",
+      "fechaOrden": "2025-01-23",
+      "fechaFormateada": "23/01/2025",
+      "plataformas": "Steam",
+      "desarrollador": "Square Enix",
+      "distribuidor": "Square Enix",
+      "imagen": "final-fantasy-vii-rebirth.jpeg"
     }
   ],
   "tba": [
