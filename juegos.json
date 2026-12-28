@@ -4363,6 +4363,20 @@
       "desarrollador": "Capcom",
       "distribuidor": "Capcom",
       "imagen": "monster-hunter-rise.avif"
+    },
+    {
+      "titulo": "Monster Hunter Rise: Sunbreak",
+      "serie": "Monster Hunter",
+      "tipo": "DLC",
+      "juegoBase": "Monster Hunter Rise",
+      "anio": "2022",
+      "mes": "Enero",
+      "fechaOrden": "2022-01-30",
+      "fechaFormateada": "30/01/2022",
+      "plataformas": "Steam, Nintendo Switch",
+      "desarrollador": "Capcom",
+      "distribuidor": "Capcom",
+      "imagen": "monster-hunter-rise-sunbreak.avif"
     }
   ],
   "tba": [
