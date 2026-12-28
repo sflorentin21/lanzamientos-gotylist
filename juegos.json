@@ -5200,6 +5200,10 @@
     {
       "anio": "2017",
       "titulo": "The Legend of Zelda - Breath of The Wild",
+      "serie": "The Legend of Zelda",
+      "tipo": "G",
+      "juegoBase": "",
+      "plataformas": "Nintendo Switch",
       "desarrollador": "Nintendo",
       "distribuidor": "Nintendo ",
       "imagen": "zelda botw res.jpg"
