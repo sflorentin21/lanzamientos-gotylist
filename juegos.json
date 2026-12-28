@@ -4321,6 +4321,20 @@
       "desarrollador": "Capcom",
       "distribuidor": "Capcom",
       "imagen": "monster-hunter-wilds.avif"
+    },
+    {
+      "titulo": "Monster Hunter: World",
+      "serie": "Monster Hunter",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2018",
+      "mes": "Agosto",
+      "fechaOrden": "2018-08-09",
+      "fechaFormateada": "09/08/2018",
+      "plataformas": "Steam",
+      "desarrollador": "Capcom",
+      "distribuidor": "Capcom",
+      "imagen": "monster-hunter-world.avif"
     }
   ],
   "tba": [
