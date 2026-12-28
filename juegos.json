@@ -4237,6 +4237,20 @@
       "desarrollador": "KAIKO, Vigil Games",
       "distribuidor": "THQ Nordic",
       "imagen": "darkisders-warmastered-edition.avif"
+    },
+    {
+      "titulo": "Darksiders II: Deathinitive Edition",
+      "serie": "Darksiders",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2015",
+      "mes": "Octubre",
+      "fechaOrden": "2015-10-27",
+      "fechaFormateada": "27/10/2015",
+      "plataformas": "Steam",
+      "desarrollador": "Gunfire Games, Vigil Games",
+      "distribuidor": "THQ Nordic",
+      "imagen": "darksiders-ii-deathinitive-edition.jpg"
     }
   ],
   "tba": [
