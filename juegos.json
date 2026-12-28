@@ -4433,6 +4433,20 @@
       "desarrollador": "Grezzo, Nintendo EPD",
       "distribuidor": "Nintendo",
       "imagen": "the-legend-of-zelda-links-awakening.avif"
+    },
+    {
+      "titulo": "The Legend of Zelda - Breath of The Wild",
+      "serie": "The Legend of Zelda",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2017",
+      "mes": "Marzo",
+      "fechaOrden": "2017-03-03",
+      "fechaFormateada": "03/03/2017",
+      "plataformas": "Nintendo Switch",
+      "desarrollador": "Nintendo EPD",
+      "distribuidor": "Nintendo",
+      "imagen": "the-legend-of-zelda-breath-of-the-wild.avif"
     }
   ],
   "tba": [
