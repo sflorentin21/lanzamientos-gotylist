@@ -4241,8 +4241,8 @@
     {
       "titulo": "Darksiders II: Deathinitive Edition",
       "serie": "Darksiders",
-      "tipo": "G",
-      "juegoBase": "",
+      "tipo": "RR",
+      "juegoBase": "Darksiders II",
       "anio": "2015",
       "mes": "Octubre",
       "fechaOrden": "2015-10-27",
