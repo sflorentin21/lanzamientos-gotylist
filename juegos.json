@@ -4265,6 +4265,20 @@
       "desarrollador": "Gunfire Games",
       "distribuidor": "THQ Nordic",
       "imagen": "darksiders-iii.avif"
+    },
+    {
+      "titulo": "Darksiders Genesis",
+      "serie": "Darksiders",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2019",
+      "mes": "Diciembre",
+      "fechaOrden": "2019-12-05",
+      "fechaFormateada": "05/12/2019",
+      "plataformas": "Steam",
+      "desarrollador": "Airship Syndicate",
+      "distribuidor": "THQ Nordic",
+      "imagen": "darksiders-genesis.jpg"
     }
   ],
   "tba": [
