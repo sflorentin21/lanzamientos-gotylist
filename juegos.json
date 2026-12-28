@@ -4391,6 +4391,20 @@
       "desarrollador": "Capcom, Marvelous",
       "distribuidor": "Capcom",
       "imagen": "monster-hunter-stories.avif"
+    },
+    {
+      "titulo": "The Legend of Zelda: Skyward Sword HD",
+      "serie": "The Legend of Zelda",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2021",
+      "mes": "Julio",
+      "fechaOrden": "2021-07-16",
+      "fechaFormateada": "16/07/2021",
+      "plataformas": "Nintendo Switch",
+      "desarrollador": "Tantalus Media",
+      "distribuidor": "Nintendo",
+      "imagen": "the-legend-of-zelda-skyward-sword-hd.avif"
     }
   ],
   "tba": [
