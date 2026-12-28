@@ -4293,6 +4293,20 @@
       "desarrollador": "Airship Syndicate",
       "distribuidor": "THQ Nordic",
       "imagen": "battlechasers-nightwar.avif"
+    },
+    {
+      "titulo": "Metroid Prime Remastered",
+      "serie": "Metroid",
+      "tipo": "RR",
+      "juegoBase": "Metroid Prime",
+      "anio": "2023",
+      "mes": "Febrero",
+      "fechaOrden": "2023-02-08",
+      "fechaFormateada": "08/02/2023",
+      "plataformas": "Nintendo Switch",
+      "desarrollador": "Retro Studios",
+      "distribuidor": "Nintendo",
+      "imagen": "metroid-prime-remastered.jpg"
     }
   ],
   "tba": [
