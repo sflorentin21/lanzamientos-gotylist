@@ -4069,6 +4069,20 @@
       "desarrollador": "Arc System Works",
       "distribuidor": "Arc System Works, Aksys Games, PQube",
       "imagen": "blazblue-central-fiction.avif"
+    },
+    {
+      "titulo": "Final Fantasy XII: The Zodiac Age",
+      "serie": "Final Fantasy",
+      "tipo": "RR",
+      "juegoBase": "Final Fantasy XII",
+      "anio": "2018",
+      "mes": "Febrero",
+      "fechaOrden": "2018-02-01",
+      "fechaFormateada": "01/02/2018",
+      "plataformas": "Steam",
+      "desarrollador": "Square Enix, Virtuos",
+      "distribuidor": "Square Enix",
+      "imagen": "final-fantasy-xii-the-zodiac-age.avif"
     }
   ],
   "tba": [
