@@ -4377,6 +4377,20 @@
       "desarrollador": "Capcom",
       "distribuidor": "Capcom",
       "imagen": "monster-hunter-rise-sunbreak.avif"
+    },
+    {
+      "titulo": "Monster Hunter Stories",
+      "serie": "Monster Hunter",
+      "tipo": "RR",
+      "juegoBase": "Monster Hunter Stories",
+      "anio": "2024",
+      "mes": "Junio",
+      "fechaOrden": "2024-06-14",
+      "fechaFormateada": "14/06/2024",
+      "plataformas": "Steam",
+      "desarrollador": "Capcom, Marvelous",
+      "distribuidor": "Capcom",
+      "imagen": "monster-hunter-stories.avif"
     }
   ],
   "tba": [
