@@ -4395,8 +4395,8 @@
     {
       "titulo": "The Legend of Zelda: Skyward Sword HD",
       "serie": "The Legend of Zelda",
-      "tipo": "G",
-      "juegoBase": "",
+      "tipo": "RR",
+      "juegoBase": "The Legend of Zelda: Skyward Sword",
       "anio": "2021",
       "mes": "Julio",
       "fechaOrden": "2021-07-16",
