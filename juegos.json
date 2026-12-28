@@ -4251,6 +4251,20 @@
       "desarrollador": "Gunfire Games, Vigil Games",
       "distribuidor": "THQ Nordic",
       "imagen": "darksiders-ii-deathinitive-edition.jpg"
+    },
+    {
+      "titulo": "Darksiders III",
+      "serie": "Darksiders",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2018",
+      "mes": "Noviembre",
+      "fechaOrden": "2018-11-27",
+      "fechaFormateada": "27/11/2018",
+      "plataformas": "Steam",
+      "desarrollador": "Gunfire Games",
+      "distribuidor": "THQ Nordic",
+      "imagen": "darksiders-iii.avif"
     }
   ],
   "tba": [
