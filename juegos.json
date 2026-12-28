@@ -4181,6 +4181,20 @@
       "desarrollador": "Square Enix, tri-Ace, Virtuos",
       "distribuidor": "Square Enix",
       "imagen": "final-fantasy-xiii-2.jpg"
+    },
+    {
+      "titulo": "Lightning Returns: Final Fantasy XIII",
+      "serie": "Final Fantasy",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2015",
+      "mes": "Diciembre",
+      "fechaOrden": "2015-12-10",
+      "fechaFormateada": "10/12/2015",
+      "plataformas": "Steam",
+      "desarrollador": "Square Enix, tri-Ace",
+      "distribuidor": "Square Enix",
+      "imagen": "final-fantasy-xiii-lightning-returns.jpg"
     }
   ],
   "tba": [
