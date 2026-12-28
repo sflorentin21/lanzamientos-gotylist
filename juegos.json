@@ -5189,6 +5189,10 @@
     {
       "anio": "2016",
       "titulo": "Overwatch",
+      "serie": "Overwatch",
+      "tipo": "G",
+      "juegoBase": "",
+      "plataformas": "Windows, PlayStation 4, Xbox One",
       "desarrollador": "Blizzard Entertainment",
       "distribuidor": "Blizzard Entertainment",
       "imagen": "overwatch.jpg"
