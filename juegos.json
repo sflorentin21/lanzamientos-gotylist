@@ -4307,6 +4307,20 @@
       "desarrollador": "Retro Studios",
       "distribuidor": "Nintendo",
       "imagen": "metroid-prime-remastered.jpg"
+    },
+    {
+      "titulo": "Monster Hunter Wilds",
+      "serie": "Monster Hunter",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2025",
+      "mes": "Febrero",
+      "fechaOrden": "2025-02-28",
+      "fechaFormateada": "28/02/2025",
+      "plataformas": "Steam",
+      "desarrollador": "Capcom",
+      "distribuidor": "Capcom",
+      "imagen": "monster-hunter-wilds.avif"
     }
   ],
   "tba": [
