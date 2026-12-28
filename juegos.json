@@ -4013,6 +4013,20 @@
       "desarrollador": "Square One Games, Black Isle Studios",
       "distribuidor": "Interplay Entertainment",
       "imagen": "baldurs-gate-dark.alliance-2-re.avif"
+    },
+    {
+      "titulo": "Path of Exile",
+      "serie": "Path of Exile",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "0023",
+      "mes": "Octubre",
+      "fechaOrden": "0023-10-23",
+      "fechaFormateada": "23/10/0023",
+      "plataformas": "Steam",
+      "desarrollador": "Grinding Gear Games",
+      "distribuidor": "Grinding Gear Games",
+      "imagen": "path-of-exile.jpg"
     }
   ],
   "tba": [
