@@ -4223,6 +4223,20 @@
       "desarrollador": "Square Enix, Dotemu, Access Games",
       "distribuidor": "Square Enix",
       "imagen": "final-fantasy-viii-remastered.jpg"
+    },
+    {
+      "titulo": "Darksiders: Warmastered Edition",
+      "serie": "Darksiders",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2016",
+      "mes": "Noviembre",
+      "fechaOrden": "2016-11-22",
+      "fechaFormateada": "22/11/2016",
+      "plataformas": "Steam",
+      "desarrollador": "KAIKO, Vigil Games",
+      "distribuidor": "THQ Nordic",
+      "imagen": "darkisders-warmastered-edition.avif"
     }
   ],
   "tba": [
