@@ -5222,6 +5222,10 @@
     {
       "anio": "2019",
       "titulo": "Sekiro - Shadows Die Twice",
+      "serie": "Sekiro",
+      "tipo": "G",
+      "juegoBase": "",
+      "plataformas": "PlayStation 4, Xbox One, Windows",
       "desarrollador": "FromSoftware",
       "distribuidor": "Activision",
       "imagen": "sekiro.jpg"
