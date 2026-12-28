@@ -4055,6 +4055,20 @@
       "desarrollador": "Arc System Works",
       "distribuidor": "Bandai Namco Entertainment",
       "imagen": "dragon-ball-fighterz.jpg"
+    },
+    {
+      "titulo": "BlazBlue: Central Fiction",
+      "serie": "BlazBlue",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2015",
+      "mes": "Noviembre",
+      "fechaOrden": "2015-11-19",
+      "fechaFormateada": "19/11/2015",
+      "plataformas": "Steam",
+      "desarrollador": "Arc System Works",
+      "distribuidor": "Arc System Works, Aksys Games, PQube",
+      "imagen": "blazblue-central-fiction.avif"
     }
   ],
   "tba": [
