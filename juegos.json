@@ -4279,6 +4279,20 @@
       "desarrollador": "Airship Syndicate",
       "distribuidor": "THQ Nordic",
       "imagen": "darksiders-genesis.jpg"
+    },
+    {
+      "titulo": "Battle Chasers: Nightwar",
+      "serie": "Battle Chasers",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2017",
+      "mes": "Octubre",
+      "fechaOrden": "2017-10-03",
+      "fechaFormateada": "03/10/2017",
+      "plataformas": "Steam",
+      "desarrollador": "Airship Syndicate",
+      "distribuidor": "THQ Nordic",
+      "imagen": "battlechasers-nightwar.avif"
     }
   ],
   "tba": [
