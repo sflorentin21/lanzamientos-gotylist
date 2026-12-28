@@ -5090,6 +5090,10 @@
     {
       "anio": "2007",
       "titulo": "Bioshock",
+      "serie": "Bioshock",
+      "tipo": "G",
+      "juegoBase": "",
+      "plataformas": "Xbox 360, PC",
       "desarrollador": "2K Boston, 2K Australia",
       "distribuidor": "2K Games",
       "imagen": "bioshock-1.jpg"
@@ -5136,6 +5140,10 @@
     {
       "anio": "2008",
       "titulo": "Grand Theft Auto IV",
+      "serie": "Grand Theft Auto",
+      "tipo": "G",
+      "juegoBase": "",
+      "plataformas": "PlayStation 3, Xbox 360",
       "desarrollador": "Rockstar Games",
       "distribuidor": "Rockstar Games",
       "imagen": "gta IV.jpg"
