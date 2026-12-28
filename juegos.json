@@ -4097,6 +4097,20 @@
       "desarrollador": "Square Enix",
       "distribuidor": "Square Enix",
       "imagen": "final-fantasy-vii-rebirth.jpeg"
+    },
+    {
+      "titulo": "Final Fantasy XVI",
+      "serie": "Final Fantasy",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2024",
+      "mes": "Noviembre",
+      "fechaOrden": "2024-11-17",
+      "fechaFormateada": "17/11/2024",
+      "plataformas": "Steam",
+      "desarrollador": "Square Enix",
+      "distribuidor": "Square Enix",
+      "imagen": "final-fantasy-xvi.jpg"
     }
   ],
   "tba": [
