@@ -4167,6 +4167,20 @@
       "desarrollador": "Square Enix",
       "distribuidor": "Square Enix",
       "imagen": "final-fantasy-xiii.jpg"
+    },
+    {
+      "titulo": "Final Fantasy XIII-2",
+      "serie": "Final Fantasy",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2014",
+      "mes": "Diciembre",
+      "fechaOrden": "2014-12-11",
+      "fechaFormateada": "11/12/2014",
+      "plataformas": "Steam",
+      "desarrollador": "Square Enix, tri-Ace, Virtuos",
+      "distribuidor": "Square Enix",
+      "imagen": "final-fantasy-xiii-2.jpg"
     }
   ],
   "tba": [
