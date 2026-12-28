@@ -4153,6 +4153,20 @@
       "desarrollador": "Square Enix",
       "distribuidor": "Square Enix",
       "imagen": "final-fantasy-xv.jpeg"
+    },
+    {
+      "titulo": "Final Fantasy XIII",
+      "serie": "Final Fantasy",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2014",
+      "mes": "Octubre",
+      "fechaOrden": "2014-10-09",
+      "fechaFormateada": "09/10/2014",
+      "plataformas": "Steam",
+      "desarrollador": "Square Enix",
+      "distribuidor": "Square Enix",
+      "imagen": "final-fantasy-xiii.jpg"
     }
   ],
   "tba": [
