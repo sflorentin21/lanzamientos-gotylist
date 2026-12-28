@@ -4209,6 +4209,20 @@
       "desarrollador": "Square Enix, Arstech Guild",
       "distribuidor": "Square Enix",
       "imagen": "final-fantasy-ix.avif"
+    },
+    {
+      "titulo": "Final Fantasy VIII Remastered",
+      "serie": "Final Fantasy",
+      "tipo": "RR",
+      "juegoBase": "Final Fantasy VIII",
+      "anio": "2019",
+      "mes": "Noviembre",
+      "fechaOrden": "2019-11-03",
+      "fechaFormateada": "03/11/2019",
+      "plataformas": "Steam",
+      "desarrollador": "Square Enix, Dotemu, Access Games",
+      "distribuidor": "Square Enix",
+      "imagen": "final-fantasy-viii-remastered.jpg"
     }
   ],
   "tba": [
