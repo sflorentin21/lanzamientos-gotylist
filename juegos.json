@@ -4027,6 +4027,20 @@
       "desarrollador": "Grinding Gear Games",
       "distribuidor": "Grinding Gear Games",
       "imagen": "path-of-exile.jpg"
+    },
+    {
+      "titulo": "Guilty Gear Strive",
+      "serie": "Guilty Gear",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2021",
+      "mes": "Junio",
+      "fechaOrden": "2021-06-11",
+      "fechaFormateada": "11/06/2021",
+      "plataformas": "Steam",
+      "desarrollador": "Arc System Works",
+      "distribuidor": "Arc System Works",
+      "imagen": "guilty-gear-strive.avif"
     }
   ],
   "tba": [
@@ -4687,18 +4701,6 @@
       "desarrollador": "Team Cherry",
       "distribuidor": "Team Cherry",
       "imagen": "default.jpg"
-    },
-    {
-      "titulo": "Guilty Gear Strive",
-      "serie": "Guilty Gear",
-      "tipo": "G",
-      "juegoBase": "",
-      "anio": "TBA",
-      "fechaFormateada": "Por Anunciar",
-      "plataformas": "Steam",
-      "desarrollador": "Arc System Works",
-      "distribuidor": "Arc System Works",
-      "imagen": "guilty-gear-strive.avif"
     }
   ],
   "goty": [
