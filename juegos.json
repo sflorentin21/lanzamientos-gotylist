@@ -4227,8 +4227,8 @@
     {
       "titulo": "Darksiders: Warmastered Edition",
       "serie": "Darksiders",
-      "tipo": "G",
-      "juegoBase": "",
+      "tipo": "RR",
+      "juegoBase": "Darksiders",
       "anio": "2016",
       "mes": "Noviembre",
       "fechaOrden": "2016-11-22",
