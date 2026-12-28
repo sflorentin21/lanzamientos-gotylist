@@ -4139,6 +4139,20 @@
       "desarrollador": "Square Enix, Tose Software",
       "distribuidor": "Square Enix",
       "imagen": "crisis-core-final-fantasy-vii-reunion.avif"
+    },
+    {
+      "titulo": "Final Fantasy XV",
+      "serie": "Final Fantasy",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2016",
+      "mes": "Noviembre",
+      "fechaOrden": "2016-11-29",
+      "fechaFormateada": "29/11/2016",
+      "plataformas": "Steam",
+      "desarrollador": "Square Enix",
+      "distribuidor": "Square Enix",
+      "imagen": "final-fantasy-xv.jpeg"
     }
   ],
   "tba": [
