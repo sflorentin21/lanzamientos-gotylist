@@ -4405,6 +4405,20 @@
       "desarrollador": "Tantalus Media",
       "distribuidor": "Nintendo",
       "imagen": "the-legend-of-zelda-skyward-sword-hd.avif"
+    },
+    {
+      "titulo": "The Legend of Zelda: Echoes of Wisdom",
+      "serie": "The Legend of Zelda",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2024",
+      "mes": "Noviembre",
+      "fechaOrden": "2024-11-26",
+      "fechaFormateada": "26/11/2024",
+      "plataformas": "Nintendo Switch",
+      "desarrollador": "Nintendo EPD, Grezzo",
+      "distribuidor": "Nintendo",
+      "imagen": "the-legend-of-zelda-echoes-of-wisdom.avif"
     }
   ],
   "tba": [
