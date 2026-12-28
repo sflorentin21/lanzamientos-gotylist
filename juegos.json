@@ -5167,6 +5167,10 @@
     {
       "anio": "2014",
       "titulo": "Dragon Age - Inquisition",
+      "serie": "Dragon Age",
+      "tipo": "G",
+      "juegoBase": "",
+      "plataformas": "PlayStation 3, PlayStation 4, Xbox 360, Xbox One",
       "desarrollador": "Bioware",
       "distribuidor": "Electronic Arts",
       "imagen": "DRAGON AGE INQUISITION.avif"
