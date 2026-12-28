@@ -5057,6 +5057,10 @@
     {
       "anio": "2004",
       "titulo": "Grand Theft Auto: San Andreas",
+      "serie": "Grand Theft Auto",
+      "tipo": "G",
+      "juegoBase": "",
+      "plataformas": "PlayStation 2",
       "desarrollador": "Rockstar North",
       "distribuidor": "Rockstar Games",
       "imagen": "gta san andreas.jpg"
