@@ -4125,6 +4125,20 @@
       "desarrollador": "Square Enix, Virtuos",
       "distribuidor": "Square Enix",
       "imagen": "final-fantasy-x-x2-hd-reamaster.avif"
+    },
+    {
+      "titulo": "Crisis Core – Final Fantasy VII – Reunion",
+      "serie": "Final Fantasy",
+      "tipo": "RR",
+      "juegoBase": "Crisis Core: Final Fantasy VII",
+      "anio": "2022",
+      "mes": "Diciembre",
+      "fechaOrden": "2022-12-13",
+      "fechaFormateada": "13/12/2022",
+      "plataformas": "Steam",
+      "desarrollador": "Square Enix, Tose",
+      "distribuidor": "Square Enix",
+      "imagen": "default.jpg"
     }
   ],
   "tba": [
