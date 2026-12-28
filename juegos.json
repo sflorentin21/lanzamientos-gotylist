@@ -5134,6 +5134,10 @@
     {
       "anio": "2012",
       "titulo": "The Walking Dead",
+      "serie": "The Walking Dead",
+      "tipo": "G",
+      "juegoBase": "",
+      "plataformas": "Windows",
       "desarrollador": "Telltale Games",
       "distribuidor": "Telltale Games, Skybound Games",
       "imagen": "twd telltale.avif"
