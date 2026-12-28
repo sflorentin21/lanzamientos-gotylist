@@ -4335,6 +4335,20 @@
       "desarrollador": "Capcom",
       "distribuidor": "Capcom",
       "imagen": "monster-hunter-world.avif"
+    },
+    {
+      "titulo": "Monster Hunter World: Iceborne",
+      "serie": "Monster Hunter",
+      "tipo": "DLC",
+      "juegoBase": "Monster Hunter World",
+      "anio": "2020",
+      "mes": "Enero",
+      "fechaOrden": "2020-01-09",
+      "fechaFormateada": "09/01/2020",
+      "plataformas": "Steam",
+      "desarrollador": "Capcom",
+      "distribuidor": "Capcom",
+      "imagen": "monster-hunter-world-iceborne.jpg"
     }
   ],
   "tba": [
