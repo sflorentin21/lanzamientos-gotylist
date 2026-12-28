@@ -4349,6 +4349,20 @@
       "desarrollador": "Capcom",
       "distribuidor": "Capcom",
       "imagen": "monster-hunter-world-iceborne.jpg"
+    },
+    {
+      "titulo": "Monster Hunter Rise",
+      "serie": "Monster Hunter",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2022",
+      "mes": "Enero",
+      "fechaOrden": "2022-01-12",
+      "fechaFormateada": "12/01/2022",
+      "plataformas": "Steam",
+      "desarrollador": "Capcom",
+      "distribuidor": "Capcom",
+      "imagen": "monster-hunter-rise.avif"
     }
   ],
   "tba": [
