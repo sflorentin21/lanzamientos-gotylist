@@ -4111,6 +4111,20 @@
       "desarrollador": "Square Enix",
       "distribuidor": "Square Enix",
       "imagen": "final-fantasy-xvi.jpg"
+    },
+    {
+      "titulo": "Final Fantasy X/X-2 HD Remaster",
+      "serie": "Final Fantasy",
+      "tipo": "RR",
+      "juegoBase": "Final Fantasy X/X-2",
+      "anio": "2016",
+      "mes": "Mayo",
+      "fechaOrden": "2016-05-12",
+      "fechaFormateada": "12/05/2016",
+      "plataformas": "Steam",
+      "desarrollador": "Square Enix, Virtuos",
+      "distribuidor": "Square Enix",
+      "imagen": "final-fantasy-x-x2-hd-reamaster.avif"
     }
   ],
   "tba": [
