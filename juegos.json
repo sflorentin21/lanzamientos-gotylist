@@ -4783,6 +4783,20 @@
       "desarrollador": "Shift Up",
       "distribuidor": "Sony Interactive Entertainment",
       "imagen": "stellar-blade.avif"
+    },
+    {
+      "titulo": "Titanfall 2",
+      "serie": "Titanfall",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2016",
+      "mes": "Octubre",
+      "fechaOrden": "2016-10-28",
+      "fechaFormateada": "28/10/2016",
+      "plataformas": "Steam, PlayStation 4, Xbox One",
+      "desarrollador": "Respawn Entertainment",
+      "distribuidor": "Electronic Arts",
+      "imagen": "titanfall-2.avif"
     }
   ],
   "tba": [
