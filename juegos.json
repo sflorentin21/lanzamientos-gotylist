@@ -4797,6 +4797,20 @@
       "desarrollador": "Respawn Entertainment",
       "distribuidor": "Electronic Arts",
       "imagen": "titanfall-2.avif"
+    },
+    {
+      "titulo": "Star Wars Jedi: Fallen Order",
+      "serie": "Star Wars",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2019",
+      "mes": "Noviembre",
+      "fechaOrden": "2019-11-15",
+      "fechaFormateada": "15/11/2019",
+      "plataformas": "Steam, PlayStation 4, Xbox One",
+      "desarrollador": "Respawn Entertainment",
+      "distribuidor": "Electronic Arts",
+      "imagen": "jedi-fallen-order.jpg"
     }
   ],
   "tba": [
