@@ -4601,6 +4601,20 @@
       "desarrollador": "Japan Studio",
       "distribuidor": "Sony Interactive Entertainment",
       "imagen": "gravity-rush-2.jpg"
+    },
+    {
+      "titulo": "Lords of the Fallen",
+      "serie": "Lords of the Fallen",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2023",
+      "mes": "Octubre",
+      "fechaOrden": "2023-10-13",
+      "fechaFormateada": "13/10/2023",
+      "plataformas": "Steam, PlayStation 5",
+      "desarrollador": "Hexworks",
+      "distribuidor": "CI Games",
+      "imagen": "lords-of-the-fallen.avif"
     }
   ],
   "tba": [
