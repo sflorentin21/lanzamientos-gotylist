@@ -5472,6 +5472,17 @@
       "desarrollador": "Rockstar Games",
       "distribuidor": "Rockstar Games",
       "imagen": "grand-theft-auto-vi-wo-logo-(2).avif"
+    },
+    {
+      "anio": "2027",
+      "titulo": "Stranger Than Heaven",
+      "serie": "Stranger Than Heaven",
+      "tipo": "G",
+      "juegoBase": "",
+      "plataformas": "Steam",
+      "desarrollador": "Ryu Ga Gotoku Studio",
+      "distribuidor": "Sega",
+      "imagen": "stranger than heaven.jpg"
     }
   ],
   "eventos": [
@@ -5515,5 +5526,6 @@
       "fechaFormateada": "16/09/2027",
       "imagen": "default.jpg"
     }
-  ]
+  ],
+  "precarga": []
 }
