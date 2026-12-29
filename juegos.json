@@ -4685,6 +4685,20 @@
       "desarrollador": "Owlcat Games",
       "distribuidor": "Deep Silver",
       "imagen": "pathfinder-kingmaker-definitve-edition.avif"
+    },
+    {
+      "titulo": "Pathfinder: Wrath of the Righteous",
+      "serie": "Pathfinder",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2021",
+      "mes": "Septiembre",
+      "fechaOrden": "2021-09-02",
+      "fechaFormateada": "02/09/2021",
+      "plataformas": "Steam",
+      "desarrollador": "Owlcat Games",
+      "distribuidor": "META Publishing, Owlcat Games",
+      "imagen": "pathfinder-wrath-of-the-righteous.avif"
     }
   ],
   "tba": [
