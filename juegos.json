@@ -4615,6 +4615,20 @@
       "desarrollador": "Hexworks",
       "distribuidor": "CI Games",
       "imagen": "lords-of-the-fallen.avif"
+    },
+    {
+      "titulo": "Lords of the Fallen",
+      "serie": "Lords of the Fallen",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2014",
+      "mes": "Octubre",
+      "fechaOrden": "2014-10-28",
+      "fechaFormateada": "28/10/2014",
+      "plataformas": "Steam",
+      "desarrollador": "Deck13",
+      "distribuidor": "CI Games",
+      "imagen": "lords-of-the-fallen-original.jfif"
     }
   ],
   "tba": [
