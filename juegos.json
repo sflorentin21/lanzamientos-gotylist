@@ -4461,6 +4461,20 @@
       "desarrollador": "Second Dinner",
       "distribuidor": "Skystone Games",
       "imagen": "marvel-snap.jpg"
+    },
+    {
+      "titulo": "Marvel's Guardians of the Galaxy",
+      "serie": "MARVEL",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2021",
+      "mes": "Octubre",
+      "fechaOrden": "2021-10-26",
+      "fechaFormateada": "26/10/2021",
+      "plataformas": "Steam",
+      "desarrollador": "Eidos-Montréal",
+      "distribuidor": "Square Enix",
+      "imagen": "marvel-guardians-of-the-galaxy.jpg"
     }
   ],
   "tba": [
