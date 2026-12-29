@@ -4699,6 +4699,20 @@
       "desarrollador": "Owlcat Games",
       "distribuidor": "META Publishing, Owlcat Games",
       "imagen": "pathfinder-wrath-of-the-righteous.avif"
+    },
+    {
+      "titulo": "Warhammer 40,000: Rogue Trader",
+      "serie": "Warhammer",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2023",
+      "mes": "Diciembre",
+      "fechaOrden": "2023-12-07",
+      "fechaFormateada": "07/12/2023",
+      "plataformas": "Steam",
+      "desarrollador": "Owlcat Games",
+      "distribuidor": "Owlcat Games",
+      "imagen": "warhammer-40k-rogue-trader.jpg"
     }
   ],
   "tba": [
