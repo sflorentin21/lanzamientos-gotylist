@@ -4671,6 +4671,20 @@
       "desarrollador": "Evolution Studios",
       "distribuidor": "Sony Computer Entertainment",
       "imagen": "driveclub.jpg"
+    },
+    {
+      "titulo": "Pathfinder: Kingmaker — Definitive Edition",
+      "serie": "Pathfinder",
+      "tipo": "RR",
+      "juegoBase": "Pathfinder: Kingmaker",
+      "anio": "2020",
+      "mes": "Agosto",
+      "fechaOrden": "2020-08-18",
+      "fechaFormateada": "18/08/2020",
+      "plataformas": "PlayStation 4, Xbox One",
+      "desarrollador": "Owlcat Games",
+      "distribuidor": "Deep Silver",
+      "imagen": "pathfinder-kingmaker-definitve-edition.avif"
     }
   ],
   "tba": [
