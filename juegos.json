@@ -4657,6 +4657,20 @@
       "desarrollador": "Ubisoft Montreal",
       "distribuidor": "Ubisoft",
       "imagen": "far-cry-3-blood-dragon.avif"
+    },
+    {
+      "titulo": "Driveclub",
+      "serie": "Driveclub",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2014",
+      "mes": "Octubre",
+      "fechaOrden": "2014-10-07",
+      "fechaFormateada": "07/10/2014",
+      "plataformas": "PlayStation 4",
+      "desarrollador": "Evolution Studios",
+      "distribuidor": "Sony Computer Entertainment",
+      "imagen": "default.jpg"
     }
   ],
   "tba": [
