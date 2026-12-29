@@ -4643,6 +4643,20 @@
       "desarrollador": "Ubisoft Montreal",
       "distribuidor": "Ubisoft",
       "imagen": "far-cry-3-classic-edition.avif"
+    },
+    {
+      "titulo": "Far Cry 3: Blood Dragon",
+      "serie": "Far Cry",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2013",
+      "mes": "Mayo",
+      "fechaOrden": "2013-05-01",
+      "fechaFormateada": "01/05/2013",
+      "plataformas": "Steam",
+      "desarrollador": "Ubisoft Montreal",
+      "distribuidor": "Ubisoft",
+      "imagen": "far-cry-3-blood-dragon.avif"
     }
   ],
   "tba": [
