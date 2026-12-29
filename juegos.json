@@ -4769,6 +4769,20 @@
       "desarrollador": "Gearbox Software",
       "distribuidor": "2K",
       "imagen": "tiny-tina-wonderlands.jpg"
+    },
+    {
+      "titulo": "Stellar Blade",
+      "serie": "Stellar Blade",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2024",
+      "mes": "Abril",
+      "fechaOrden": "2024-04-16",
+      "fechaFormateada": "16/04/2024",
+      "plataformas": "PlayStation 5",
+      "desarrollador": "Shift Up",
+      "distribuidor": "Sony Interactive Entertainment",
+      "imagen": "stellar-blade.avif"
     }
   ],
   "tba": [
