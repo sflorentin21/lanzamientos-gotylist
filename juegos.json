@@ -4573,6 +4573,20 @@
       "desarrollador": "Level-5, QLOC",
       "distribuidor": "Bandai Namco Entertainment",
       "imagen": "ni-no-kuni-wrath-of-the.-white-witch-remastered.avif"
+    },
+    {
+      "titulo": "Ni no Kuni II: Revenant Kingdom",
+      "serie": "Ni no Kuni",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2018",
+      "mes": "Marzo",
+      "fechaOrden": "2018-03-23",
+      "fechaFormateada": "23/03/2018",
+      "plataformas": "Steam",
+      "desarrollador": "Level-5",
+      "distribuidor": "Bandai Namco Entertainment",
+      "imagen": "ni-no-kuni-ii-revenant-kingdom.avif"
     }
   ],
   "tba": [
