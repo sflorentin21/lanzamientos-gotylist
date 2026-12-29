@@ -4629,6 +4629,20 @@
       "desarrollador": "Deck13",
       "distribuidor": "CI Games",
       "imagen": "lords-of-the-fallen-original.jfif"
+    },
+    {
+      "titulo": "Far Cry 3 Classic Edition",
+      "serie": "Far Cry",
+      "tipo": "RR",
+      "juegoBase": "Far Cry 3",
+      "anio": "2018",
+      "mes": "Mayo",
+      "fechaOrden": "2018-05-29",
+      "fechaFormateada": "29/05/2018",
+      "plataformas": "PlayStation 4, Xbox One",
+      "desarrollador": "Ubisoft Montreal",
+      "distribuidor": "Ubisoft",
+      "imagen": "far-cry-3-classic-edition.avif"
     }
   ],
   "tba": [
@@ -5337,18 +5351,6 @@
       "desarrollador": "Team Games From Beyond",
       "distribuidor": "ProbablyMonsters",
       "imagen": "dawnfire.avif"
-    },
-    {
-      "titulo": "Far Cry 3 Classic Edition",
-      "serie": "Far Cry",
-      "tipo": "RR",
-      "juegoBase": "Far Cry 3",
-      "anio": "TBA",
-      "fechaFormateada": "Por Anunciar",
-      "plataformas": "PlayStation 4, Xbox One",
-      "desarrollador": "Ubisoft Montreal",
-      "distribuidor": "Ubisoft",
-      "imagen": "far-cry-3-blood-dragon.avif"
     }
   ],
   "goty": [
