@@ -4545,6 +4545,20 @@
       "desarrollador": "Atlus",
       "distribuidor": "Sega",
       "imagen": "persona-3-portable.png"
+    },
+    {
+      "titulo": "Persona 4 Golden",
+      "serie": "Persona",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2020",
+      "mes": "Junio",
+      "fechaOrden": "2020-06-13",
+      "fechaFormateada": "13/06/2020",
+      "plataformas": "Steam",
+      "desarrollador": "ATLUS",
+      "distribuidor": "SEGA",
+      "imagen": "default.jpg"
     }
   ],
   "tba": [
