@@ -4531,6 +4531,20 @@
       "desarrollador": "Team Ninja",
       "distribuidor": "Nintendo",
       "imagen": "marvel-ultimate-aliance-3.avif"
+    },
+    {
+      "titulo": "Persona 3 Portable",
+      "serie": "Persona",
+      "tipo": "RR",
+      "juegoBase": "Persona 3",
+      "anio": "2023",
+      "mes": "Marzo",
+      "fechaOrden": "2023-03-10",
+      "fechaFormateada": "10/03/2023",
+      "plataformas": "Steam, Nintendo Switch",
+      "desarrollador": "Atlus",
+      "distribuidor": "Sega",
+      "imagen": "persona-3-portable.png"
     }
   ],
   "tba": [
