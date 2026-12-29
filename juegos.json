@@ -5351,6 +5351,18 @@
       "desarrollador": "Team Games From Beyond",
       "distribuidor": "ProbablyMonsters",
       "imagen": "dawnfire.avif"
+    },
+    {
+      "titulo": "Bioshock 1 Remake",
+      "serie": "",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2028",
+      "fechaFormateada": "Por Anunciar",
+      "plataformas": "Steam, PlayStation 5",
+      "desarrollador": "Certain Affinity, Lightkeeper",
+      "distribuidor": "2K",
+      "imagen": "default.jpg"
     }
   ],
   "goty": [
@@ -5652,10 +5664,6 @@
   ],
   "precarga": [
     {
-      "titulo": "Bioshock 1 Remake",
-      "lanzamiento": ""
-    },
-    {
       "titulo": "Project Sanguis",
       "lanzamiento": ""
     },
@@ -5664,7 +5672,7 @@
       "lanzamiento": ""
     },
     {
-      "titulo": "It Takes Another Two prueba",
+      "titulo": "It Takes Another Two",
       "lanzamiento": ""
     },
     {
