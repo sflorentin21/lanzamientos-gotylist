@@ -4755,6 +4755,20 @@
       "desarrollador": "Gearbox Software",
       "distribuidor": "2K",
       "imagen": "borderlands-1.jpg"
+    },
+    {
+      "titulo": "Tiny Tina's Wonderlands",
+      "serie": "Borderlands",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2022",
+      "mes": "Junio",
+      "fechaOrden": "2022-06-23",
+      "fechaFormateada": "23/06/2022",
+      "plataformas": "Steam",
+      "desarrollador": "Gearbox Software",
+      "distribuidor": "2K",
+      "imagen": "tiny-tina-wonderlands.jpg"
     }
   ],
   "tba": [
