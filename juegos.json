@@ -4587,6 +4587,20 @@
       "desarrollador": "Level-5",
       "distribuidor": "Bandai Namco Entertainment",
       "imagen": "ni-no-kuni-ii-revenant-kingdom.avif"
+    },
+    {
+      "titulo": "Gravity Rush 2",
+      "serie": "Gravity Rush",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2017",
+      "mes": "Enero",
+      "fechaOrden": "2017-01-20",
+      "fechaFormateada": "20/01/2017",
+      "plataformas": "PlayStation 4",
+      "desarrollador": "Japan Studio",
+      "distribuidor": "Sony Interactive Entertainment",
+      "imagen": "gravity-rush-2.jpg"
     }
   ],
   "tba": [
