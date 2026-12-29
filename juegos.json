@@ -5313,6 +5313,18 @@
       "desarrollador": "Lightkeeper",
       "distribuidor": "2K",
       "imagen": "default.jpg"
+    },
+    {
+      "titulo": "Crossfire",
+      "serie": "Crossfire",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2027",
+      "fechaFormateada": "Por Anunciar",
+      "plataformas": "Steam, PlayStation 5",
+      "desarrollador": "That's No Moon",
+      "distribuidor": "Smilegate, Team K1",
+      "imagen": "crossfire.avif"
     }
   ],
   "goty": [
@@ -5639,10 +5651,6 @@
     },
     {
       "titulo": "Sundown",
-      "lanzamiento": ""
-    },
-    {
-      "titulo": "Crossfire",
       "lanzamiento": ""
     },
     {
