@@ -4713,6 +4713,20 @@
       "desarrollador": "Owlcat Games",
       "distribuidor": "Owlcat Games",
       "imagen": "warhammer-40k-rogue-trader.jpg"
+    },
+    {
+      "titulo": "Borderlands 3",
+      "serie": "Borderlands",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2019",
+      "mes": "Septiembre",
+      "fechaOrden": "2019-09-13",
+      "fechaFormateada": "13/09/2019",
+      "plataformas": "Steam, PlayStation 4, Xbox One",
+      "desarrollador": "Gearbox Software",
+      "distribuidor": "2K",
+      "imagen": "borderlands-3.avif"
     }
   ],
   "tba": [
