@@ -4489,6 +4489,20 @@
       "desarrollador": "Firaxis Games",
       "distribuidor": "2K",
       "imagen": "marvel-midnight-suns.jpg"
+    },
+    {
+      "titulo": "Marvel's Avengers",
+      "serie": "MARVEL",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2020",
+      "mes": "Noviembre",
+      "fechaOrden": "2020-11-04",
+      "fechaFormateada": "04/11/2020",
+      "plataformas": "Steam",
+      "desarrollador": "Crystal Dynamics, Eidos-Montréal",
+      "distribuidor": "Square Enix",
+      "imagen": "marvels-avengers.jpg"
     }
   ],
   "tba": [
