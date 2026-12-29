@@ -4811,6 +4811,20 @@
       "desarrollador": "Respawn Entertainment",
       "distribuidor": "Electronic Arts",
       "imagen": "jedi-fallen-order.jpg"
+    },
+    {
+      "titulo": "Star Wars Jedi: Survivor",
+      "serie": "Star Wars",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2023",
+      "mes": "Abril",
+      "fechaOrden": "2023-04-28",
+      "fechaFormateada": "28/04/2023",
+      "plataformas": "PlayStation 5, Windows, Xbox Series X/S",
+      "desarrollador": "Respawn Entertainment",
+      "distribuidor": "Electronic Arts",
+      "imagen": "star-wars-jedi-survivor.jpg"
     }
   ],
   "tba": [
