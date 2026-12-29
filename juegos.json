@@ -5516,5 +5516,10 @@
       "imagen": "default.jpg"
     }
   ],
-  "precarga": []
+  "precarga": [
+    {
+      "titulo": "Bioshock Memento Mori",
+      "lanzamiento": ""
+    }
+  ]
 }
