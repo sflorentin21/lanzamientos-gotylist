@@ -5337,6 +5337,18 @@
       "desarrollador": "Team Games From Beyond",
       "distribuidor": "ProbablyMonsters",
       "imagen": "dawnfire.avif"
+    },
+    {
+      "titulo": "Far Cry 3 Classic Edition",
+      "serie": "Far Cry",
+      "tipo": "RR",
+      "juegoBase": "Far Cry 3",
+      "anio": "TBA",
+      "fechaFormateada": "Por Anunciar",
+      "plataformas": "PlayStation 4, Xbox One",
+      "desarrollador": "Ubisoft Montreal",
+      "distribuidor": "Ubisoft",
+      "imagen": "far-cry-3-blood-dragon.avif"
     }
   ],
   "goty": [
