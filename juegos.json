@@ -4727,6 +4727,20 @@
       "desarrollador": "Gearbox Software",
       "distribuidor": "2K",
       "imagen": "borderlands-3.avif"
+    },
+    {
+      "titulo": "Borderlands 2",
+      "serie": "Borderlands",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2012",
+      "mes": "Septiembre",
+      "fechaOrden": "2012-09-18",
+      "fechaFormateada": "18/09/2012",
+      "plataformas": "Steam",
+      "desarrollador": "Gearbox Software",
+      "distribuidor": "2K",
+      "imagen": "borderlands-2.jpg"
     }
   ],
   "tba": [
