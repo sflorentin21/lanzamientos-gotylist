@@ -5231,6 +5231,18 @@
       "desarrollador": "Naughty Dog",
       "distribuidor": "Sony Interactive Entertainment",
       "imagen": "intergalactic-the-heretic-prophet.jpg"
+    },
+    {
+      "titulo": "Bioshock Memento Mori",
+      "serie": "Bioshock",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "TBA",
+      "fechaFormateada": "Por Anunciar",
+      "plataformas": "Steam",
+      "desarrollador": "Lightkeeper",
+      "distribuidor": "2K",
+      "imagen": "default.jpg"
     }
   ],
   "goty": [
@@ -5531,10 +5543,6 @@
     }
   ],
   "precarga": [
-    {
-      "titulo": "Bioshock Memento Mori",
-      "lanzamiento": ""
-    },
     {
       "titulo": "Bioshock 1 Remake",
       "lanzamiento": ""
