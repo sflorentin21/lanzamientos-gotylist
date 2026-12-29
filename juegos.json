@@ -4475,6 +4475,20 @@
       "desarrollador": "Eidos-Montréal",
       "distribuidor": "Square Enix",
       "imagen": "marvel-guardians-of-the-galaxy.jpg"
+    },
+    {
+      "titulo": "Marvel's Midnight Suns",
+      "serie": "MARVEL",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2022",
+      "mes": "Diciembre",
+      "fechaOrden": "2022-12-02",
+      "fechaFormateada": "02/12/2022",
+      "plataformas": "Steam",
+      "desarrollador": "Firaxis Games",
+      "distribuidor": "2K",
+      "imagen": "marvel-midnight-suns.jpg"
     }
   ],
   "tba": [
