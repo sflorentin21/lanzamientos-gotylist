@@ -4741,6 +4741,20 @@
       "desarrollador": "Gearbox Software",
       "distribuidor": "2K",
       "imagen": "borderlands-2.jpg"
+    },
+    {
+      "titulo": "Borderlands",
+      "serie": "Borderlands",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2009",
+      "mes": "Octubre",
+      "fechaOrden": "2009-10-26",
+      "fechaFormateada": "26/10/2009",
+      "plataformas": "Steam",
+      "desarrollador": "Gearbox Software",
+      "distribuidor": "2K",
+      "imagen": "borderlands-1.jpg"
     }
   ],
   "tba": [
