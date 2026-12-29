@@ -4517,6 +4517,20 @@
       "desarrollador": "Insomniac Games",
       "distribuidor": "Sony Interactive Entertainment",
       "imagen": "marvel-spider-man-2.avif"
+    },
+    {
+      "titulo": "Marvel Ultimate Alliance 3: The Black Order",
+      "serie": "MARVEL",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2019",
+      "mes": "Julio",
+      "fechaOrden": "2019-07-19",
+      "fechaFormateada": "19/07/2019",
+      "plataformas": "Nintendo Switch",
+      "desarrollador": "Team Ninja",
+      "distribuidor": "Nintendo",
+      "imagen": "default.jpg"
     }
   ],
   "tba": [
