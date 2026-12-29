@@ -4503,6 +4503,20 @@
       "desarrollador": "Crystal Dynamics, Eidos-Montréal",
       "distribuidor": "Square Enix",
       "imagen": "marvels-avengers.jpg"
+    },
+    {
+      "titulo": "Marvel's Spider-Man 2",
+      "serie": "MARVEL",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2023",
+      "mes": "Octubre",
+      "fechaOrden": "2023-10-20",
+      "fechaFormateada": "20/10/2023",
+      "plataformas": "PlayStation 5",
+      "desarrollador": "Insomniac Games",
+      "distribuidor": "Sony Interactive Entertainment",
+      "imagen": "marvel-spider-man-2.avif"
     }
   ],
   "tba": [
