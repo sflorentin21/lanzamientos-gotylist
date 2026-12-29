@@ -5325,6 +5325,18 @@
       "desarrollador": "That's No Moon",
       "distribuidor": "Smilegate, Team K1",
       "imagen": "crossfire.avif"
+    },
+    {
+      "titulo": "Dawnfire",
+      "serie": "Dawnfire",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2027",
+      "fechaFormateada": "Por Anunciar",
+      "plataformas": "",
+      "desarrollador": "Team Games From Beyond",
+      "distribuidor": "ProbablyMonsters",
+      "imagen": "dawnfire.avif"
     }
   ],
   "goty": [
