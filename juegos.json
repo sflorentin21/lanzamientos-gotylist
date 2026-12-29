@@ -4559,6 +4559,20 @@
       "desarrollador": "ATLUS",
       "distribuidor": "SEGA",
       "imagen": "default.jpg"
+    },
+    {
+      "titulo": "Ni no Kuni: Wrath of the White Witch Remastered",
+      "serie": "Ni no Kuni",
+      "tipo": "RR",
+      "juegoBase": "Ni no Kuni",
+      "anio": "2019",
+      "mes": "Septiembre",
+      "fechaOrden": "2019-09-19",
+      "fechaFormateada": "19/09/2019",
+      "plataformas": "Steam",
+      "desarrollador": "Level-5, QLOC",
+      "distribuidor": "Bandai Namco Entertainment",
+      "imagen": "ni-no-kuni-wrath-of-the.-white-witch-remastered.avif"
     }
   ],
   "tba": [
