@@ -5161,6 +5161,20 @@
       "desarrollador": "Kojima Productions",
       "distribuidor": "Sony Interactive Entertainment",
       "imagen": "death-stranding.jpg"
+    },
+    {
+      "titulo": "Uncharted: The Lost Legacy",
+      "serie": "Uncharted",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2017",
+      "mes": "Agosto",
+      "fechaOrden": "2017-08-22",
+      "fechaFormateada": "22/08/2017",
+      "plataformas": "PlayStation 4",
+      "desarrollador": "Naughty Dog",
+      "distribuidor": "Sony Interactive Entertainment",
+      "imagen": "uncharted-the-lost-legacy.avif"
     }
   ],
   "tba": [
