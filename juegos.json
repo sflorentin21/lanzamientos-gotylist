@@ -6318,6 +6318,17 @@
       "desarrollador": "Blizzard Entertainment",
       "distribuidor": "Blizzard Entertainment",
       "imagen": "overwatch.jpg"
+    },
+    {
+      "anio": "2020",
+      "titulo": "The Last of Us Part II",
+      "serie": "The Last of Us",
+      "tipo": "G",
+      "juegoBase": "",
+      "plataformas": "PlayStation 4",
+      "desarrollador": "Naughty Dog",
+      "distribuidor": "Sony Interactive Entertainment",
+      "imagen": "the-last-of-us-part-ii.avif"
     }
   ],
   "eventos": [
