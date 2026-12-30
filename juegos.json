@@ -5403,6 +5403,20 @@
       "desarrollador": "Playground Games, Turn 10 Studios",
       "distribuidor": "Microsoft Studios",
       "imagen": "forza-horizon-4.jpg"
+    },
+    {
+      "titulo": "Forza Horizon 3",
+      "serie": "Forza",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2016",
+      "mes": "Septiembre",
+      "fechaOrden": "2016-09-27",
+      "fechaFormateada": "27/09/2016",
+      "plataformas": "Windows, Xbox One",
+      "desarrollador": "Playground Games, Turn 10 Studios, Playground Games (with additional work by Turn 10 Studios, Sumo Digital",
+      "distribuidor": "Microsoft Studios",
+      "imagen": "forza-horizon-3.jpg"
     }
   ],
   "tba": [
