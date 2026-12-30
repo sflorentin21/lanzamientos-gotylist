@@ -5603,8 +5603,8 @@
     {
       "titulo": "Devil May Cry 4: Special Edition",
       "serie": "Devil May Cry",
-      "tipo": "G",
-      "juegoBase": "",
+      "tipo": "RR",
+      "juegoBase": "Devil May Cry 4",
       "anio": "2015",
       "mes": "Junio",
       "fechaOrden": "2015-06-23",
