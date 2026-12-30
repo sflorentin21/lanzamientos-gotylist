@@ -5529,6 +5529,20 @@
       "desarrollador": "Capcom",
       "distribuidor": "Capcom",
       "imagen": "street-fighter-6.jfif"
+    },
+    {
+      "titulo": "Street Fighter V",
+      "serie": "Street Fighter",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2016",
+      "mes": "Febrero",
+      "fechaOrden": "2016-02-16",
+      "fechaFormateada": "16/02/2016",
+      "plataformas": "Steam, PlayStation 4",
+      "desarrollador": "Capcom, Dimps",
+      "distribuidor": "Capcom",
+      "imagen": "street-fighter-v.jpeg"
     }
   ],
   "tba": [
