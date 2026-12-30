@@ -6290,6 +6290,17 @@
       "desarrollador": "Rockstar San Diego",
       "distribuidor": "Rockstar Games",
       "imagen": "red-dead-redemption.jpg"
+    },
+    {
+      "anio": "2012",
+      "titulo": "The Walking Dead",
+      "serie": "The Walking Dead",
+      "tipo": "G",
+      "juegoBase": "",
+      "plataformas": "PlayStation 3, Windows",
+      "desarrollador": "Telltale Games, Skybound Games",
+      "distribuidor": "Telltale Games, Skybound Games",
+      "imagen": "the-walking-dead-telltale.avif"
     }
   ],
   "eventos": [
