@@ -5274,6 +5274,20 @@
       "desarrollador": "Naughty Dog",
       "distribuidor": "Sony Computer Entertainment",
       "imagen": "uncharted-2-among-thieves.jpeg"
+    },
+    {
+      "titulo": "Red Dead Redemption",
+      "serie": "Red Dead Redemption",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2010",
+      "mes": "Mayo",
+      "fechaOrden": "2010-05-18",
+      "fechaFormateada": "18/05/2010",
+      "plataformas": "PlayStation 3, Xbox 360",
+      "desarrollador": "Rockstar San Diego",
+      "distribuidor": "Rockstar Games",
+      "imagen": "red-dead-redemption.jpg"
     }
   ],
   "tba": [
