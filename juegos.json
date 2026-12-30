@@ -5585,6 +5585,20 @@
       "desarrollador": "Capcom, Dimps",
       "distribuidor": "Capcom",
       "imagen": "street-fighter-v-arcade-edition.jpg"
+    },
+    {
+      "titulo": "Street Fighter V: Champion Edition",
+      "serie": "Street Fighter",
+      "tipo": "RR",
+      "juegoBase": "Street Fighter V",
+      "anio": "2020",
+      "mes": "Febrero",
+      "fechaOrden": "2020-02-14",
+      "fechaFormateada": "14/02/2020",
+      "plataformas": "Steam, PlayStation 4",
+      "desarrollador": "Capcom, Dimps",
+      "distribuidor": "Capcom",
+      "imagen": "street-fighter-v-champion-edition.jpg"
     }
   ],
   "tba": [
