@@ -5473,6 +5473,20 @@
       "desarrollador": "Ryu Ga Gotoku Studio",
       "distribuidor": "SEGA",
       "imagen": "like-a-dragon-ishin.jpg"
+    },
+    {
+      "titulo": "Like a Dragon: Infinite Wealth",
+      "serie": "Yakuza - Like a Dragon",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2024",
+      "mes": "Enero",
+      "fechaOrden": "2024-01-26",
+      "fechaFormateada": "26/01/2024",
+      "plataformas": "PlayStation 4, PlayStation 5, Windows, Xbox One, Xbox Series X/S",
+      "desarrollador": "Ryu Ga Gotoku Studio",
+      "distribuidor": "Sega",
+      "imagen": "like-a-dragon-infinite-wealth.avif"
     }
   ],
   "tba": [
