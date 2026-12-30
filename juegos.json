@@ -4825,6 +4825,20 @@
       "desarrollador": "Respawn Entertainment",
       "distribuidor": "Electronic Arts",
       "imagen": "star-wars-jedi-survivor.jpg"
+    },
+    {
+      "titulo": "Avowed",
+      "serie": "Avowed",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2025",
+      "mes": "Diciembre",
+      "fechaOrden": "2025-12-10",
+      "fechaFormateada": "10/12/2025",
+      "plataformas": "Steam, Xbox Series X/S",
+      "desarrollador": "Obsidian Entertainment",
+      "distribuidor": "Xbox Game Studios",
+      "imagen": "avowed.jpg"
     }
   ],
   "tba": [
