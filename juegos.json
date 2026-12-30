@@ -4895,6 +4895,20 @@
       "desarrollador": "Obsidian Entertainment, Paradox Arctic",
       "distribuidor": "Paradox Interactive",
       "imagen": "pillars-of-eternity-complete-edition.jpg"
+    },
+    {
+      "titulo": "Fallout: New Vegas",
+      "serie": "Fallout",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2010",
+      "mes": "Octubre",
+      "fechaOrden": "2010-10-19",
+      "fechaFormateada": "19/10/2010",
+      "plataformas": "Steam, PlayStation 3, Xbox 360",
+      "desarrollador": "Obsidian Entertainment",
+      "distribuidor": "Bethesda Softworks",
+      "imagen": "fallout-new-vegas.jpg"
     }
   ],
   "tba": [
