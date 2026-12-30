@@ -6206,6 +6206,17 @@
       "desarrollador": "Santa Monica Studio",
       "distribuidor": "Sony Interactive Entertainment",
       "imagen": "god-of-war-2018.jpg"
+    },
+    {
+      "anio": "2004",
+      "titulo": "Grand Theft Auto: San Andreas",
+      "serie": "Grand Theft Auto",
+      "tipo": "G",
+      "juegoBase": "",
+      "plataformas": "PlayStation 2",
+      "desarrollador": "Rockstar North",
+      "distribuidor": "Rockstar Games",
+      "imagen": "grand-theft-auto-san-andreas.jpg"
     }
   ],
   "eventos": [
