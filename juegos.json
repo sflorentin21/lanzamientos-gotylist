@@ -6234,6 +6234,17 @@
       "desarrollador": "Bethesda Game Studios",
       "distribuidor": "Bethesda Softworks, 2K",
       "imagen": "the-elder-scrolls-iv-oblivion.jpg"
+    },
+    {
+      "anio": "2007",
+      "titulo": "BioShock",
+      "serie": "BioShock",
+      "tipo": "G",
+      "juegoBase": "",
+      "plataformas": "Windows, Xbox 360",
+      "desarrollador": "2K Boston, 2K Australia",
+      "distribuidor": "2K",
+      "imagen": "bioshock-1.jpg"
     }
   ],
   "eventos": [
