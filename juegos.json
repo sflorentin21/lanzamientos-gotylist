@@ -5543,6 +5543,20 @@
       "desarrollador": "Capcom, Dimps",
       "distribuidor": "Capcom",
       "imagen": "street-fighter-v.jpeg"
+    },
+    {
+      "titulo": "Ultra Street Fighter IV",
+      "serie": "Street Fighter",
+      "tipo": "RR",
+      "juegoBase": "Street Fighter IV",
+      "anio": "2014",
+      "mes": "Agosto",
+      "fechaOrden": "2014-08-07",
+      "fechaFormateada": "07/08/2014",
+      "plataformas": "Steam",
+      "desarrollador": "Capcom, Dimps",
+      "distribuidor": "Capcom",
+      "imagen": "ultra-street-fighter-iv.jpg"
     }
   ],
   "tba": [
