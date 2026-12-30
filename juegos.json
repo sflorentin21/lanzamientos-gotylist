@@ -5260,6 +5260,20 @@
       "desarrollador": "Rockstar North",
       "distribuidor": "Rockstar Games",
       "imagen": "grand-theft-auto-iv.jpg"
+    },
+    {
+      "titulo": "Uncharted 2: Among Thieves",
+      "serie": "Uncharted",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2009",
+      "mes": "Octubre",
+      "fechaOrden": "2009-10-13",
+      "fechaFormateada": "13/10/2009",
+      "plataformas": "PlayStation 3",
+      "desarrollador": "Naughty Dog",
+      "distribuidor": "Sony Computer Entertainment",
+      "imagen": "uncharted-2-among-thieves.jpeg"
     }
   ],
   "tba": [
