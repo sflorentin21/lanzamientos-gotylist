@@ -5739,6 +5739,20 @@
       "desarrollador": "Remedy Entertainment",
       "distribuidor": "505 Games",
       "imagen": "control.jpg"
+    },
+    {
+      "titulo": "Silent Hill: Downpour",
+      "serie": "Silent Hill",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2012",
+      "mes": "Marzo",
+      "fechaOrden": "2012-03-13",
+      "fechaFormateada": "13/03/2012",
+      "plataformas": "PlayStation 3, Xbox 360",
+      "desarrollador": "Vatra Games",
+      "distribuidor": "Konami",
+      "imagen": "silent-hill-downpour.jpg"
     }
   ],
   "tba": [
