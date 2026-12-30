@@ -5175,6 +5175,20 @@
       "desarrollador": "Naughty Dog",
       "distribuidor": "Sony Interactive Entertainment",
       "imagen": "uncharted-the-lost-legacy.avif"
+    },
+    {
+      "titulo": "XCOM 2",
+      "serie": "XCOM",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2016",
+      "mes": "Febrero",
+      "fechaOrden": "2016-02-05",
+      "fechaFormateada": "05/02/2016",
+      "plataformas": "Steam",
+      "desarrollador": "Firaxis Games",
+      "distribuidor": "2K",
+      "imagen": "xcom-2.jpg"
     }
   ],
   "tba": [
