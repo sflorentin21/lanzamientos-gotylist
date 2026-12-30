@@ -5119,6 +5119,20 @@
       "desarrollador": "Digital Sun",
       "distribuidor": "11 bit studios",
       "imagen": "moonlighter-between-dimensions.jpg"
+    },
+    {
+      "titulo": "Cataclismo",
+      "serie": "Cataclismo",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2025",
+      "mes": "Marzo",
+      "fechaOrden": "2025-03-20",
+      "fechaFormateada": "20/03/2025",
+      "plataformas": "Steam",
+      "desarrollador": "Digital Sun",
+      "distribuidor": "Hooded Horse",
+      "imagen": "cataclismo.jpg"
     }
   ],
   "tba": [
