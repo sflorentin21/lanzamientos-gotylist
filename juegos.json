@@ -6318,6 +6318,17 @@
       "desarrollador": "Naughty Dog",
       "distribuidor": "Sony Interactive Entertainment",
       "imagen": "the-last-of-us-part-ii.avif"
+    },
+    {
+      "anio": "2019",
+      "titulo": "Sekiro: Shadows Die Twice",
+      "serie": "Sekiro",
+      "tipo": "G",
+      "juegoBase": "",
+      "plataformas": "PlayStation 4, Steam, Xbox One",
+      "desarrollador": "FromSoftware",
+      "distribuidor": "Activision",
+      "imagen": "sekiro.jpg"
     }
   ],
   "eventos": [
