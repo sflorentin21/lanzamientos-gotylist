@@ -6248,6 +6248,17 @@
       "desarrollador": "2K Boston, 2K Australia",
       "distribuidor": "2K",
       "imagen": "bioshock-1.jpg"
+    },
+    {
+      "anio": "2008",
+      "titulo": "Grand Theft Auto IV",
+      "serie": "Grand Theft Auto",
+      "tipo": "G",
+      "juegoBase": "",
+      "plataformas": "PlayStation 3, Xbox 360",
+      "desarrollador": "Rockstar North",
+      "distribuidor": "Rockstar Games",
+      "imagen": "grand-theft-auto-iv.jpg"
     }
   ],
   "eventos": [
