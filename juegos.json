@@ -5501,6 +5501,20 @@
       "desarrollador": "Ryu Ga Gotoku Studio",
       "distribuidor": "Sega",
       "imagen": "yakuza-like-a-dragon.jfif"
+    },
+    {
+      "titulo": "Like a Dragon: Pirate Yakuza in Hawaii",
+      "serie": "Yakuza - Like a Dragon",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2025",
+      "mes": "Febrero",
+      "fechaOrden": "2025-02-21",
+      "fechaFormateada": "21/02/2025",
+      "plataformas": "PlayStation 4, PlayStation 5, Steam, Xbox One, Xbox Series X/S",
+      "desarrollador": "Ryu Ga Gotoku Studio",
+      "distribuidor": "Sega",
+      "imagen": "like-a-dragon-pirate-yakuza-in-hawaii.avif"
     }
   ],
   "tba": [
