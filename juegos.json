@@ -5853,6 +5853,18 @@
       "desarrollador": "Certain Affinity, Lightkeeper",
       "distribuidor": "2K",
       "imagen": "default.jpg"
+    },
+    {
+      "titulo": "Death Howl",
+      "serie": "Death Howl",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "TBA",
+      "fechaFormateada": "Por Anunciar",
+      "plataformas": "Steam",
+      "desarrollador": "The Outer Zone",
+      "distribuidor": "11 bit studios",
+      "imagen": "death-howl.avif"
     }
   ],
   "goty": [
