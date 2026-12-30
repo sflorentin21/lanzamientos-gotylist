@@ -5063,6 +5063,20 @@
       "desarrollador": "Guerrilla Games",
       "distribuidor": "Sony Computer Entertainment",
       "imagen": "killzone-3.webp"
+    },
+    {
+      "titulo": "The Thaumaturge",
+      "serie": "The Thaumaturge",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2024",
+      "mes": "Marzo",
+      "fechaOrden": "2024-03-04",
+      "fechaFormateada": "04/03/2024",
+      "plataformas": "Steam",
+      "desarrollador": "Fool's Theory",
+      "distribuidor": "11 bit studios",
+      "imagen": "the-thaumaturge.avif"
     }
   ],
   "tba": [
