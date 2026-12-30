@@ -4853,6 +4853,20 @@
       "desarrollador": "Obsidian Entertainment",
       "distribuidor": "Private Division",
       "imagen": "the-outer-worlds.jpg"
+    },
+    {
+      "titulo": "The Outer Worlds 2",
+      "serie": "The Outer Worlds",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2025",
+      "mes": "Octubre",
+      "fechaOrden": "2025-10-29",
+      "fechaFormateada": "29/10/2025",
+      "plataformas": "",
+      "desarrollador": "Obsidian Entertainment",
+      "distribuidor": "Xbox Game Studios",
+      "imagen": "the-outer-worlds-2.jpg"
     }
   ],
   "tba": [
