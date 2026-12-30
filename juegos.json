@@ -6259,6 +6259,18 @@
       "desarrollador": "Diamond Cat Studio",
       "distribuidor": "Diamond Cat Studio",
       "imagen": "ylems-cat.jpg"
+    },
+    {
+      "titulo": "Virtua Fighter Crossroads",
+      "serie": "Virtua Fighter",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2027",
+      "fechaFormateada": "Por Anunciar",
+      "plataformas": "PlayStation 5, Xbox Series X|S, Steam",
+      "desarrollador": "Ryu Ga Gotoku Studio, Sega AM2",
+      "distribuidor": "Sega",
+      "imagen": "default.jpg"
     }
   ],
   "goty": [
