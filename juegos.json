@@ -6332,6 +6332,17 @@
       "desarrollador": "FromSoftware",
       "distribuidor": "Activision",
       "imagen": "sekiro.jpg"
+    },
+    {
+      "anio": "2021",
+      "titulo": "It Takes Two",
+      "serie": "It Takes Two",
+      "tipo": "G",
+      "juegoBase": "",
+      "plataformas": "PlayStation 4, PlayStation 5, Steam, Xbox One, Xbox Series X/S",
+      "desarrollador": "Hazelight Studios",
+      "distribuidor": "Electronic Arts",
+      "imagen": "it-takes-two.jpg"
     }
   ],
   "eventos": [
