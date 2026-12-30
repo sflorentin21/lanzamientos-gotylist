@@ -5641,6 +5641,20 @@
       "desarrollador": "Capcom, NeoBards Entertainment",
       "distribuidor": "Capcom",
       "imagen": "devil-may-cry-hd-collection.avif"
+    },
+    {
+      "titulo": "Metal Gear Solid Δ: Snake Eater",
+      "serie": "Metal Gear",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2025",
+      "mes": "Agosto",
+      "fechaOrden": "2025-08-28",
+      "fechaFormateada": "28/08/2025",
+      "plataformas": "PlayStation 5, Xbox Series X/S, Steam",
+      "desarrollador": "Konami, Virtuos, PlatinumGames",
+      "distribuidor": " Konami",
+      "imagen": "metal-gear-solid-delta-snake-eater.jpg"
     }
   ],
   "tba": [
