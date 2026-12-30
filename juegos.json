@@ -5105,6 +5105,20 @@
       "desarrollador": "Digital Sun",
       "distribuidor": "11 bit studios",
       "imagen": "moonlighter.avif"
+    },
+    {
+      "titulo": "Moonlighter - Between Dimensions",
+      "serie": "Moonlighter",
+      "tipo": "DLC",
+      "juegoBase": "Moonlighter",
+      "anio": "2019",
+      "mes": "Julio",
+      "fechaOrden": "2019-07-23",
+      "fechaFormateada": "23/07/2019",
+      "plataformas": "Steam, PlayStation 4, Xbox One",
+      "desarrollador": "Digital Sun",
+      "distribuidor": "11 bit studios",
+      "imagen": "moonlighter-between-dimensions.jpg"
     }
   ],
   "tba": [
