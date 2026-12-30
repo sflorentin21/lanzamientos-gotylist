@@ -5288,6 +5288,20 @@
       "desarrollador": "Rockstar San Diego",
       "distribuidor": "Rockstar Games",
       "imagen": "red-dead-redemption.jpg"
+    },
+    {
+      "titulo": "The Walking Dead",
+      "serie": "The Walking Dead",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2012",
+      "mes": "Abril",
+      "fechaOrden": "2012-04-24",
+      "fechaFormateada": "24/04/2012",
+      "plataformas": "PlayStation 3, Windows",
+      "desarrollador": "Telltale Games, Skybound Games",
+      "distribuidor": "Telltale Games, Skybound Games",
+      "imagen": "the-walking-dead-telltale.avif"
     }
   ],
   "tba": [
