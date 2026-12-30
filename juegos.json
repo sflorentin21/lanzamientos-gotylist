@@ -6346,6 +6346,17 @@
       "desarrollador": "Hazelight Studios",
       "distribuidor": "Electronic Arts",
       "imagen": "it-takes-two.jpg"
+    },
+    {
+      "anio": "2024",
+      "titulo": "Astro Bot",
+      "serie": "Astro Bot",
+      "tipo": "G",
+      "juegoBase": "",
+      "plataformas": "PlayStation 5",
+      "desarrollador": "Team Asobi",
+      "distribuidor": "Sony Interactive Entertainment",
+      "imagen": "astro-bot.avif"
     }
   ],
   "eventos": [
