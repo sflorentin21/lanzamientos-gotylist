@@ -5459,6 +5459,20 @@
       "desarrollador": "Irrational Games",
       "distribuidor": "2K",
       "imagen": "bioshock-infinite.jpg"
+    },
+    {
+      "titulo": "Like a Dragon: Ishin!",
+      "serie": "Yakuza - Like a Dragon",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2023",
+      "mes": "Febrero",
+      "fechaOrden": "2023-02-21",
+      "fechaFormateada": "21/02/2023",
+      "plataformas": "PlayStation 4, PlayStation 5, Windows, Xbox One, Xbox Series X/S",
+      "desarrollador": "Ryu Ga Gotoku Studio",
+      "distribuidor": "SEGA",
+      "imagen": "like-a-dragon-ishin.jpg"
     }
   ],
   "tba": [
