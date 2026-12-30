@@ -5879,6 +5879,18 @@
       "desarrollador": "Purple Ray Studio",
       "distribuidor": "Purple Ray Studio",
       "imagen": "koshmar-the-last-reverie.jpg"
+    },
+    {
+      "titulo": "Ylem's Cat",
+      "serie": "Ylem's Cat",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "TBA",
+      "fechaFormateada": "Por Anunciar",
+      "plataformas": "Steam",
+      "desarrollador": "Diamond Cat Studio",
+      "distribuidor": "Diamond Cat Studio",
+      "imagen": "ylems-cat.jpg"
     }
   ],
   "goty": [
@@ -6222,10 +6234,6 @@
     {
       "titulo": "ReVamp",
       "lanzamiento": "2027"
-    },
-    {
-      "titulo": "Ylem's Cat",
-      "lanzamiento": ""
     }
   ]
 }
