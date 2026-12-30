@@ -5445,6 +5445,20 @@
       "desarrollador": "2K Marin",
       "distribuidor": "2K",
       "imagen": "bioshock-2.jpg"
+    },
+    {
+      "titulo": "BioShock Infinite",
+      "serie": "BioShock",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2013",
+      "mes": "Marzo",
+      "fechaOrden": "2013-03-26",
+      "fechaFormateada": "26/03/2013",
+      "plataformas": "PlayStation 3, Windows, Xbox 360",
+      "desarrollador": "Irrational Games",
+      "distribuidor": "2K",
+      "imagen": "bioshock-infinite.jpg"
     }
   ],
   "tba": [
