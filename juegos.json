@@ -5021,6 +5021,20 @@
       "desarrollador": "EA Black Box",
       "distribuidor": "Electronic Arts",
       "imagen": "need-for-speed-underground.jpg"
+    },
+    {
+      "titulo": "Need for Speed: Most Wanted",
+      "serie": "Need for Speed",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2005",
+      "mes": "Noviembre",
+      "fechaOrden": "2005-11-15",
+      "fechaFormateada": "15/11/2005",
+      "plataformas": "PlayStation 2, Windows, Xbox, GameCube",
+      "desarrollador": "EA Canada, EA Black Box",
+      "distribuidor": "Electronic Arts",
+      "imagen": "need-for-speed-most-wanted-2005.jpg"
     }
   ],
   "tba": [
