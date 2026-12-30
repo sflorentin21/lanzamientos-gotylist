@@ -5599,6 +5599,20 @@
       "desarrollador": "Capcom, Dimps",
       "distribuidor": "Capcom",
       "imagen": "street-fighter-v-champion-edition.jpg"
+    },
+    {
+      "titulo": "Devil May Cry 4: Special Edition",
+      "serie": "Devil May Cry",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2015",
+      "mes": "Junio",
+      "fechaOrden": "2015-06-23",
+      "fechaFormateada": "23/06/2015",
+      "plataformas": "Steam, PlayStation 4, Xbox One",
+      "desarrollador": "Capcom",
+      "distribuidor": "Capcom",
+      "imagen": "devil-may-cry-4-special-edition.avif"
     }
   ],
   "tba": [
