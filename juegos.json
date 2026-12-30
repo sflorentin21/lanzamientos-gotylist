@@ -6262,6 +6262,17 @@
       "desarrollador": "Rockstar North",
       "distribuidor": "Rockstar Games",
       "imagen": "grand-theft-auto-iv.jpg"
+    },
+    {
+      "anio": "2009",
+      "titulo": "Uncharted 2: Among Thieves",
+      "serie": "Uncharted",
+      "tipo": "G",
+      "juegoBase": "",
+      "plataformas": "PlayStation 3",
+      "desarrollador": "Naughty Dog",
+      "distribuidor": "Sony Computer Entertainment",
+      "imagen": "uncharted-2-among-thieves.jpeg"
     }
   ],
   "eventos": [
