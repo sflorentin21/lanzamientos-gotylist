@@ -5487,6 +5487,20 @@
       "desarrollador": "Ryu Ga Gotoku Studio",
       "distribuidor": "Sega",
       "imagen": "like-a-dragon-infinite-wealth.avif"
+    },
+    {
+      "titulo": "Yakuza: Like a Dragon",
+      "serie": "Yakuza - Like a Dragon",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2020",
+      "mes": "Noviembre",
+      "fechaOrden": "2020-11-10",
+      "fechaFormateada": "10/11/2020",
+      "plataformas": "Windows, PlayStation 4, Xbox One, Xbox Series X/S",
+      "desarrollador": "Ryu Ga Gotoku Studio",
+      "distribuidor": "Sega",
+      "imagen": "yakuza-like-a-dragon.jfif"
     }
   ],
   "tba": [
