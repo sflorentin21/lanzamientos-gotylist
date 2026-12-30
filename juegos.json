@@ -5557,6 +5557,20 @@
       "desarrollador": "Capcom, Dimps",
       "distribuidor": "Capcom",
       "imagen": "ultra-street-fighter-iv.jpg"
+    },
+    {
+      "titulo": "Street Fighter IV",
+      "serie": "Street Fighter",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2009",
+      "mes": "Julio",
+      "fechaOrden": "2009-07-07",
+      "fechaFormateada": "07/07/2009",
+      "plataformas": "Windows",
+      "desarrollador": "Capcom, Dimps",
+      "distribuidor": "Capcom",
+      "imagen": "street-fighter-iv.jpg"
     }
   ],
   "tba": [
