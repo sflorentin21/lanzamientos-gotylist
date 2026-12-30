@@ -5627,6 +5627,20 @@
       "desarrollador": "Ninja Theory",
       "distribuidor": "Capcom",
       "imagen": "devil-may-cry-2015-definitive-edition.avif"
+    },
+    {
+      "titulo": "Devil May Cry HD Collection",
+      "serie": "Devil May Cry",
+      "tipo": "RR",
+      "juegoBase": "Devil May Cry HD Collection",
+      "anio": "2018",
+      "mes": "Marzo",
+      "fechaOrden": "2018-03-13",
+      "fechaFormateada": "13/03/2018",
+      "plataformas": "Steam, PlayStation 4, Xbox One",
+      "desarrollador": "Capcom, NeoBards Entertainment",
+      "distribuidor": "Capcom",
+      "imagen": "devil-may-cry-hd-collection.avif"
     }
   ],
   "tba": [
