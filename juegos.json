@@ -5697,6 +5697,20 @@
       "desarrollador": "Crystal Dynamics",
       "distribuidor": "Square Enix",
       "imagen": "tomb-raider-definitive-edition.webp"
+    },
+    {
+      "titulo": "Alan Wake 2",
+      "serie": "Alan Wake",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2023",
+      "mes": "Octubre",
+      "fechaOrden": "2023-10-27",
+      "fechaFormateada": "27/10/2023",
+      "plataformas": "Windows, PlayStation 5, Xbox Series X/S",
+      "desarrollador": "Remedy Entertainment",
+      "distribuidor": "Epic Games Publishing",
+      "imagen": "alan-wake-ii.avif"
     }
   ],
   "tba": [
