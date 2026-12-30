@@ -4867,6 +4867,20 @@
       "desarrollador": "Obsidian Entertainment",
       "distribuidor": "Xbox Game Studios",
       "imagen": "the-outer-worlds-2.jpg"
+    },
+    {
+      "titulo": "Grounded: Fully Yoked Edition",
+      "serie": "Grounded",
+      "tipo": "RR",
+      "juegoBase": "Grounded",
+      "anio": "2024",
+      "mes": "Abril",
+      "fechaOrden": "2024-04-16",
+      "fechaFormateada": "16/04/2024",
+      "plataformas": "PlayStation 4, PlayStation 5, Nintendo Switch",
+      "desarrollador": "Obsidian Entertainment",
+      "distribuidor": "Xbox Game Studios",
+      "imagen": "grounded-fully-yoked-edition.avif"
     }
   ],
   "tba": [
