@@ -6304,6 +6304,17 @@
       "desarrollador": "Rockstar North",
       "distribuidor": "Rockstar Games",
       "imagen": "grand-theft-auto-v.jpg"
+    },
+    {
+      "anio": "2015",
+      "titulo": "The Witcher 3: Wild Hunt",
+      "serie": "The Witcher",
+      "tipo": "G",
+      "juegoBase": "",
+      "plataformas": "Steam",
+      "desarrollador": "CD Projekt Red",
+      "distribuidor": "CD Projekt",
+      "imagen": "the-witcher-3-wild-hunt.avif"
     }
   ],
   "eventos": [
