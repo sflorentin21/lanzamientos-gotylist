@@ -5571,6 +5571,20 @@
       "desarrollador": "Capcom, Dimps",
       "distribuidor": "Capcom",
       "imagen": "street-fighter-iv.jpg"
+    },
+    {
+      "titulo": "Street Fighter V: Arcade Edition",
+      "serie": "Street Fighter",
+      "tipo": "RR",
+      "juegoBase": "Street Fighter V",
+      "anio": "2018",
+      "mes": "Enero",
+      "fechaOrden": "2018-01-16",
+      "fechaFormateada": "16/01/2018",
+      "plataformas": "Steam, PlayStation 4",
+      "desarrollador": "Capcom, Dimps",
+      "distribuidor": "Capcom",
+      "imagen": "street-fighter-v-arcade-edition.jpg"
     }
   ],
   "tba": [
