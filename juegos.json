@@ -6192,6 +6192,17 @@
       "desarrollador": "FromSoftware",
       "distribuidor": "Bandai Namco Entertainment",
       "imagen": "elden-ring.jpg"
+    },
+    {
+      "anio": "2018",
+      "titulo": "God of War",
+      "serie": "God of War",
+      "tipo": "G",
+      "juegoBase": "",
+      "plataformas": "PlayStation 4",
+      "desarrollador": "Santa Monica Studio",
+      "distribuidor": "Sony Interactive Entertainment",
+      "imagen": "god-of-war-2018.jpg"
     }
   ],
   "eventos": [
