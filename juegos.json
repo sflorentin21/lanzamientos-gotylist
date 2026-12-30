@@ -5204,6 +5204,20 @@
       "desarrollador": "Firaxis Games",
       "distribuidor": "2K",
       "imagen": "xcom-enemy-unknown.jpg"
+    },
+    {
+      "titulo": "Grand Theft Auto: San Andreas",
+      "serie": "Grand Theft Auto",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2004",
+      "mes": "Octubre",
+      "fechaOrden": "2004-10-26",
+      "fechaFormateada": "26/10/2004",
+      "plataformas": "PlayStation 2",
+      "desarrollador": "Rockstar North",
+      "distribuidor": "Rockstar Games",
+      "imagen": "grand-theft-auto-san-andreas.jpg"
     }
   ],
   "tba": [
