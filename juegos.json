@@ -4979,6 +4979,20 @@
       "desarrollador": "Massive Entertainment, Lucasfilm Games, Ubisoft",
       "distribuidor": "Ubisoft",
       "imagen": "star-wars-outlaws.avif"
+    },
+    {
+      "titulo": "Need for Speed: Underground 2",
+      "serie": "Need for Speed",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2004",
+      "mes": "Noviembre",
+      "fechaOrden": "2004-11-09",
+      "fechaFormateada": "09/11/2004",
+      "plataformas": "Windows",
+      "desarrollador": "EA Black Box",
+      "distribuidor": "Electronic Arts",
+      "imagen": "need-for-speed-underground-2.jpg"
     }
   ],
   "tba": [
