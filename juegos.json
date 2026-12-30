@@ -5049,6 +5049,20 @@
       "desarrollador": "Guerrilla Games",
       "distribuidor": "Sony Computer Entertainment",
       "imagen": "killzone-shadow-fall.avif"
+    },
+    {
+      "titulo": "Killzone 3",
+      "serie": "Killzone",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2011",
+      "mes": "Febrero",
+      "fechaOrden": "2011-02-22",
+      "fechaFormateada": "22/02/2011",
+      "plataformas": "PlayStation 3",
+      "desarrollador": "Guerrilla Games",
+      "distribuidor": "Sony Computer Entertainment",
+      "imagen": "killzone-3.webp"
     }
   ],
   "tba": [
