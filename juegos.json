@@ -4951,6 +4951,20 @@
       "desarrollador": "DICE, Motive Studios, Criterion Games",
       "distribuidor": "Electronic Arts",
       "imagen": "star-wars-battlefront-ii-2017.jpg"
+    },
+    {
+      "titulo": "Star Wars Battlefront",
+      "serie": "Star Wars",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2015",
+      "mes": "Noviembre",
+      "fechaOrden": "2015-11-17",
+      "fechaFormateada": "17/11/2015",
+      "plataformas": "Steam, PlayStation 4 y Xbox One",
+      "desarrollador": "DICE",
+      "distribuidor": "Electronic Arts",
+      "imagen": "star-wars-battlefront-2015.jpg"
     }
   ],
   "tba": [
