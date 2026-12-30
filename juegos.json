@@ -4881,6 +4881,20 @@
       "desarrollador": "Obsidian Entertainment",
       "distribuidor": "Xbox Game Studios",
       "imagen": "grounded-fully-yoked-edition.avif"
+    },
+    {
+      "titulo": "Pillars of Eternity: Complete Edition",
+      "serie": "Pillars of Eternity",
+      "tipo": "RR",
+      "juegoBase": "Pillars of Eternity",
+      "anio": "2017",
+      "mes": "Agosto",
+      "fechaOrden": "2017-08-29",
+      "fechaFormateada": "29/08/2017",
+      "plataformas": "PlayStation 4, Xbox One",
+      "desarrollador": "Obsidian Entertainment, Paradox Arctic",
+      "distribuidor": "Paradox Interactive",
+      "imagen": "pillars-of-eternity-complete-edition.jpg"
     }
   ],
   "tba": [
