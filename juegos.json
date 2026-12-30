@@ -5655,6 +5655,20 @@
       "desarrollador": "Konami, Virtuos, PlatinumGames",
       "distribuidor": " Konami",
       "imagen": "metal-gear-solid-delta-snake-eater.jpg"
+    },
+    {
+      "titulo": "Metal Gear Solid V: The Phantom Pain",
+      "serie": "Metal Gear",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2015",
+      "mes": "Septiembre",
+      "fechaOrden": "2015-09-01",
+      "fechaFormateada": "01/09/2015",
+      "plataformas": "PlayStation 4, Windows, PlayStation 3, Xbox 360, Xbox One",
+      "desarrollador": "Kojima Productions",
+      "distribuidor": "Konami",
+      "imagen": "metal-gear-solid-v-the-phantom-pain.avif"
     }
   ],
   "tba": [
