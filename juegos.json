@@ -5669,6 +5669,20 @@
       "desarrollador": "Kojima Productions",
       "distribuidor": "Konami",
       "imagen": "metal-gear-solid-v-the-phantom-pain.avif"
+    },
+    {
+      "titulo": "Metal Gear Solid V: Ground Zeroes",
+      "serie": "Metal Gear",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2014",
+      "mes": "Diciembre",
+      "fechaOrden": "2014-12-18",
+      "fechaFormateada": "18/12/2014",
+      "plataformas": "Steam",
+      "desarrollador": "Kojima Productions",
+      "distribuidor": "Konami",
+      "imagen": "metal-gear-solid-v-ground-zeroes.avif"
     }
   ],
   "tba": [
