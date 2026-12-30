@@ -5133,6 +5133,20 @@
       "desarrollador": "Digital Sun",
       "distribuidor": "Hooded Horse",
       "imagen": "cataclismo.jpg"
+    },
+    {
+      "titulo": "Death Howl",
+      "serie": "Death Howl",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2025",
+      "mes": "Diciembre",
+      "fechaOrden": "2025-12-09",
+      "fechaFormateada": "09/12/2025",
+      "plataformas": "Steam",
+      "desarrollador": "The Outer Zone",
+      "distribuidor": "11 bit studios",
+      "imagen": "death-howl.avif"
     }
   ],
   "tba": [
@@ -5853,18 +5867,6 @@
       "desarrollador": "Certain Affinity, Lightkeeper",
       "distribuidor": "2K",
       "imagen": "default.jpg"
-    },
-    {
-      "titulo": "Death Howl",
-      "serie": "Death Howl",
-      "tipo": "G",
-      "juegoBase": "",
-      "anio": "TBA",
-      "fechaFormateada": "Por Anunciar",
-      "plataformas": "Steam",
-      "desarrollador": "The Outer Zone",
-      "distribuidor": "11 bit studios",
-      "imagen": "death-howl.avif"
     }
   ],
   "goty": [
