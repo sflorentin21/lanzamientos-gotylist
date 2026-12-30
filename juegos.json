@@ -6304,6 +6304,17 @@
       "desarrollador": "Telltale Games, Skybound Games",
       "distribuidor": "Telltale Games, Skybound Games",
       "imagen": "the-walking-dead-telltale.avif"
+    },
+    {
+      "anio": "2013",
+      "titulo": "Grand Theft Auto V",
+      "serie": "Grand Theft Auto",
+      "tipo": "G",
+      "juegoBase": "",
+      "plataformas": "PlayStation 3, Xbox 360",
+      "desarrollador": "Rockstar North",
+      "distribuidor": "Rockstar Games",
+      "imagen": "grand-theft-auto-v.jpg"
     }
   ],
   "eventos": [
