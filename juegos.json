@@ -5711,6 +5711,20 @@
       "desarrollador": "Remedy Entertainment",
       "distribuidor": "Epic Games Publishing",
       "imagen": "alan-wake-ii.avif"
+    },
+    {
+      "titulo": "Alan Wake Remastered",
+      "serie": "Alan Wake",
+      "tipo": "RR",
+      "juegoBase": "Alan Wake",
+      "anio": "2021",
+      "mes": "Octubre",
+      "fechaOrden": "2021-10-05",
+      "fechaFormateada": "05/10/2021",
+      "plataformas": "PlayStation 4, PlayStation 5, Windows, Xbox One, Xbox Series X/S",
+      "desarrollador": "Remedy Entertainment, d3t",
+      "distribuidor": "Epic Games Publishing",
+      "imagen": "alan-wake-remastered.avif"
     }
   ],
   "tba": [
