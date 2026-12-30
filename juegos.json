@@ -5035,6 +5035,20 @@
       "desarrollador": "EA Canada, EA Black Box",
       "distribuidor": "Electronic Arts",
       "imagen": "need-for-speed-most-wanted-2005.jpg"
+    },
+    {
+      "titulo": "Killzone Shadow Fall",
+      "serie": "Killzone",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2013",
+      "mes": "Noviembre",
+      "fechaOrden": "2013-11-15",
+      "fechaFormateada": "15/11/2013",
+      "plataformas": "PlayStation 4",
+      "desarrollador": "Guerrilla Games",
+      "distribuidor": "Sony Computer Entertainment",
+      "imagen": "killzone-shadow-fall.avif"
     }
   ],
   "tba": [
