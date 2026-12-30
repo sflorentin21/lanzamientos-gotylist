@@ -5147,6 +5147,20 @@
       "desarrollador": "The Outer Zone",
       "distribuidor": "11 bit studios",
       "imagen": "death-howl.avif"
+    },
+    {
+      "titulo": "Death Stranding",
+      "serie": "Death Stranding",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2019",
+      "mes": "Noviembre",
+      "fechaOrden": "2019-11-08",
+      "fechaFormateada": "08/11/2019",
+      "plataformas": "PlayStation 4",
+      "desarrollador": "Kojima Productions",
+      "distribuidor": "Sony Interactive Entertainment",
+      "imagen": "death-stranding.jpg"
     }
   ],
   "tba": [
