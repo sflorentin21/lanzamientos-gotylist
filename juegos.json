@@ -2345,6 +2345,7 @@
       "titulo": "Elden Ring",
       "serie": "Elden Ring",
       "tipo": "G",
+      "juegoBase": "",
       "anio": "2022",
       "mes": "Febrero",
       "fechaOrden": "2022-02-25",
@@ -6191,6 +6192,17 @@
       "desarrollador": "Rockstar Games",
       "distribuidor": "Rockstar Games",
       "imagen": "grand-theft-auto-vi-wo-logo-(2).avif"
+    },
+    {
+      "anio": "2022",
+      "titulo": "Elden Ring",
+      "serie": "Elden Ring",
+      "tipo": "G",
+      "juegoBase": "",
+      "plataformas": "Steam",
+      "desarrollador": "FromSoftware",
+      "distribuidor": "Bandai Namco Entertainment",
+      "imagen": "elden-ring.jpg"
     }
   ],
   "eventos": [
