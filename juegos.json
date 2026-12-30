@@ -5316,6 +5316,20 @@
       "desarrollador": "Rockstar North",
       "distribuidor": "Rockstar Games",
       "imagen": "grand-theft-auto-v.jpg"
+    },
+    {
+      "titulo": "Overwatch",
+      "serie": "Overwatch",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2016",
+      "mes": "Mayo",
+      "fechaOrden": "2016-05-24",
+      "fechaFormateada": "24/05/2016",
+      "plataformas": "Windows, PlayStation 4, Xbox One",
+      "desarrollador": "Blizzard Entertainment",
+      "distribuidor": "Blizzard Entertainment",
+      "imagen": "overwatch.jpg"
     }
   ],
   "tba": [
