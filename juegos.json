@@ -5077,6 +5077,20 @@
       "desarrollador": "Fool's Theory",
       "distribuidor": "11 bit studios",
       "imagen": "the-thaumaturge.avif"
+    },
+    {
+      "titulo": "Children of Morta",
+      "serie": "Children of Morta",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2019",
+      "mes": "Septiembre",
+      "fechaOrden": "2019-09-03",
+      "fechaFormateada": "03/09/2019",
+      "plataformas": "Steam",
+      "desarrollador": "Dead Mage",
+      "distribuidor": "11 bit studios",
+      "imagen": "children-of-morta.jpg"
     }
   ],
   "tba": [
