@@ -5613,6 +5613,20 @@
       "desarrollador": "Capcom",
       "distribuidor": "Capcom",
       "imagen": "devil-may-cry-4-special-edition.avif"
+    },
+    {
+      "titulo": "DmC: Devil May Cry – Definitive Edition",
+      "serie": "Devil May Cry",
+      "tipo": "RR",
+      "juegoBase": "DmC: Devil May Cry",
+      "anio": "2015",
+      "mes": "Marzo",
+      "fechaOrden": "2015-03-10",
+      "fechaFormateada": "10/03/2015",
+      "plataformas": "PlayStation 4, Xbox One",
+      "desarrollador": "Ninja Theory",
+      "distribuidor": "Capcom",
+      "imagen": "devil-may-cry-2015-definitive-edition.avif"
     }
   ],
   "tba": [
