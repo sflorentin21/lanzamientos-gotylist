@@ -5389,6 +5389,20 @@
       "desarrollador": "Playground Games",
       "distribuidor": "Xbox Game Studios",
       "imagen": "forza-horizon-5.avif"
+    },
+    {
+      "titulo": "Forza Horizon 4",
+      "serie": "Forza",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2018",
+      "mes": "Octubre",
+      "fechaOrden": "2018-10-02",
+      "fechaFormateada": "02/10/2018",
+      "plataformas": "Xbox One, Windows",
+      "desarrollador": "Playground Games, Turn 10 Studios",
+      "distribuidor": "Microsoft Studios",
+      "imagen": "forza-horizon-4.jpg"
     }
   ],
   "tba": [
