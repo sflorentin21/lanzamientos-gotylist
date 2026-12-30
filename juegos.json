@@ -5683,6 +5683,20 @@
       "desarrollador": "Kojima Productions",
       "distribuidor": "Konami",
       "imagen": "metal-gear-solid-v-ground-zeroes.avif"
+    },
+    {
+      "titulo": "Tomb Raider: Definitive Edition",
+      "serie": "Tomb Raider",
+      "tipo": "RR",
+      "juegoBase": "Tomb Raider",
+      "anio": "2014",
+      "mes": "Enero",
+      "fechaOrden": "2014-01-28",
+      "fechaFormateada": "28/01/2014",
+      "plataformas": "PlayStation 4, Xbox One",
+      "desarrollador": "Crystal Dynamics",
+      "distribuidor": "Square Enix",
+      "imagen": "tomb-raider-definitive-edition.webp"
     }
   ],
   "tba": [
