@@ -744,6 +744,9 @@
     },
     {
       "titulo": "Forza Horizon 6",
+      "serie": "Forza",
+      "tipo": "G",
+      "juegoBase": "",
       "anio": "2026",
       "mes": "Mayo",
       "fechaOrden": "2026-05-19",
