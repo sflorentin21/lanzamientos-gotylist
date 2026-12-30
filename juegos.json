@@ -6360,6 +6360,17 @@
       "desarrollador": "Team Asobi",
       "distribuidor": "Sony Interactive Entertainment",
       "imagen": "astro-bot.avif"
+    },
+    {
+      "anio": "2025",
+      "titulo": "Clair Obscur: Expedition 33",
+      "serie": "Clair Obscur",
+      "tipo": "G",
+      "juegoBase": "",
+      "plataformas": "PlayStation 5, Xbox Series X/S, Steam",
+      "desarrollador": "Sandfall Interactive",
+      "distribuidor": "Kepler Interactive",
+      "imagen": "clair-obscure-expedition-33.avif"
     }
   ],
   "eventos": [
