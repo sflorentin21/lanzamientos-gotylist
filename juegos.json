@@ -4909,6 +4909,20 @@
       "desarrollador": "Obsidian Entertainment",
       "distribuidor": "Bethesda Softworks",
       "imagen": "fallout-new-vegas.jpg"
+    },
+    {
+      "titulo": "Fallout 4",
+      "serie": "Fallout",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2015",
+      "mes": "Noviembre",
+      "fechaOrden": "2015-11-10",
+      "fechaFormateada": "10/11/2015",
+      "plataformas": "Steam, PS4, Xbox One",
+      "desarrollador": "Bethesda Game Studios",
+      "distribuidor": "Bethesda Softworks",
+      "imagen": "fallout-4.avif"
     }
   ],
   "tba": [
