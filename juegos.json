@@ -5246,6 +5246,20 @@
       "desarrollador": "2K Boston, 2K Australia",
       "distribuidor": "2K",
       "imagen": "bioshock-1.jpg"
+    },
+    {
+      "titulo": "Grand Theft Auto IV",
+      "serie": "Grand Theft Auto",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2008",
+      "mes": "Abril",
+      "fechaOrden": "2008-04-29",
+      "fechaFormateada": "29/04/2008",
+      "plataformas": "PlayStation 3, Xbox 360",
+      "desarrollador": "Rockstar North",
+      "distribuidor": "Rockstar Games",
+      "imagen": "grand-theft-auto-iv.jpg"
     }
   ],
   "tba": [
