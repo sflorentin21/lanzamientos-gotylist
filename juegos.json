@@ -5007,6 +5007,20 @@
       "desarrollador": "EA Black Box",
       "distribuidor": "Electronic Arts",
       "imagen": "need-for-speed-carbon.jpg"
+    },
+    {
+      "titulo": "Need for Speed: Underground",
+      "serie": "Need for Speed",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2003",
+      "mes": "Noviembre",
+      "fechaOrden": "2003-11-17",
+      "fechaFormateada": "17/11/2003",
+      "plataformas": "PlayStation 2, Windows, Xbox, GameCube",
+      "desarrollador": "EA Black Box",
+      "distribuidor": "",
+      "imagen": "need-for-speed-underground.jpg"
     }
   ],
   "tba": [
