@@ -5375,6 +5375,20 @@
       "desarrollador": "Sandfall Interactive",
       "distribuidor": "Kepler Interactive",
       "imagen": "clair-obscure-expedition-33.avif"
+    },
+    {
+      "titulo": "Forza Horizon 5",
+      "serie": "Forza",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2021",
+      "mes": "Noviembre",
+      "fechaOrden": "2021-11-09",
+      "fechaFormateada": "09/11/2021",
+      "plataformas": "Windows, Xbox One, Xbox Series X/S",
+      "desarrollador": "Playground Games",
+      "distribuidor": "Xbox Game Studios",
+      "imagen": "forza-horizon-5.avif"
     }
   ],
   "tba": [
