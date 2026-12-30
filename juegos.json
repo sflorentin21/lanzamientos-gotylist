@@ -5302,6 +5302,20 @@
       "desarrollador": "Telltale Games, Skybound Games",
       "distribuidor": "Telltale Games, Skybound Games",
       "imagen": "the-walking-dead-telltale.avif"
+    },
+    {
+      "titulo": "Grand Theft Auto V",
+      "serie": "Grand Theft Auto",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2013",
+      "mes": "Septiembre",
+      "fechaOrden": "2013-09-17",
+      "fechaFormateada": "17/09/2013",
+      "plataformas": "PlayStation 3, Xbox 360",
+      "desarrollador": "Rockstar North",
+      "distribuidor": "Rockstar Games",
+      "imagen": "grand-theft-auto-v.jpg"
     }
   ],
   "tba": [
