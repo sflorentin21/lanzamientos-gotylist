@@ -6458,7 +6458,9 @@
     },
     {
       "titulo": "ReVamp",
-      "lanzamiento": "2027"
+      "lanzamiento": "2027",
+      "desarrollador": "Digital Sun",
+      "distribuidor": "Digital Sun"
     }
   ]
 }
