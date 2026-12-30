@@ -4993,6 +4993,20 @@
       "desarrollador": "EA Black Box",
       "distribuidor": "Electronic Arts",
       "imagen": "need-for-speed-underground-2.jpg"
+    },
+    {
+      "titulo": "Need for Speed: Carbon",
+      "serie": "Need for Speed",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2006",
+      "mes": "Octubre",
+      "fechaOrden": "2006-10-31",
+      "fechaFormateada": "31/10/2006",
+      "plataformas": "Windows, PlayStation 2, Xbox, Xbox 360, GameCube",
+      "desarrollador": "EA Black Box",
+      "distribuidor": "Electronic Arts",
+      "imagen": "need-for-speed-carbon.jpg"
     }
   ],
   "tba": [
