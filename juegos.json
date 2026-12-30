@@ -5218,6 +5218,20 @@
       "desarrollador": "Rockstar North",
       "distribuidor": "Rockstar Games",
       "imagen": "grand-theft-auto-san-andreas.jpg"
+    },
+    {
+      "titulo": "The Elder Scrolls IV: Oblivion",
+      "serie": "The Elder Scrolls",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2006",
+      "mes": "Marzo",
+      "fechaOrden": "2006-03-24",
+      "fechaFormateada": "24/03/2006",
+      "plataformas": "Windows, Xbox 360",
+      "desarrollador": "Bethesda Game Studios",
+      "distribuidor": "Bethesda Softworks, 2K",
+      "imagen": "the-elder-scrolls-iv-oblivion.jpg"
     }
   ],
   "tba": [
