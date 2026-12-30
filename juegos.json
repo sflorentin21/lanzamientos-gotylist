@@ -4923,6 +4923,20 @@
       "desarrollador": "Bethesda Game Studios",
       "distribuidor": "Bethesda Softworks",
       "imagen": "fallout-4.avif"
+    },
+    {
+      "titulo": "Fallout 3",
+      "serie": "Fallout",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2008",
+      "mes": "Octubre",
+      "fechaOrden": "2008-10-28",
+      "fechaFormateada": "28/10/2008",
+      "plataformas": "Windows, PlayStation 3, Xbox 360",
+      "desarrollador": "Bethesda Game Studios",
+      "distribuidor": "Bethesda Softworks",
+      "imagen": "fallout-3.jpg"
     }
   ],
   "tba": [
