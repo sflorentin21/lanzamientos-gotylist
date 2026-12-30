@@ -5417,6 +5417,20 @@
       "desarrollador": "Playground Games, Turn 10 Studios, Playground Games (with additional work by Turn 10 Studios, Sumo Digital",
       "distribuidor": "Microsoft Studios",
       "imagen": "forza-horizon-3.jpg"
+    },
+    {
+      "titulo": "Forza Horizon 3: Hot Wheels",
+      "serie": "Forza",
+      "tipo": "DLC",
+      "juegoBase": "Forza Horizon 3",
+      "anio": "2017",
+      "mes": "Mayo",
+      "fechaOrden": "2017-05-09",
+      "fechaFormateada": "09/05/2017",
+      "plataformas": "Windows, Xbox One",
+      "desarrollador": "Playground Games",
+      "distribuidor": "Microsoft Studios",
+      "imagen": "forza-horizon-3-hot-wheels.jpg"
     }
   ],
   "tba": [
