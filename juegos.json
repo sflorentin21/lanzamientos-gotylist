@@ -4965,6 +4965,20 @@
       "desarrollador": "DICE",
       "distribuidor": "Electronic Arts",
       "imagen": "star-wars-battlefront-2015.jpg"
+    },
+    {
+      "titulo": "Star Wars Outlaws",
+      "serie": "Star Wars",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2024",
+      "mes": "Noviembre",
+      "fechaOrden": "2024-11-21",
+      "fechaFormateada": "21/11/2024",
+      "plataformas": "Steam",
+      "desarrollador": "Massive Entertainment, Lucasfilm Games, Ubisoft",
+      "distribuidor": "Ubisoft",
+      "imagen": "star-wars-outlaws.avif"
     }
   ],
   "tba": [
