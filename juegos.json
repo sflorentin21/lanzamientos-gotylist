@@ -5091,6 +5091,20 @@
       "desarrollador": "Dead Mage",
       "distribuidor": "11 bit studios",
       "imagen": "children-of-morta.jpg"
+    },
+    {
+      "titulo": "Moonlighter",
+      "serie": "Moonlighter",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2018",
+      "mes": "Mayo",
+      "fechaOrden": "2018-05-29",
+      "fechaFormateada": "29/05/2018",
+      "plataformas": "Steam, PlayStation 4, Xbox One",
+      "desarrollador": "Digital Sun",
+      "distribuidor": "11 bit studios",
+      "imagen": "moonlighter.avif"
     }
   ],
   "tba": [
