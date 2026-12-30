@@ -4839,6 +4839,20 @@
       "desarrollador": "Obsidian Entertainment",
       "distribuidor": "Xbox Game Studios",
       "imagen": "avowed.jpg"
+    },
+    {
+      "titulo": "The Outer Worlds",
+      "serie": "The Outer Worlds",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2020",
+      "mes": "Octubre",
+      "fechaOrden": "2020-10-23",
+      "fechaFormateada": "23/10/2020",
+      "plataformas": "Steam",
+      "desarrollador": "Obsidian Entertainment",
+      "distribuidor": "Private Division",
+      "imagen": "the-outer-worlds.jpg"
     }
   ],
   "tba": [
