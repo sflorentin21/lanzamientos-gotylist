@@ -5867,6 +5867,18 @@
       "desarrollador": "Certain Affinity, Lightkeeper",
       "distribuidor": "2K",
       "imagen": "default.jpg"
+    },
+    {
+      "titulo": "Koshmar: The Last Reverie",
+      "serie": "Koshmar",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2027",
+      "fechaFormateada": "Por Anunciar",
+      "plataformas": "Steam, PlayStation 5, Xbox Series X|S",
+      "desarrollador": "Purple Ray Studio",
+      "distribuidor": "Purple Ray Studio",
+      "imagen": "koshmar-the-last-reverie.jpg"
     }
   ],
   "goty": [
