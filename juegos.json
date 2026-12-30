@@ -5189,6 +5189,20 @@
       "desarrollador": "Firaxis Games",
       "distribuidor": "2K",
       "imagen": "xcom-2.jpg"
+    },
+    {
+      "titulo": "XCOM: Enemy Unknown",
+      "serie": "XCOM",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2012",
+      "mes": "Octubre",
+      "fechaOrden": "2012-10-09",
+      "fechaFormateada": "09/10/2012",
+      "plataformas": "Steam",
+      "desarrollador": "Firaxis Games",
+      "distribuidor": "2K",
+      "imagen": "xcom-enemy-unknown.jpg"
     }
   ],
   "tba": [
