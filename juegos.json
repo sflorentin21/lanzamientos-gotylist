@@ -5795,6 +5795,20 @@
       "desarrollador": "Warhorse Studios",
       "distribuidor": "Deep Silver",
       "imagen": "kingdom-come-deliverance.avif"
+    },
+    {
+      "titulo": "Dead Island Definitive Edition",
+      "serie": "Dead Island",
+      "tipo": "RR",
+      "juegoBase": "Dead Island",
+      "anio": "2016",
+      "mes": "Mayo",
+      "fechaOrden": "2016-05-31",
+      "fechaFormateada": "31/05/2016",
+      "plataformas": "PlayStation 4, Windows, Xbox One",
+      "desarrollador": "Techland",
+      "distribuidor": "Deep Silver",
+      "imagen": "dead-island-definitive-edition.avif"
     }
   ],
   "tba": [
