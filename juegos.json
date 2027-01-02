@@ -5809,6 +5809,20 @@
       "desarrollador": "Techland",
       "distribuidor": "Deep Silver",
       "imagen": "dead-island-definitive-edition.avif"
+    },
+    {
+      "titulo": "A Plague Tale: Innocence",
+      "serie": "A Plague Tale",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2019",
+      "mes": "Mayo",
+      "fechaOrden": "2019-05-14",
+      "fechaFormateada": "14/05/2019",
+      "plataformas": "PlayStation 4, Windows, Xbox One",
+      "desarrollador": "Asobo Studio",
+      "distribuidor": "Focus Entertainment",
+      "imagen": "a-plague-tale-innocence.avif"
     }
   ],
   "tba": [
