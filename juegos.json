@@ -5781,6 +5781,20 @@
       "desarrollador": "Omega Force",
       "distribuidor": "Koei Tecmo",
       "imagen": "warriors-abyss.avif"
+    },
+    {
+      "titulo": "Kingdom Come: Deliverance",
+      "serie": "Kingdom Come",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2018",
+      "mes": "Febrero",
+      "fechaOrden": "2018-02-13",
+      "fechaFormateada": "13/02/2018",
+      "plataformas": "PlayStation 4, Windows, Xbox One",
+      "desarrollador": "Warhorse Studios",
+      "distribuidor": "Deep Silver",
+      "imagen": "kingdom-come-deliverance.avif"
     }
   ],
   "tba": [
