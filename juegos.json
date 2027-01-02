@@ -5823,6 +5823,20 @@
       "desarrollador": "Asobo Studio",
       "distribuidor": "Focus Entertainment",
       "imagen": "a-plague-tale-innocence.avif"
+    },
+    {
+      "titulo": "A Plague Tale: Requiem",
+      "serie": "A Plague Tale",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2022",
+      "mes": "Octubre",
+      "fechaOrden": "2022-10-18",
+      "fechaFormateada": "18/10/2022",
+      "plataformas": "PlayStation 5, Windows",
+      "desarrollador": "Asobo Studio",
+      "distribuidor": "Focus Entertainment",
+      "imagen": "a-plague-tale-requiem.avif"
     }
   ],
   "tba": [
