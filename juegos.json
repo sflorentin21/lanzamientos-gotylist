@@ -5767,6 +5767,20 @@
       "desarrollador": "Game Science",
       "distribuidor": "Game Science",
       "imagen": "black-myth-wukong.avif"
+    },
+    {
+      "titulo": "Warriors: Abyss",
+      "serie": "Warriors",
+      "tipo": "G",
+      "juegoBase": "",
+      "anio": "2025",
+      "mes": "Febrero",
+      "fechaOrden": "2025-02-12",
+      "fechaFormateada": "12/02/2025",
+      "plataformas": "PlayStation 4, PlayStation 5, Windows",
+      "desarrollador": "Omega Force",
+      "distribuidor": "Koei Tecmo",
+      "imagen": "warriors-abyss.avif"
     }
   ],
   "tba": [
